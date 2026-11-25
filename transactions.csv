@@ -1,0 +1,932 @@
+transaction_id,persona_id,persona_name,date,merchant,category,description,amount,payment_method
+TXN00001,P1,Maya Chen,2026-06-01,Lakeside Apartments,Housing,Monthly rent,-1650,ach
+TXN00002,P2,Jordan Rivera,2026-06-01,Greenleaf Grocers,Groceries,Greenleaf Grocers,-65.65,debit_card
+TXN00003,P2,Jordan Rivera,2026-06-01,Oakview Property Mgmt,Housing,Monthly rent,-1200,ach
+TXN00004,P3,Sam Okafor,2026-06-01,Parkview Residences,Housing,Monthly housing payment,-2100,ach
+TXN00005,P4,Priya Nair,2026-06-01,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.02,credit_card
+TXN00006,P4,Priya Nair,2026-06-01,Greenleaf Grocers,Groceries,Greenleaf Grocers,-62.74,debit_card
+TXN00007,P4,Priya Nair,2026-06-01,Maple Court Apartments,Housing,Monthly rent,-950,ach
+TXN00008,P5,Daniel Wright,2026-06-01,Elm Street Rentals,Housing,Monthly housing payment,-1350,ach
+TXN00009,P3,Sam Okafor,2026-06-02,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.28,credit_card
+TXN00010,P3,Sam Okafor,2026-06-02,Taco Corner,Dining Out,Taco Corner,-30.73,credit_card
+TXN00011,P3,Sam Okafor,2026-06-02,Fresh Basket Market,Groceries,Fresh Basket Market,-100.1,debit_card
+TXN00012,P4,Priya Nair,2026-06-02,Taco Corner,Dining Out,Taco Corner,-15.44,credit_card
+TXN00013,P1,Maya Chen,2026-06-03,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00014,P1,Maya Chen,2026-06-03,Taco Corner,Dining Out,Taco Corner,-38.11,credit_card
+TXN00015,P2,Jordan Rivera,2026-06-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00016,P3,Sam Okafor,2026-06-03,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.67,credit_card
+TXN00017,P4,Priya Nair,2026-06-03,Taco Corner,Dining Out,Taco Corner,-22.91,credit_card
+TXN00018,P2,Jordan Rivera,2026-06-04,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00019,P2,Jordan Rivera,2026-06-04,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-34.69,credit_card
+TXN00020,P3,Sam Okafor,2026-06-04,Fresh Basket Market,Groceries,Fresh Basket Market,-59.4,debit_card
+TXN00021,P4,Priya Nair,2026-06-04,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00022,P5,Daniel Wright,2026-06-04,Pinecrest Dental,Income,Client payment (invoice),1890.55,direct_deposit
+TXN00023,P5,Daniel Wright,2026-06-04,QuickFuel,Transportation,QuickFuel,-43.94,credit_card
+TXN00024,P5,Daniel Wright,2026-06-04,Fresh Basket Market,Groceries,Fresh Basket Market,-57.72,debit_card
+TXN00025,P1,Maya Chen,2026-06-05,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00026,P1,Maya Chen,2026-06-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00027,P1,Maya Chen,2026-06-05,QuickFuel,Transportation,QuickFuel,-43.78,credit_card
+TXN00028,P2,Jordan Rivera,2026-06-05,DashDish Delivery,Food Delivery,Delivery order,-49.88,credit_card
+TXN00029,P3,Sam Okafor,2026-06-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00030,P5,Daniel Wright,2026-06-05,Harbor Logistics,Income,Client payment (invoice),752.38,direct_deposit
+TXN00031,P5,Daniel Wright,2026-06-05,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-13.42,credit_card
+TXN00032,P5,Daniel Wright,2026-06-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00033,P5,Daniel Wright,2026-06-05,HomeNest Goods,Shopping,HomeNest Goods,-24.91,credit_card
+TXN00034,P5,Daniel Wright,2026-06-05,Fresh Basket Market,Groceries,Fresh Basket Market,-43.53,debit_card
+TXN00035,P1,Maya Chen,2026-06-06,Greenleaf Grocers,Groceries,Greenleaf Grocers,-73.38,debit_card
+TXN00036,P2,Jordan Rivera,2026-06-06,QuickBite Delivery,Food Delivery,Delivery order,-35.97,credit_card
+TXN00037,P2,Jordan Rivera,2026-06-06,QuickBite Delivery,Food Delivery,Delivery order,-36.91,credit_card
+TXN00038,P3,Sam Okafor,2026-06-06,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-27.11,credit_card
+TXN00039,P4,Priya Nair,2026-06-06,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00040,P5,Daniel Wright,2026-06-06,Noodle Theory,Dining Out,Noodle Theory,-25.14,credit_card
+TXN00041,P1,Maya Chen,2026-06-07,Cinema Eight,Entertainment,Cinema Eight,-26.04,credit_card
+TXN00042,P2,Jordan Rivera,2026-06-07,DashDish Delivery,Food Delivery,Delivery order,-31.04,credit_card
+TXN00043,P2,Jordan Rivera,2026-06-07,DashDish Delivery,Food Delivery,Delivery order,-47.57,credit_card
+TXN00044,P2,Jordan Rivera,2026-06-07,DashDish Delivery,Food Delivery,Delivery order,-54.27,credit_card
+TXN00045,P3,Sam Okafor,2026-06-07,FiberNet Internet,Utilities,FiberNet Internet,-64.32,ach
+TXN00046,P5,Daniel Wright,2026-06-07,QuickFuel,Transportation,QuickFuel,-46.05,credit_card
+TXN00047,P1,Maya Chen,2026-06-08,FiberNet Internet,Utilities,FiberNet Internet,-62.53,ach
+TXN00048,P2,Jordan Rivera,2026-06-08,Taco Corner,Dining Out,Taco Corner,-14.3,credit_card
+TXN00049,P2,Jordan Rivera,2026-06-08,QuickFuel,Transportation,QuickFuel,-32.29,credit_card
+TXN00050,P3,Sam Okafor,2026-06-08,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-56.41,credit_card
+TXN00051,P4,Priya Nair,2026-06-08,Cinema Eight,Entertainment,Cinema Eight,-20.36,credit_card
+TXN00052,P4,Priya Nair,2026-06-08,Greenleaf Grocers,Groceries,Greenleaf Grocers,-58.19,debit_card
+TXN00053,P5,Daniel Wright,2026-06-08,Ace Auto Parts,Transportation,Ace Auto Parts,-23.47,credit_card
+TXN00054,P1,Maya Chen,2026-06-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00055,P1,Maya Chen,2026-06-09,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-21.02,credit_card
+TXN00056,P1,Maya Chen,2026-06-09,Cinema Eight,Entertainment,Cinema Eight,-28.0,credit_card
+TXN00057,P1,Maya Chen,2026-06-09,QuickFuel,Transportation,QuickFuel,-35.92,credit_card
+TXN00058,P2,Jordan Rivera,2026-06-09,HomeNest Goods,Shopping,HomeNest Goods,-47.6,credit_card
+TXN00059,P3,Sam Okafor,2026-06-09,Noodle Theory,Dining Out,Noodle Theory,-58.41,credit_card
+TXN00060,P4,Priya Nair,2026-06-09,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.94,credit_card
+TXN00061,P4,Priya Nair,2026-06-09,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00062,P2,Jordan Rivera,2026-06-10,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00063,P3,Sam Okafor,2026-06-10,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.3,credit_card
+TXN00064,P3,Sam Okafor,2026-06-10,QuickFuel,Transportation,QuickFuel,-46.76,credit_card
+TXN00065,P4,Priya Nair,2026-06-10,Taco Corner,Dining Out,Taco Corner,-15.62,credit_card
+TXN00066,P5,Daniel Wright,2026-06-10,FiberNet Internet,Utilities,FiberNet Internet,-72.18,ach
+TXN00067,P2,Jordan Rivera,2026-06-11,Fresh Basket Market,Groceries,Fresh Basket Market,-28.71,debit_card
+TXN00068,P3,Sam Okafor,2026-06-11,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-31.77,credit_card
+TXN00069,P3,Sam Okafor,2026-06-11,Metro Electric,Utilities,Metro Electric,-92.4,ach
+TXN00070,P3,Sam Okafor,2026-06-11,Greenleaf Grocers,Groceries,Greenleaf Grocers,-108.92,debit_card
+TXN00071,P4,Priya Nair,2026-06-11,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00072,P5,Daniel Wright,2026-06-11,Noodle Theory,Dining Out,Noodle Theory,-13.95,credit_card
+TXN00073,P5,Daniel Wright,2026-06-11,Fresh Basket Market,Groceries,Fresh Basket Market,-63.76,debit_card
+TXN00074,P1,Maya Chen,2026-06-12,ValueMart,Groceries,ValueMart,-48.16,debit_card
+TXN00075,P1,Maya Chen,2026-06-12,Fresh Basket Market,Groceries,Fresh Basket Market,-48.36,debit_card
+TXN00076,P1,Maya Chen,2026-06-12,Metro Electric,Utilities,Metro Electric,-78.87,ach
+TXN00077,P2,Jordan Rivera,2026-06-12,DashDish Delivery,Food Delivery,Delivery order,-35.06,credit_card
+TXN00078,P2,Jordan Rivera,2026-06-12,DashDish Delivery,Food Delivery,Delivery order,-37.05,credit_card
+TXN00079,P3,Sam Okafor,2026-06-12,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.19,credit_card
+TXN00080,P4,Priya Nair,2026-06-12,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00081,P5,Daniel Wright,2026-06-12,Delta Renovations,Income,Client payment (invoice),1817.8,direct_deposit
+TXN00082,P5,Daniel Wright,2026-06-12,Valley Power & Light,Utilities,Electric bill,-90.74,ach
+TXN00083,P1,Maya Chen,2026-06-13,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-39.6,credit_card
+TXN00084,P2,Jordan Rivera,2026-06-13,QuickBite Delivery,Food Delivery,Delivery order,-27.45,credit_card
+TXN00085,P2,Jordan Rivera,2026-06-13,QuickBite Delivery,Food Delivery,Delivery order,-57.5,credit_card
+TXN00086,P3,Sam Okafor,2026-06-13,Greenleaf Grocers,Groceries,Greenleaf Grocers,-66.83,debit_card
+TXN00087,P4,Priya Nair,2026-06-13,QuickFuel,Transportation,QuickFuel,-43.54,credit_card
+TXN00088,P4,Priya Nair,2026-06-13,Metro Electric,Utilities,Metro Electric,-58,ach
+TXN00089,P4,Priya Nair,2026-06-13,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00090,P1,Maya Chen,2026-06-14,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00091,P1,Maya Chen,2026-06-14,Cinema Eight,Entertainment,Cinema Eight,-15.63,credit_card
+TXN00092,P1,Maya Chen,2026-06-14,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-31.22,credit_card
+TXN00093,P1,Maya Chen,2026-06-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00094,P2,Jordan Rivera,2026-06-14,RideNow,Transportation,RideNow,-21.96,credit_card
+TXN00095,P2,Jordan Rivera,2026-06-14,DashDish Delivery,Food Delivery,Delivery order,-50.45,credit_card
+TXN00096,P2,Jordan Rivera,2026-06-14,QuickBite Delivery,Food Delivery,Delivery order,-56.25,credit_card
+TXN00097,P4,Priya Nair,2026-06-14,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00098,P5,Daniel Wright,2026-06-14,Greenleaf Grocers,Groceries,Greenleaf Grocers,-77.55,debit_card
+TXN00099,P1,Maya Chen,2026-06-15,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-24.76,credit_card
+TXN00100,P2,Jordan Rivera,2026-06-15,Metro Electric,Utilities,Metro Electric,-60.53,ach
+TXN00101,P3,Sam Okafor,2026-06-15,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00102,P3,Sam Okafor,2026-06-15,HomeNest Goods,Shopping,HomeNest Goods,-81.21,credit_card
+TXN00103,P4,Priya Nair,2026-06-15,Greenleaf Grocers,Groceries,Greenleaf Grocers,-45.85,debit_card
+TXN00104,P4,Priya Nair,2026-06-15,HomeNest Goods,Shopping,HomeNest Goods,-89.51,credit_card
+TXN00105,P2,Jordan Rivera,2026-06-16,Fresh Basket Market,Groceries,Fresh Basket Market,-40.65,debit_card
+TXN00106,P3,Sam Okafor,2026-06-16,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-31.51,credit_card
+TXN00107,P4,Priya Nair,2026-06-16,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.54,credit_card
+TXN00108,P5,Daniel Wright,2026-06-16,Taco Corner,Dining Out,Taco Corner,-37.22,credit_card
+TXN00109,P5,Daniel Wright,2026-06-16,Fresh Basket Market,Groceries,Fresh Basket Market,-59.98,debit_card
+TXN00110,P1,Maya Chen,2026-06-17,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00111,P2,Jordan Rivera,2026-06-17,Greenleaf Grocers,Groceries,Greenleaf Grocers,-27.57,debit_card
+TXN00112,P3,Sam Okafor,2026-06-17,Daily Grind Cafe,Coffee Shops,Coffee purchase,-4.54,credit_card
+TXN00113,P3,Sam Okafor,2026-06-17,Metro Parking,Transportation,Metro Parking,-12.11,credit_card
+TXN00114,P4,Priya Nair,2026-06-17,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00115,P5,Daniel Wright,2026-06-17,ValueMart,Groceries,ValueMart,-51.4,debit_card
+TXN00116,P1,Maya Chen,2026-06-18,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00117,P2,Jordan Rivera,2026-06-18,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00118,P2,Jordan Rivera,2026-06-18,RideNow,Transportation,RideNow,-13.3,credit_card
+TXN00119,P2,Jordan Rivera,2026-06-18,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-18.27,credit_card
+TXN00120,P2,Jordan Rivera,2026-06-18,QuickFuel,Transportation,QuickFuel,-35.43,credit_card
+TXN00121,P3,Sam Okafor,2026-06-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00122,P3,Sam Okafor,2026-06-18,QuickFuel,Transportation,QuickFuel,-40.85,credit_card
+TXN00123,P3,Sam Okafor,2026-06-18,Fresh Basket Market,Groceries,Fresh Basket Market,-93.03,debit_card
+TXN00124,P4,Priya Nair,2026-06-18,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00125,P5,Daniel Wright,2026-06-18,QuickFuel,Transportation,QuickFuel,-54.5,credit_card
+TXN00126,P5,Daniel Wright,2026-06-18,Northstar Mobile,Utilities,Northstar Mobile,-63.22,ach
+TXN00127,P1,Maya Chen,2026-06-19,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00128,P2,Jordan Rivera,2026-06-19,QuickBite Delivery,Food Delivery,Delivery order,-28.31,credit_card
+TXN00129,P2,Jordan Rivera,2026-06-19,QuickFuel,Transportation,QuickFuel,-33.17,credit_card
+TXN00130,P2,Jordan Rivera,2026-06-19,DashDish Delivery,Food Delivery,Delivery order,-42.01,credit_card
+TXN00131,P3,Sam Okafor,2026-06-19,Northstar Mobile,Utilities,Northstar Mobile,-71.7,ach
+TXN00132,P5,Daniel Wright,2026-06-19,HomeNest Goods,Shopping,HomeNest Goods,-69.47,credit_card
+TXN00133,P1,Maya Chen,2026-06-20,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-37.17,credit_card
+TXN00134,P1,Maya Chen,2026-06-20,Northstar Mobile,Utilities,Northstar Mobile,-55,ach
+TXN00135,P2,Jordan Rivera,2026-06-20,QuickBite Delivery,Food Delivery,Delivery order,-26.6,credit_card
+TXN00136,P2,Jordan Rivera,2026-06-20,DashDish Delivery,Food Delivery,Delivery order,-53.59,credit_card
+TXN00137,P3,Sam Okafor,2026-06-20,Noodle Theory,Dining Out,Noodle Theory,-34.66,credit_card
+TXN00138,P3,Sam Okafor,2026-06-20,ValueMart,Groceries,ValueMart,-46.3,debit_card
+TXN00139,P1,Maya Chen,2026-06-21,ValueMart,Groceries,ValueMart,-68.65,debit_card
+TXN00140,P2,Jordan Rivera,2026-06-21,QuickBite Delivery,Food Delivery,Delivery order,-26.67,credit_card
+TXN00141,P2,Jordan Rivera,2026-06-21,QuickBite Delivery,Food Delivery,Delivery order,-35.26,credit_card
+TXN00142,P2,Jordan Rivera,2026-06-21,QuickBite Delivery,Food Delivery,Delivery order,-48.7,credit_card
+TXN00143,P4,Priya Nair,2026-06-21,QuickFuel,Transportation,QuickFuel,-39.48,credit_card
+TXN00144,P4,Priya Nair,2026-06-21,Northstar Mobile,Utilities,Northstar Mobile,-45,ach
+TXN00145,P1,Maya Chen,2026-06-22,Sizzle Grill,Dining Out,Sizzle Grill,-34.57,credit_card
+TXN00146,P1,Maya Chen,2026-06-22,QuickFuel,Transportation,QuickFuel,-43.85,credit_card
+TXN00147,P2,Jordan Rivera,2026-06-22,Northstar Mobile,Utilities,Northstar Mobile,-40,ach
+TXN00148,P3,Sam Okafor,2026-06-22,Fresh Basket Market,Groceries,Fresh Basket Market,-119.39,debit_card
+TXN00149,P5,Daniel Wright,2026-06-22,QuickFuel,Transportation,QuickFuel,-42.6,credit_card
+TXN00150,P5,Daniel Wright,2026-06-22,Fresh Basket Market,Groceries,Fresh Basket Market,-67.64,debit_card
+TXN00151,P1,Maya Chen,2026-06-23,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-31.09,credit_card
+TXN00152,P3,Sam Okafor,2026-06-23,Metro Parking,Transportation,Metro Parking,-15.19,credit_card
+TXN00153,P5,Daniel Wright,2026-06-24,QuickFuel,Transportation,QuickFuel,-49.58,credit_card
+TXN00154,P1,Maya Chen,2026-06-25,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-32.06,credit_card
+TXN00155,P1,Maya Chen,2026-06-25,Greenleaf Grocers,Groceries,Greenleaf Grocers,-73.27,debit_card
+TXN00156,P3,Sam Okafor,2026-06-25,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-45.25,credit_card
+TXN00157,P3,Sam Okafor,2026-06-25,ValueMart,Groceries,ValueMart,-45.82,debit_card
+TXN00158,P4,Priya Nair,2026-06-25,Fresh Basket Market,Groceries,Fresh Basket Market,-41.65,debit_card
+TXN00159,P5,Daniel Wright,2026-06-25,Kline & Associates,Income,Client payment (invoice),1410.25,direct_deposit
+TXN00160,P5,Daniel Wright,2026-06-25,Summit Print Co,Income,Client payment (invoice),961.69,direct_deposit
+TXN00161,P3,Sam Okafor,2026-06-26,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.22,credit_card
+TXN00162,P4,Priya Nair,2026-06-26,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00163,P2,Jordan Rivera,2026-06-27,DashDish Delivery,Food Delivery,Delivery order,-39.94,credit_card
+TXN00164,P2,Jordan Rivera,2026-06-27,QuickBite Delivery,Food Delivery,Delivery order,-42.77,credit_card
+TXN00165,P2,Jordan Rivera,2026-06-27,Greenleaf Grocers,Groceries,Greenleaf Grocers,-50.19,debit_card
+TXN00166,P3,Sam Okafor,2026-06-27,HomeNest Goods,Shopping,HomeNest Goods,-71.74,credit_card
+TXN00167,P4,Priya Nair,2026-06-27,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00168,P5,Daniel Wright,2026-06-27,Overdraft Fee,Bank Fees,Overdraft fee,-35.0,fee
+TXN00169,P5,Daniel Wright,2026-06-27,Greenleaf Grocers,Groceries,Greenleaf Grocers,-46.5,debit_card
+TXN00170,P2,Jordan Rivera,2026-06-28,DashDish Delivery,Food Delivery,Delivery order,-28.44,credit_card
+TXN00171,P2,Jordan Rivera,2026-06-28,QuickBite Delivery,Food Delivery,Delivery order,-33.09,credit_card
+TXN00172,P4,Priya Nair,2026-06-28,Sizzle Grill,Dining Out,Sizzle Grill,-12.85,credit_card
+TXN00173,P1,Maya Chen,2026-06-29,Greenleaf Grocers,Groceries,Greenleaf Grocers,-62.54,debit_card
+TXN00174,P3,Sam Okafor,2026-06-29,QuickFuel,Transportation,QuickFuel,-39.9,credit_card
+TXN00175,P4,Priya Nair,2026-06-29,Fresh Basket Market,Groceries,Fresh Basket Market,-34.96,debit_card
+TXN00176,P3,Sam Okafor,2026-06-30,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00177,P5,Daniel Wright,2026-06-30,Fresh Basket Market,Groceries,Fresh Basket Market,-74.33,debit_card
+TXN00178,P1,Maya Chen,2026-07-01,Lakeside Apartments,Housing,Monthly rent,-1650,ach
+TXN00179,P2,Jordan Rivera,2026-07-01,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-13.13,credit_card
+TXN00180,P2,Jordan Rivera,2026-07-01,Oakview Property Mgmt,Housing,Monthly rent,-1200,ach
+TXN00181,P3,Sam Okafor,2026-07-01,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-55.08,credit_card
+TXN00182,P3,Sam Okafor,2026-07-01,Greenleaf Grocers,Groceries,Greenleaf Grocers,-92.25,debit_card
+TXN00183,P3,Sam Okafor,2026-07-01,Parkview Residences,Housing,Monthly housing payment,-2100,ach
+TXN00184,P4,Priya Nair,2026-07-01,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00185,P4,Priya Nair,2026-07-01,Maple Court Apartments,Housing,Monthly rent,-950,ach
+TXN00186,P5,Daniel Wright,2026-07-01,Elm Street Rentals,Housing,Monthly housing payment,-1350,ach
+TXN00187,P1,Maya Chen,2026-07-02,Noodle Theory,Dining Out,Noodle Theory,-15.61,credit_card
+TXN00188,P2,Jordan Rivera,2026-07-02,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00189,P2,Jordan Rivera,2026-07-02,Fresh Basket Market,Groceries,Fresh Basket Market,-62.02,debit_card
+TXN00190,P3,Sam Okafor,2026-07-02,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.67,credit_card
+TXN00191,P1,Maya Chen,2026-07-03,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00192,P1,Maya Chen,2026-07-03,HomeNest Goods,Shopping,HomeNest Goods,-69.68,credit_card
+TXN00193,P2,Jordan Rivera,2026-07-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00194,P2,Jordan Rivera,2026-07-03,DashDish Delivery,Food Delivery,Delivery order,-33.56,credit_card
+TXN00195,P2,Jordan Rivera,2026-07-03,DashDish Delivery,Food Delivery,Delivery order,-34.19,credit_card
+TXN00196,P3,Sam Okafor,2026-07-03,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.77,credit_card
+TXN00197,P5,Daniel Wright,2026-07-03,Pagebound Books,Entertainment,Pagebound Books,-26.76,credit_card
+TXN00198,P5,Daniel Wright,2026-07-03,QuickFuel,Transportation,QuickFuel,-47.79,credit_card
+TXN00199,P1,Maya Chen,2026-07-04,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00200,P1,Maya Chen,2026-07-04,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00201,P2,Jordan Rivera,2026-07-04,DashDish Delivery,Food Delivery,Delivery order,-31.67,credit_card
+TXN00202,P2,Jordan Rivera,2026-07-04,QuickBite Delivery,Food Delivery,Delivery order,-40.85,credit_card
+TXN00203,P3,Sam Okafor,2026-07-04,Metro Parking,Transportation,Metro Parking,-13.18,credit_card
+TXN00204,P5,Daniel Wright,2026-07-04,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-22.49,credit_card
+TXN00205,P5,Daniel Wright,2026-07-04,Ace Auto Parts,Transportation,Ace Auto Parts,-35.58,credit_card
+TXN00206,P5,Daniel Wright,2026-07-04,QuickFuel,Transportation,QuickFuel,-35.69,credit_card
+TXN00207,P1,Maya Chen,2026-07-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00208,P1,Maya Chen,2026-07-05,ValueMart,Groceries,ValueMart,-39.37,debit_card
+TXN00209,P2,Jordan Rivera,2026-07-05,QuickBite Delivery,Food Delivery,Delivery order,-30.83,credit_card
+TXN00210,P2,Jordan Rivera,2026-07-05,QuickBite Delivery,Food Delivery,Delivery order,-47.8,credit_card
+TXN00211,P2,Jordan Rivera,2026-07-05,QuickBite Delivery,Food Delivery,Delivery order,-53.66,credit_card
+TXN00212,P3,Sam Okafor,2026-07-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00213,P3,Sam Okafor,2026-07-05,Fresh Basket Market,Groceries,Fresh Basket Market,-99.28,debit_card
+TXN00214,P4,Priya Nair,2026-07-05,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00215,P4,Priya Nair,2026-07-05,QuickFuel,Transportation,QuickFuel,-34.83,credit_card
+TXN00216,P5,Daniel Wright,2026-07-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00217,P5,Daniel Wright,2026-07-05,ValueMart,Groceries,ValueMart,-67.48,debit_card
+TXN00218,P2,Jordan Rivera,2026-07-06,DashDish Delivery,Food Delivery,Delivery order,-18.98,credit_card
+TXN00219,P3,Sam Okafor,2026-07-06,Pagebound Books,Entertainment,Pagebound Books,-15.73,credit_card
+TXN00220,P4,Priya Nair,2026-07-06,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00221,P4,Priya Nair,2026-07-06,Fresh Basket Market,Groceries,Fresh Basket Market,-35.74,debit_card
+TXN00222,P5,Daniel Wright,2026-07-06,QuickFuel,Transportation,QuickFuel,-52.23,credit_card
+TXN00223,P1,Maya Chen,2026-07-07,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-24.46,credit_card
+TXN00224,P2,Jordan Rivera,2026-07-07,QuickFuel,Transportation,QuickFuel,-31.03,credit_card
+TXN00225,P3,Sam Okafor,2026-07-07,Greenleaf Grocers,Groceries,Greenleaf Grocers,-64.42,debit_card
+TXN00226,P3,Sam Okafor,2026-07-07,FiberNet Internet,Utilities,FiberNet Internet,-66.97,ach
+TXN00227,P1,Maya Chen,2026-07-08,FiberNet Internet,Utilities,FiberNet Internet,-66.59,ach
+TXN00228,P1,Maya Chen,2026-07-08,Fresh Basket Market,Groceries,Fresh Basket Market,-82.83,debit_card
+TXN00229,P2,Jordan Rivera,2026-07-08,Fresh Basket Market,Groceries,Fresh Basket Market,-55.13,debit_card
+TXN00230,P4,Priya Nair,2026-07-08,Taco Corner,Dining Out,Taco Corner,-13.05,credit_card
+TXN00231,P5,Daniel Wright,2026-07-08,Delta Renovations,Income,Client payment (invoice),1940.33,direct_deposit
+TXN00232,P1,Maya Chen,2026-07-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00233,P1,Maya Chen,2026-07-09,QuickFuel,Transportation,QuickFuel,-34.49,credit_card
+TXN00234,P2,Jordan Rivera,2026-07-09,DashDish Delivery,Food Delivery,Delivery order,-19.57,credit_card
+TXN00235,P3,Sam Okafor,2026-07-09,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.53,credit_card
+TXN00236,P4,Priya Nair,2026-07-09,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00237,P5,Daniel Wright,2026-07-09,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-32.83,credit_card
+TXN00238,P2,Jordan Rivera,2026-07-10,DashDish Delivery,Food Delivery,Delivery order,-27.82,credit_card
+TXN00239,P2,Jordan Rivera,2026-07-10,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00240,P3,Sam Okafor,2026-07-10,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.68,credit_card
+TXN00241,P3,Sam Okafor,2026-07-10,Greenleaf Grocers,Groceries,Greenleaf Grocers,-104.99,debit_card
+TXN00242,P4,Priya Nair,2026-07-10,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00243,P4,Priya Nair,2026-07-10,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00244,P5,Daniel Wright,2026-07-10,FiberNet Internet,Utilities,FiberNet Internet,-67.22,ach
+TXN00245,P2,Jordan Rivera,2026-07-11,QuickBite Delivery,Food Delivery,Delivery order,-40.81,credit_card
+TXN00246,P2,Jordan Rivera,2026-07-11,DashDish Delivery,Food Delivery,Delivery order,-45.68,credit_card
+TXN00247,P3,Sam Okafor,2026-07-11,Metro Electric,Utilities,Metro Electric,-90.86,ach
+TXN00248,P4,Priya Nair,2026-07-11,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00249,P5,Daniel Wright,2026-07-11,Fresh Basket Market,Groceries,Fresh Basket Market,-82.1,debit_card
+TXN00250,P1,Maya Chen,2026-07-12,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00251,P1,Maya Chen,2026-07-12,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-22.9,credit_card
+TXN00252,P1,Maya Chen,2026-07-12,Fresh Basket Market,Groceries,Fresh Basket Market,-73.08,debit_card
+TXN00253,P1,Maya Chen,2026-07-12,Metro Electric,Utilities,Metro Electric,-74.92,ach
+TXN00254,P2,Jordan Rivera,2026-07-12,DashDish Delivery,Food Delivery,Delivery order,-36.29,credit_card
+TXN00255,P2,Jordan Rivera,2026-07-12,DashDish Delivery,Food Delivery,Delivery order,-40.39,credit_card
+TXN00256,P2,Jordan Rivera,2026-07-12,QuickBite Delivery,Food Delivery,Delivery order,-42.04,credit_card
+TXN00257,P3,Sam Okafor,2026-07-12,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-43.06,credit_card
+TXN00258,P3,Sam Okafor,2026-07-12,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-49.99,credit_card
+TXN00259,P5,Daniel Wright,2026-07-12,Valley Power & Light,Utilities,Electric bill,-94.81,ach
+TXN00260,P1,Maya Chen,2026-07-13,Taco Corner,Dining Out,Taco Corner,-21.18,credit_card
+TXN00261,P3,Sam Okafor,2026-07-13,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.9,credit_card
+TXN00262,P4,Priya Nair,2026-07-13,Metro Electric,Utilities,Metro Electric,-58,ach
+TXN00263,P5,Daniel Wright,2026-07-13,Kline & Associates,Income,Client payment (invoice),2142.09,direct_deposit
+TXN00264,P5,Daniel Wright,2026-07-13,Fresh Basket Market,Groceries,Fresh Basket Market,-76.42,debit_card
+TXN00265,P1,Maya Chen,2026-07-14,Fresh Basket Market,Groceries,Fresh Basket Market,-29.64,debit_card
+TXN00266,P1,Maya Chen,2026-07-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00267,P3,Sam Okafor,2026-07-14,Taco Corner,Dining Out,Taco Corner,-31.14,credit_card
+TXN00268,P3,Sam Okafor,2026-07-14,QuickFuel,Transportation,QuickFuel,-49.06,credit_card
+TXN00269,P2,Jordan Rivera,2026-07-15,Metro Electric,Utilities,Metro Electric,-60.1,ach
+TXN00270,P3,Sam Okafor,2026-07-15,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00271,P3,Sam Okafor,2026-07-15,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.8,credit_card
+TXN00272,P4,Priya Nair,2026-07-15,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.39,credit_card
+TXN00273,P4,Priya Nair,2026-07-15,Pagebound Books,Entertainment,Pagebound Books,-30.04,credit_card
+TXN00274,P1,Maya Chen,2026-07-16,Sizzle Grill,Dining Out,Sizzle Grill,-37.97,credit_card
+TXN00275,P1,Maya Chen,2026-07-16,Taco Corner,Dining Out,Taco Corner,-40.72,credit_card
+TXN00276,P2,Jordan Rivera,2026-07-16,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00277,P2,Jordan Rivera,2026-07-16,RideNow,Transportation,RideNow,-12.59,credit_card
+TXN00278,P2,Jordan Rivera,2026-07-16,Fresh Basket Market,Groceries,Fresh Basket Market,-63.06,debit_card
+TXN00279,P4,Priya Nair,2026-07-16,Cinema Eight,Entertainment,Cinema Eight,-18.31,credit_card
+TXN00280,P4,Priya Nair,2026-07-16,Fresh Basket Market,Groceries,Fresh Basket Market,-32.59,debit_card
+TXN00281,P5,Daniel Wright,2026-07-16,Pinecrest Dental,Income,Client payment (invoice),1352.25,direct_deposit
+TXN00282,P5,Daniel Wright,2026-07-16,Greenleaf Grocers,Groceries,Greenleaf Grocers,-42.38,debit_card
+TXN00283,P5,Daniel Wright,2026-07-16,HomeNest Goods,Shopping,HomeNest Goods,-64.02,credit_card
+TXN00284,P1,Maya Chen,2026-07-17,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00285,P1,Maya Chen,2026-07-18,HomeNest Goods,Shopping,HomeNest Goods,-31.23,credit_card
+TXN00286,P2,Jordan Rivera,2026-07-18,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-10.67,credit_card
+TXN00287,P2,Jordan Rivera,2026-07-18,DashDish Delivery,Food Delivery,Delivery order,-27.25,credit_card
+TXN00288,P2,Jordan Rivera,2026-07-18,DashDish Delivery,Food Delivery,Delivery order,-37.64,credit_card
+TXN00289,P2,Jordan Rivera,2026-07-18,QuickBite Delivery,Food Delivery,Delivery order,-57.71,credit_card
+TXN00290,P3,Sam Okafor,2026-07-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00291,P3,Sam Okafor,2026-07-18,Fresh Basket Market,Groceries,Fresh Basket Market,-37.74,debit_card
+TXN00292,P5,Daniel Wright,2026-07-18,Northstar Mobile,Utilities,Northstar Mobile,-62.86,ach
+TXN00293,P2,Jordan Rivera,2026-07-19,RideNow,Transportation,RideNow,-21.7,credit_card
+TXN00294,P3,Sam Okafor,2026-07-19,Northstar Mobile,Utilities,Northstar Mobile,-71.57,ach
+TXN00295,P4,Priya Nair,2026-07-19,Noodle Theory,Dining Out,Noodle Theory,-18.68,credit_card
+TXN00296,P4,Priya Nair,2026-07-19,QuickFuel,Transportation,QuickFuel,-39.67,credit_card
+TXN00297,P5,Daniel Wright,2026-07-19,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-23.62,credit_card
+TXN00298,P1,Maya Chen,2026-07-20,Northstar Mobile,Utilities,Northstar Mobile,-55,ach
+TXN00299,P2,Jordan Rivera,2026-07-20,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-10.97,credit_card
+TXN00300,P2,Jordan Rivera,2026-07-20,Cinema Eight,Entertainment,Cinema Eight,-16.94,credit_card
+TXN00301,P3,Sam Okafor,2026-07-20,Fresh Basket Market,Groceries,Fresh Basket Market,-85.49,debit_card
+TXN00302,P4,Priya Nair,2026-07-20,Greenleaf Grocers,Groceries,Greenleaf Grocers,-34.78,debit_card
+TXN00303,P5,Daniel Wright,2026-07-20,QuickFuel,Transportation,QuickFuel,-47.97,credit_card
+TXN00304,P3,Sam Okafor,2026-07-21,QuickFuel,Transportation,QuickFuel,-50.93,credit_card
+TXN00305,P4,Priya Nair,2026-07-21,Northstar Mobile,Utilities,Northstar Mobile,-45,ach
+TXN00306,P4,Priya Nair,2026-07-21,Greenleaf Grocers,Groceries,Greenleaf Grocers,-67.96,debit_card
+TXN00307,P2,Jordan Rivera,2026-07-22,Northstar Mobile,Utilities,Northstar Mobile,-40,ach
+TXN00308,P3,Sam Okafor,2026-07-22,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.73,credit_card
+TXN00309,P4,Priya Nair,2026-07-22,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.99,credit_card
+TXN00310,P1,Maya Chen,2026-07-23,QuickFuel,Transportation,QuickFuel,-38.76,credit_card
+TXN00311,P1,Maya Chen,2026-07-23,ValueMart,Groceries,ValueMart,-84.93,debit_card
+TXN00312,P2,Jordan Rivera,2026-07-23,DashDish Delivery,Food Delivery,Delivery order,-20.68,credit_card
+TXN00313,P5,Daniel Wright,2026-07-23,Sizzle Grill,Dining Out,Sizzle Grill,-14.67,credit_card
+TXN00314,P2,Jordan Rivera,2026-07-24,QuickFuel,Transportation,QuickFuel,-35.5,credit_card
+TXN00315,P2,Jordan Rivera,2026-07-24,DashDish Delivery,Food Delivery,Delivery order,-43.85,credit_card
+TXN00316,P3,Sam Okafor,2026-07-24,Fresh Basket Market,Groceries,Fresh Basket Market,-55.46,debit_card
+TXN00317,P4,Priya Nair,2026-07-24,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00318,P1,Maya Chen,2026-07-25,Sizzle Grill,Dining Out,Sizzle Grill,-38.14,credit_card
+TXN00319,P2,Jordan Rivera,2026-07-25,DashDish Delivery,Food Delivery,Delivery order,-36.67,credit_card
+TXN00320,P2,Jordan Rivera,2026-07-25,QuickFuel,Transportation,QuickFuel,-37.66,credit_card
+TXN00321,P2,Jordan Rivera,2026-07-25,Greenleaf Grocers,Groceries,Greenleaf Grocers,-48.13,debit_card
+TXN00322,P2,Jordan Rivera,2026-07-25,DashDish Delivery,Food Delivery,Delivery order,-55.34,credit_card
+TXN00323,P3,Sam Okafor,2026-07-25,QuickFuel,Transportation,QuickFuel,-59.26,credit_card
+TXN00324,P4,Priya Nair,2026-07-25,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00325,P5,Daniel Wright,2026-07-25,Summit Print Co,Income,Client payment (invoice),553.52,direct_deposit
+TXN00326,P5,Daniel Wright,2026-07-25,Greenleaf Grocers,Groceries,Greenleaf Grocers,-52.41,debit_card
+TXN00327,P1,Maya Chen,2026-07-26,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00328,P2,Jordan Rivera,2026-07-26,QuickBite Delivery,Food Delivery,Delivery order,-30.13,credit_card
+TXN00329,P2,Jordan Rivera,2026-07-26,DashDish Delivery,Food Delivery,Delivery order,-35.91,credit_card
+TXN00330,P2,Jordan Rivera,2026-07-26,QuickBite Delivery,Food Delivery,Delivery order,-46.59,credit_card
+TXN00331,P3,Sam Okafor,2026-07-26,Noodle Theory,Dining Out,Noodle Theory,-49.13,credit_card
+TXN00332,P4,Priya Nair,2026-07-26,Noodle Theory,Dining Out,Noodle Theory,-12.54,credit_card
+TXN00333,P5,Daniel Wright,2026-07-26,Greenleaf Grocers,Groceries,Greenleaf Grocers,-48.33,debit_card
+TXN00334,P1,Maya Chen,2026-07-27,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-44.33,credit_card
+TXN00335,P2,Jordan Rivera,2026-07-27,Target Plus,Shopping,Target Plus,-29.56,credit_card
+TXN00336,P3,Sam Okafor,2026-07-27,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.89,credit_card
+TXN00337,P4,Priya Nair,2026-07-27,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00338,P5,Daniel Wright,2026-07-27,QuickFuel,Transportation,QuickFuel,-52.87,credit_card
+TXN00339,P1,Maya Chen,2026-07-28,Noodle Theory,Dining Out,Noodle Theory,-29.15,credit_card
+TXN00340,P1,Maya Chen,2026-07-28,Sizzle Grill,Dining Out,Sizzle Grill,-33.88,credit_card
+TXN00341,P2,Jordan Rivera,2026-07-28,Fresh Basket Market,Groceries,Fresh Basket Market,-67.55,debit_card
+TXN00342,P3,Sam Okafor,2026-07-28,Metro Parking,Transportation,Metro Parking,-8.55,credit_card
+TXN00343,P3,Sam Okafor,2026-07-28,ValueMart,Groceries,ValueMart,-38.76,debit_card
+TXN00344,P4,Priya Nair,2026-07-28,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.4,credit_card
+TXN00345,P1,Maya Chen,2026-07-29,Cinema Eight,Entertainment,Cinema Eight,-29.1,credit_card
+TXN00346,P2,Jordan Rivera,2026-07-29,Fresh Basket Market,Groceries,Fresh Basket Market,-41.11,debit_card
+TXN00347,P3,Sam Okafor,2026-07-29,Cinema Eight,Entertainment,Cinema Eight,-16.97,credit_card
+TXN00348,P4,Priya Nair,2026-07-29,Sizzle Grill,Dining Out,Sizzle Grill,-22.85,credit_card
+TXN00349,P1,Maya Chen,2026-07-30,ValueMart,Groceries,ValueMart,-66.57,debit_card
+TXN00350,P2,Jordan Rivera,2026-07-30,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00351,P1,Maya Chen,2026-07-31,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00352,P1,Maya Chen,2026-07-31,QuickFuel,Transportation,QuickFuel,-44.22,credit_card
+TXN00353,P3,Sam Okafor,2026-07-31,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00354,P3,Sam Okafor,2026-07-31,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.88,credit_card
+TXN00355,P3,Sam Okafor,2026-07-31,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-42.32,credit_card
+TXN00356,P4,Priya Nair,2026-07-31,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00357,P5,Daniel Wright,2026-07-31,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-12.0,credit_card
+TXN00358,P1,Maya Chen,2026-08-01,Lakeside Apartments,Housing,Monthly rent,-1650,ach
+TXN00359,P2,Jordan Rivera,2026-08-01,Oakview Property Mgmt,Housing,Monthly rent,-1200,ach
+TXN00360,P3,Sam Okafor,2026-08-01,ValueMart,Groceries,ValueMart,-109.14,debit_card
+TXN00361,P3,Sam Okafor,2026-08-01,Parkview Residences,Housing,Monthly housing payment,-2100,ach
+TXN00362,P4,Priya Nair,2026-08-01,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00363,P4,Priya Nair,2026-08-01,Maple Court Apartments,Housing,Monthly rent,-950,ach
+TXN00364,P5,Daniel Wright,2026-08-01,Elm Street Rentals,Housing,Monthly housing payment,-1350,ach
+TXN00365,P1,Maya Chen,2026-08-02,QuickFuel,Transportation,QuickFuel,-42.58,credit_card
+TXN00366,P2,Jordan Rivera,2026-08-02,Taco Corner,Dining Out,Taco Corner,-15.56,credit_card
+TXN00367,P2,Jordan Rivera,2026-08-02,RideNow,Transportation,RideNow,-16.19,credit_card
+TXN00368,P2,Jordan Rivera,2026-08-02,DashDish Delivery,Food Delivery,Delivery order,-37.6,credit_card
+TXN00369,P2,Jordan Rivera,2026-08-02,QuickBite Delivery,Food Delivery,Delivery order,-42.27,credit_card
+TXN00370,P2,Jordan Rivera,2026-08-02,DashDish Delivery,Food Delivery,Delivery order,-56.44,credit_card
+TXN00371,P4,Priya Nair,2026-08-02,Fresh Basket Market,Groceries,Fresh Basket Market,-51.43,debit_card
+TXN00372,P5,Daniel Wright,2026-08-02,Fresh Basket Market,Groceries,Fresh Basket Market,-26.6,debit_card
+TXN00373,P1,Maya Chen,2026-08-03,QuickFuel,Transportation,QuickFuel,-45.69,credit_card
+TXN00374,P2,Jordan Rivera,2026-08-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00375,P2,Jordan Rivera,2026-08-03,Fresh Basket Market,Groceries,Fresh Basket Market,-52.8,debit_card
+TXN00376,P3,Sam Okafor,2026-08-03,QuickFuel,Transportation,QuickFuel,-49.06,credit_card
+TXN00377,P4,Priya Nair,2026-08-03,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00378,P5,Daniel Wright,2026-08-03,Target Plus,Shopping,Target Plus,-65.11,credit_card
+TXN00379,P1,Maya Chen,2026-08-04,ValueMart,Groceries,ValueMart,-74.07,debit_card
+TXN00380,P2,Jordan Rivera,2026-08-04,HomeNest Goods,Shopping,HomeNest Goods,-98.54,credit_card
+TXN00381,P3,Sam Okafor,2026-08-04,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.79,credit_card
+TXN00382,P3,Sam Okafor,2026-08-04,Noodle Theory,Dining Out,Noodle Theory,-31.85,credit_card
+TXN00383,P4,Priya Nair,2026-08-04,QuickFuel,Transportation,QuickFuel,-36.13,credit_card
+TXN00384,P1,Maya Chen,2026-08-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00385,P1,Maya Chen,2026-08-05,Taco Corner,Dining Out,Taco Corner,-19.37,credit_card
+TXN00386,P3,Sam Okafor,2026-08-05,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.78,credit_card
+TXN00387,P3,Sam Okafor,2026-08-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00388,P5,Daniel Wright,2026-08-05,Harbor Logistics,Income,Client payment (invoice),2145.77,direct_deposit
+TXN00389,P5,Daniel Wright,2026-08-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00390,P1,Maya Chen,2026-08-06,Greenleaf Grocers,Groceries,Greenleaf Grocers,-54.78,debit_card
+TXN00391,P2,Jordan Rivera,2026-08-06,QuickFuel,Transportation,QuickFuel,-32.23,credit_card
+TXN00392,P3,Sam Okafor,2026-08-06,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.04,credit_card
+TXN00393,P3,Sam Okafor,2026-08-06,Metro Parking,Transportation,Metro Parking,-13.92,credit_card
+TXN00394,P4,Priya Nair,2026-08-06,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00395,P1,Maya Chen,2026-08-07,Sizzle Grill,Dining Out,Sizzle Grill,-38.89,credit_card
+TXN00396,P2,Jordan Rivera,2026-08-07,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-16.7,credit_card
+TXN00397,P2,Jordan Rivera,2026-08-07,Fresh Basket Market,Groceries,Fresh Basket Market,-24.43,debit_card
+TXN00398,P2,Jordan Rivera,2026-08-07,DashDish Delivery,Food Delivery,Delivery order,-42.25,credit_card
+TXN00399,P3,Sam Okafor,2026-08-07,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.86,credit_card
+TXN00400,P3,Sam Okafor,2026-08-07,FiberNet Internet,Utilities,FiberNet Internet,-63.42,ach
+TXN00401,P3,Sam Okafor,2026-08-07,Fresh Basket Market,Groceries,Fresh Basket Market,-99.12,debit_card
+TXN00402,P4,Priya Nair,2026-08-07,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00403,P5,Daniel Wright,2026-08-07,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-28.58,credit_card
+TXN00404,P1,Maya Chen,2026-08-08,FiberNet Internet,Utilities,FiberNet Internet,-66.06,ach
+TXN00405,P2,Jordan Rivera,2026-08-08,DashDish Delivery,Food Delivery,Delivery order,-31.19,credit_card
+TXN00406,P2,Jordan Rivera,2026-08-08,DashDish Delivery,Food Delivery,Delivery order,-45.11,credit_card
+TXN00407,P2,Jordan Rivera,2026-08-08,DashDish Delivery,Food Delivery,Delivery order,-47.18,credit_card
+TXN00408,P4,Priya Nair,2026-08-08,Fresh Basket Market,Groceries,Fresh Basket Market,-32.61,debit_card
+TXN00409,P4,Priya Nair,2026-08-08,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00410,P5,Daniel Wright,2026-08-08,Fresh Basket Market,Groceries,Fresh Basket Market,-46.38,debit_card
+TXN00411,P5,Daniel Wright,2026-08-08,QuickFuel,Transportation,QuickFuel,-57.6,credit_card
+TXN00412,P1,Maya Chen,2026-08-09,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00413,P1,Maya Chen,2026-08-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00414,P2,Jordan Rivera,2026-08-09,QuickFuel,Transportation,QuickFuel,-28.64,credit_card
+TXN00415,P2,Jordan Rivera,2026-08-09,DashDish Delivery,Food Delivery,Delivery order,-39.15,credit_card
+TXN00416,P2,Jordan Rivera,2026-08-09,DashDish Delivery,Food Delivery,Delivery order,-49.08,credit_card
+TXN00417,P2,Jordan Rivera,2026-08-09,DashDish Delivery,Food Delivery,Delivery order,-57.03,credit_card
+TXN00418,P3,Sam Okafor,2026-08-09,QuickFuel,Transportation,QuickFuel,-40.75,credit_card
+TXN00419,P3,Sam Okafor,2026-08-09,Fresh Basket Market,Groceries,Fresh Basket Market,-46.91,debit_card
+TXN00420,P4,Priya Nair,2026-08-09,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00421,P2,Jordan Rivera,2026-08-10,Cinema Eight,Entertainment,Cinema Eight,-20.86,credit_card
+TXN00422,P2,Jordan Rivera,2026-08-10,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00423,P3,Sam Okafor,2026-08-10,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.66,credit_card
+TXN00424,P3,Sam Okafor,2026-08-10,QuickFuel,Transportation,QuickFuel,-51.52,credit_card
+TXN00425,P4,Priya Nair,2026-08-10,Greenleaf Grocers,Groceries,Greenleaf Grocers,-27.31,debit_card
+TXN00426,P5,Daniel Wright,2026-08-10,FiberNet Internet,Utilities,FiberNet Internet,-69.37,ach
+TXN00427,P5,Daniel Wright,2026-08-10,Greenleaf Grocers,Groceries,Greenleaf Grocers,-76.53,debit_card
+TXN00428,P1,Maya Chen,2026-08-11,Fresh Basket Market,Groceries,Fresh Basket Market,-81.88,debit_card
+TXN00429,P2,Jordan Rivera,2026-08-11,Fresh Basket Market,Groceries,Fresh Basket Market,-25.29,debit_card
+TXN00430,P3,Sam Okafor,2026-08-11,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.56,credit_card
+TXN00431,P3,Sam Okafor,2026-08-11,ValueMart,Groceries,ValueMart,-83.97,debit_card
+TXN00432,P3,Sam Okafor,2026-08-11,Metro Electric,Utilities,Metro Electric,-88.9,ach
+TXN00433,P4,Priya Nair,2026-08-11,Taco Corner,Dining Out,Taco Corner,-17.74,credit_card
+TXN00434,P4,Priya Nair,2026-08-11,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-28.71,credit_card
+TXN00435,P1,Maya Chen,2026-08-12,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00436,P1,Maya Chen,2026-08-12,Sizzle Grill,Dining Out,Sizzle Grill,-32.52,credit_card
+TXN00437,P1,Maya Chen,2026-08-12,Metro Electric,Utilities,Metro Electric,-78.48,ach
+TXN00438,P4,Priya Nair,2026-08-12,Noodle Theory,Dining Out,Noodle Theory,-12.55,credit_card
+TXN00439,P5,Daniel Wright,2026-08-12,Valley Power & Light,Utilities,Electric bill,-161.99,ach
+TXN00440,P2,Jordan Rivera,2026-08-13,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00441,P4,Priya Nair,2026-08-13,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.04,credit_card
+TXN00442,P4,Priya Nair,2026-08-13,Metro Electric,Utilities,Metro Electric,-58,ach
+TXN00443,P4,Priya Nair,2026-08-13,Greenleaf Grocers,Groceries,Greenleaf Grocers,-61.13,debit_card
+TXN00444,P5,Daniel Wright,2026-08-13,Taco Corner,Dining Out,Taco Corner,-21.45,credit_card
+TXN00445,P5,Daniel Wright,2026-08-13,QuickFuel,Transportation,QuickFuel,-44.97,credit_card
+TXN00446,P1,Maya Chen,2026-08-14,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00447,P1,Maya Chen,2026-08-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00448,P2,Jordan Rivera,2026-08-14,DashDish Delivery,Food Delivery,Delivery order,-37.77,credit_card
+TXN00449,P3,Sam Okafor,2026-08-14,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00450,P3,Sam Okafor,2026-08-14,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.39,credit_card
+TXN00451,P3,Sam Okafor,2026-08-14,ValueMart,Groceries,ValueMart,-100.67,debit_card
+TXN00452,P5,Daniel Wright,2026-08-14,Kline & Associates,Income,Client payment (invoice),1623.95,direct_deposit
+TXN00453,P5,Daniel Wright,2026-08-14,Noodle Theory,Dining Out,Noodle Theory,-29.02,credit_card
+TXN00454,P5,Daniel Wright,2026-08-14,Cinema Eight,Entertainment,Cinema Eight,-31.38,credit_card
+TXN00455,P5,Daniel Wright,2026-08-14,Greenleaf Grocers,Groceries,Greenleaf Grocers,-80.47,debit_card
+TXN00456,P2,Jordan Rivera,2026-08-15,Metro Electric,Utilities,Metro Electric,-59.67,ach
+TXN00457,P5,Daniel Wright,2026-08-15,QuickFuel,Transportation,QuickFuel,-36.2,credit_card
+TXN00458,P5,Daniel Wright,2026-08-15,QuickFuel,Transportation,QuickFuel,-47.56,credit_card
+TXN00459,P1,Maya Chen,2026-08-16,Fresh Basket Market,Groceries,Fresh Basket Market,-80.15,debit_card
+TXN00460,P3,Sam Okafor,2026-08-16,Noodle Theory,Dining Out,Noodle Theory,-38.97,credit_card
+TXN00461,P4,Priya Nair,2026-08-17,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-14.45,credit_card
+TXN00462,P4,Priya Nair,2026-08-17,Greenleaf Grocers,Groceries,Greenleaf Grocers,-24.38,debit_card
+TXN00463,P2,Jordan Rivera,2026-08-18,Greenleaf Grocers,Groceries,Greenleaf Grocers,-59.17,debit_card
+TXN00464,P2,Jordan Rivera,2026-08-18,Fresh Basket Market,Groceries,Fresh Basket Market,-61.03,debit_card
+TXN00465,P3,Sam Okafor,2026-08-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00466,P3,Sam Okafor,2026-08-18,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.19,credit_card
+TXN00467,P3,Sam Okafor,2026-08-18,Greenleaf Grocers,Groceries,Greenleaf Grocers,-109.48,debit_card
+TXN00468,P5,Daniel Wright,2026-08-18,Northstar Mobile,Utilities,Northstar Mobile,-64.33,ach
+TXN00469,P3,Sam Okafor,2026-08-19,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.88,credit_card
+TXN00470,P3,Sam Okafor,2026-08-19,Metro Parking,Transportation,Metro Parking,-9.54,credit_card
+TXN00471,P3,Sam Okafor,2026-08-19,Northstar Mobile,Utilities,Northstar Mobile,-72.56,ach
+TXN00472,P5,Daniel Wright,2026-08-19,QuickFuel,Transportation,QuickFuel,-36.66,credit_card
+TXN00473,P5,Daniel Wright,2026-08-19,Ace Auto Parts,Transportation,Brake pads,-142.37,debit_card
+TXN00474,P5,Daniel Wright,2026-08-19,Ace Auto Parts,Transportation,Brake pads,-142.37,debit_card
+TXN00475,P1,Maya Chen,2026-08-20,Northstar Mobile,Utilities,Northstar Mobile,-55,ach
+TXN00476,P1,Maya Chen,2026-08-20,Target Plus,Shopping,Target Plus,-62.62,credit_card
+TXN00477,P1,Maya Chen,2026-08-20,Fresh Basket Market,Groceries,Fresh Basket Market,-65.35,debit_card
+TXN00478,P3,Sam Okafor,2026-08-20,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.74,credit_card
+TXN00479,P5,Daniel Wright,2026-08-20,Greenleaf Grocers,Groceries,Greenleaf Grocers,-85.66,debit_card
+TXN00480,P1,Maya Chen,2026-08-21,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-26.69,credit_card
+TXN00481,P3,Sam Okafor,2026-08-21,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.78,credit_card
+TXN00482,P4,Priya Nair,2026-08-21,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00483,P4,Priya Nair,2026-08-21,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00484,P4,Priya Nair,2026-08-21,Northstar Mobile,Utilities,Northstar Mobile,-45,ach
+TXN00485,P1,Maya Chen,2026-08-22,Noodle Theory,Dining Out,Noodle Theory,-16.43,credit_card
+TXN00486,P1,Maya Chen,2026-08-22,Noodle Theory,Dining Out,Noodle Theory,-17.26,credit_card
+TXN00487,P2,Jordan Rivera,2026-08-22,Northstar Mobile,Utilities,Northstar Mobile,-40,ach
+TXN00488,P2,Jordan Rivera,2026-08-22,QuickBite Delivery,Food Delivery,Delivery order,-43.75,credit_card
+TXN00489,P2,Jordan Rivera,2026-08-22,DashDish Delivery,Food Delivery,Delivery order,-46.52,credit_card
+TXN00490,P2,Jordan Rivera,2026-08-22,DashDish Delivery,Food Delivery,Delivery order,-53.94,credit_card
+TXN00491,P3,Sam Okafor,2026-08-22,Taco Corner,Dining Out,Taco Corner,-28.81,credit_card
+TXN00492,P3,Sam Okafor,2026-08-22,ValueMart,Groceries,ValueMart,-53.79,debit_card
+TXN00493,P4,Priya Nair,2026-08-22,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00494,P1,Maya Chen,2026-08-23,Pagebound Books,Entertainment,Pagebound Books,-33.54,credit_card
+TXN00495,P1,Maya Chen,2026-08-23,Fresh Basket Market,Groceries,Fresh Basket Market,-58.58,debit_card
+TXN00496,P2,Jordan Rivera,2026-08-23,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-18.68,credit_card
+TXN00497,P2,Jordan Rivera,2026-08-23,RideNow,Transportation,RideNow,-21.27,credit_card
+TXN00498,P2,Jordan Rivera,2026-08-23,DashDish Delivery,Food Delivery,Delivery order,-34.73,credit_card
+TXN00499,P2,Jordan Rivera,2026-08-23,DashDish Delivery,Food Delivery,Delivery order,-35.12,credit_card
+TXN00500,P2,Jordan Rivera,2026-08-23,QuickFuel,Transportation,QuickFuel,-35.48,credit_card
+TXN00501,P2,Jordan Rivera,2026-08-23,DashDish Delivery,Food Delivery,Delivery order,-52.59,credit_card
+TXN00502,P3,Sam Okafor,2026-08-23,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-58.59,credit_card
+TXN00503,P4,Priya Nair,2026-08-23,QuickFuel,Transportation,QuickFuel,-36.33,credit_card
+TXN00504,P1,Maya Chen,2026-08-24,Cinema Eight,Entertainment,Cinema Eight,-16.14,credit_card
+TXN00505,P3,Sam Okafor,2026-08-24,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.17,credit_card
+TXN00506,P3,Sam Okafor,2026-08-24,Cinema Eight,Entertainment,Cinema Eight,-29.94,credit_card
+TXN00507,P3,Sam Okafor,2026-08-24,ValueMart,Groceries,ValueMart,-115.62,debit_card
+TXN00508,P1,Maya Chen,2026-08-25,QuickFuel,Transportation,QuickFuel,-36.63,credit_card
+TXN00509,P2,Jordan Rivera,2026-08-25,Fresh Basket Market,Groceries,Fresh Basket Market,-47.93,debit_card
+TXN00510,P3,Sam Okafor,2026-08-25,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.6,credit_card
+TXN00511,P5,Daniel Wright,2026-08-25,Ace Auto Parts,Transportation,Ace Auto Parts,-57.7,credit_card
+TXN00512,P2,Jordan Rivera,2026-08-26,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-13.52,credit_card
+TXN00513,P4,Priya Nair,2026-08-26,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00514,P4,Priya Nair,2026-08-26,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00515,P1,Maya Chen,2026-08-27,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00516,P2,Jordan Rivera,2026-08-27,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00517,P3,Sam Okafor,2026-08-27,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-25.07,credit_card
+TXN00518,P3,Sam Okafor,2026-08-27,Pagebound Books,Entertainment,Pagebound Books,-33.25,credit_card
+TXN00519,P3,Sam Okafor,2026-08-27,Target Plus,Shopping,Target Plus,-79.78,credit_card
+TXN00520,P4,Priya Nair,2026-08-27,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.48,credit_card
+TXN00521,P5,Daniel Wright,2026-08-27,Taco Corner,Dining Out,Taco Corner,-26.56,credit_card
+TXN00522,P5,Daniel Wright,2026-08-27,ValueMart,Groceries,ValueMart,-78.74,debit_card
+TXN00523,P1,Maya Chen,2026-08-28,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00524,P1,Maya Chen,2026-08-28,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00525,P1,Maya Chen,2026-08-28,Greenleaf Grocers,Groceries,Greenleaf Grocers,-91.65,debit_card
+TXN00526,P2,Jordan Rivera,2026-08-28,Fresh Basket Market,Groceries,Fresh Basket Market,-35.31,debit_card
+TXN00527,P4,Priya Nair,2026-08-28,Greenleaf Grocers,Groceries,Greenleaf Grocers,-59.5,debit_card
+TXN00528,P1,Maya Chen,2026-08-29,ValueMart,Groceries,ValueMart,-94.19,debit_card
+TXN00529,P2,Jordan Rivera,2026-08-29,QuickBite Delivery,Food Delivery,Delivery order,-33.54,credit_card
+TXN00530,P2,Jordan Rivera,2026-08-29,DashDish Delivery,Food Delivery,Delivery order,-38.0,credit_card
+TXN00531,P1,Maya Chen,2026-08-30,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-39.04,credit_card
+TXN00532,P1,Maya Chen,2026-08-30,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-39.78,credit_card
+TXN00533,P2,Jordan Rivera,2026-08-30,DashDish Delivery,Food Delivery,Delivery order,-27.23,credit_card
+TXN00534,P2,Jordan Rivera,2026-08-30,QuickBite Delivery,Food Delivery,Delivery order,-51.32,credit_card
+TXN00535,P3,Sam Okafor,2026-08-30,Taco Corner,Dining Out,Taco Corner,-25.11,credit_card
+TXN00536,P4,Priya Nair,2026-08-30,Noodle Theory,Dining Out,Noodle Theory,-11.53,credit_card
+TXN00537,P5,Daniel Wright,2026-08-30,Harbor Logistics,Income,Client payment (invoice),1510.13,direct_deposit
+TXN00538,P5,Daniel Wright,2026-08-30,Overdraft Fee,Bank Fees,Overdraft fee,-35.0,fee
+TXN00539,P2,Jordan Rivera,2026-08-31,Fresh Basket Market,Groceries,Fresh Basket Market,-28.33,debit_card
+TXN00540,P3,Sam Okafor,2026-08-31,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00541,P1,Maya Chen,2026-09-01,Lakeside Apartments,Housing,Monthly rent,-1650,ach
+TXN00542,P2,Jordan Rivera,2026-09-01,Taco Corner,Dining Out,Taco Corner,-16.57,credit_card
+TXN00543,P2,Jordan Rivera,2026-09-01,Oakview Property Mgmt,Housing,Monthly rent,-1200,ach
+TXN00544,P3,Sam Okafor,2026-09-01,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.49,credit_card
+TXN00545,P3,Sam Okafor,2026-09-01,ValueMart,Groceries,ValueMart,-92.69,debit_card
+TXN00546,P3,Sam Okafor,2026-09-01,Parkview Residences,Housing,Monthly housing payment,-2100,ach
+TXN00547,P4,Priya Nair,2026-09-01,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.3,credit_card
+TXN00548,P4,Priya Nair,2026-09-01,Maple Court Apartments,Housing,Monthly rent,-950,ach
+TXN00549,P5,Daniel Wright,2026-09-01,Elm Street Rentals,Housing,Monthly housing payment,-1350,ach
+TXN00550,P2,Jordan Rivera,2026-09-02,Fresh Basket Market,Groceries,Fresh Basket Market,-50.26,debit_card
+TXN00551,P3,Sam Okafor,2026-09-02,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.45,credit_card
+TXN00552,P4,Priya Nair,2026-09-02,Greenleaf Grocers,Groceries,Greenleaf Grocers,-71.89,debit_card
+TXN00553,P1,Maya Chen,2026-09-03,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00554,P1,Maya Chen,2026-09-03,Taco Corner,Dining Out,Taco Corner,-16.21,credit_card
+TXN00555,P1,Maya Chen,2026-09-03,ValueMart,Groceries,ValueMart,-57.88,debit_card
+TXN00556,P2,Jordan Rivera,2026-09-03,RideNow,Transportation,RideNow,-14.21,credit_card
+TXN00557,P2,Jordan Rivera,2026-09-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00558,P2,Jordan Rivera,2026-09-03,RideNow,Transportation,RideNow,-16.5,credit_card
+TXN00559,P3,Sam Okafor,2026-09-03,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.16,credit_card
+TXN00560,P3,Sam Okafor,2026-09-03,Noodle Theory,Dining Out,Noodle Theory,-56.51,credit_card
+TXN00561,P3,Sam Okafor,2026-09-03,PrimeShip Annual Membership,Subscriptions,Annual membership renewal,-139.0,credit_card
+TXN00562,P4,Priya Nair,2026-09-03,Sizzle Grill,Dining Out,Sizzle Grill,-23.72,credit_card
+TXN00563,P5,Daniel Wright,2026-09-03,Kline & Associates,Income,Client payment (invoice),493.17,direct_deposit
+TXN00564,P5,Daniel Wright,2026-09-03,Taco Corner,Dining Out,Taco Corner,-30.61,credit_card
+TXN00565,P1,Maya Chen,2026-09-04,ValueMart,Groceries,ValueMart,-87.77,debit_card
+TXN00566,P2,Jordan Rivera,2026-09-04,DashDish Delivery,Food Delivery,Delivery order,-34.19,credit_card
+TXN00567,P2,Jordan Rivera,2026-09-04,DashDish Delivery,Food Delivery,Delivery order,-54.99,credit_card
+TXN00568,P3,Sam Okafor,2026-09-04,Daily Grind Cafe,Coffee Shops,Coffee purchase,-7.16,credit_card
+TXN00569,P3,Sam Okafor,2026-09-04,Greenleaf Grocers,Groceries,Greenleaf Grocers,-38.99,debit_card
+TXN00570,P3,Sam Okafor,2026-09-04,Sizzle Grill,Dining Out,Sizzle Grill,-40.01,credit_card
+TXN00571,P4,Priya Nair,2026-09-04,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00572,P1,Maya Chen,2026-09-05,Taco Corner,Dining Out,Taco Corner,-14.4,credit_card
+TXN00573,P1,Maya Chen,2026-09-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00574,P1,Maya Chen,2026-09-05,HomeNest Goods,Shopping,HomeNest Goods,-43.84,credit_card
+TXN00575,P2,Jordan Rivera,2026-09-05,Target Plus,Shopping,Target Plus,-26.19,credit_card
+TXN00576,P2,Jordan Rivera,2026-09-05,DashDish Delivery,Food Delivery,Delivery order,-27.53,credit_card
+TXN00577,P2,Jordan Rivera,2026-09-05,QuickBite Delivery,Food Delivery,Delivery order,-29.56,credit_card
+TXN00578,P2,Jordan Rivera,2026-09-05,QuickBite Delivery,Food Delivery,Delivery order,-33.6,credit_card
+TXN00579,P3,Sam Okafor,2026-09-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00580,P4,Priya Nair,2026-09-05,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00581,P5,Daniel Wright,2026-09-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00582,P5,Daniel Wright,2026-09-05,ValueMart,Groceries,ValueMart,-29.64,debit_card
+TXN00583,P5,Daniel Wright,2026-09-05,Fresh Basket Market,Groceries,Fresh Basket Market,-33.01,debit_card
+TXN00584,P2,Jordan Rivera,2026-09-06,QuickBite Delivery,Food Delivery,Delivery order,-28.01,credit_card
+TXN00585,P2,Jordan Rivera,2026-09-06,QuickFuel,Transportation,QuickFuel,-41.52,credit_card
+TXN00586,P2,Jordan Rivera,2026-09-06,QuickBite Delivery,Food Delivery,Delivery order,-45.1,credit_card
+TXN00587,P2,Jordan Rivera,2026-09-06,DashDish Delivery,Food Delivery,Delivery order,-46.22,credit_card
+TXN00588,P3,Sam Okafor,2026-09-06,Target Plus,Shopping,Target Plus,-47.97,credit_card
+TXN00589,P4,Priya Nair,2026-09-06,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00590,P4,Priya Nair,2026-09-06,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00591,P3,Sam Okafor,2026-09-07,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.05,credit_card
+TXN00592,P3,Sam Okafor,2026-09-07,Sizzle Grill,Dining Out,Sizzle Grill,-50.1,credit_card
+TXN00593,P3,Sam Okafor,2026-09-07,FiberNet Internet,Utilities,FiberNet Internet,-67.33,ach
+TXN00594,P4,Priya Nair,2026-09-07,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00595,P4,Priya Nair,2026-09-07,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-18.3,credit_card
+TXN00596,P5,Daniel Wright,2026-09-07,Harbor Logistics,Income,Client payment (invoice),795.94,direct_deposit
+TXN00597,P1,Maya Chen,2026-09-08,FiberNet Internet,Utilities,FiberNet Internet,-63.8,ach
+TXN00598,P5,Daniel Wright,2026-09-08,Fresh Basket Market,Groceries,Fresh Basket Market,-51.79,debit_card
+TXN00599,P1,Maya Chen,2026-09-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00600,P1,Maya Chen,2026-09-09,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-36.63,credit_card
+TXN00601,P2,Jordan Rivera,2026-09-09,Fresh Basket Market,Groceries,Fresh Basket Market,-28.08,debit_card
+TXN00602,P2,Jordan Rivera,2026-09-09,QuickFuel,Transportation,QuickFuel,-41.17,credit_card
+TXN00603,P3,Sam Okafor,2026-09-09,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.7,credit_card
+TXN00604,P3,Sam Okafor,2026-09-09,QuickFuel,Transportation,QuickFuel,-52.32,credit_card
+TXN00605,P4,Priya Nair,2026-09-09,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00606,P1,Maya Chen,2026-09-10,Sizzle Grill,Dining Out,Sizzle Grill,-27.87,credit_card
+TXN00607,P2,Jordan Rivera,2026-09-10,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00608,P2,Jordan Rivera,2026-09-10,Cinema Eight,Entertainment,Cinema Eight,-12.79,credit_card
+TXN00609,P2,Jordan Rivera,2026-09-10,DashDish Delivery,Food Delivery,Delivery order,-18.18,credit_card
+TXN00610,P2,Jordan Rivera,2026-09-10,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00611,P3,Sam Okafor,2026-09-10,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.51,credit_card
+TXN00612,P3,Sam Okafor,2026-09-10,Noodle Theory,Dining Out,Noodle Theory,-53.39,credit_card
+TXN00613,P3,Sam Okafor,2026-09-10,HomeNest Goods,Shopping,HomeNest Goods,-60.82,credit_card
+TXN00614,P4,Priya Nair,2026-09-10,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.9,credit_card
+TXN00615,P4,Priya Nair,2026-09-10,Noodle Theory,Dining Out,Noodle Theory,-24.67,credit_card
+TXN00616,P4,Priya Nair,2026-09-10,Fresh Basket Market,Groceries,Fresh Basket Market,-35.18,debit_card
+TXN00617,P5,Daniel Wright,2026-09-10,Summit Print Co,Income,Client payment (invoice),609.53,direct_deposit
+TXN00618,P5,Daniel Wright,2026-09-10,Ace Auto Parts,Transportation,Ace Auto Parts,-22.5,credit_card
+TXN00619,P5,Daniel Wright,2026-09-10,FiberNet Internet,Utilities,FiberNet Internet,-70.5,ach
+TXN00620,P1,Maya Chen,2026-09-11,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00621,P1,Maya Chen,2026-09-11,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00622,P1,Maya Chen,2026-09-11,QuickFuel,Transportation,QuickFuel,-45.49,credit_card
+TXN00623,P2,Jordan Rivera,2026-09-11,DashDish Delivery,Food Delivery,Delivery order,-42.75,credit_card
+TXN00624,P3,Sam Okafor,2026-09-11,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.94,credit_card
+TXN00625,P3,Sam Okafor,2026-09-11,Metro Electric,Utilities,Metro Electric,-88.92,ach
+TXN00626,P5,Daniel Wright,2026-09-11,Greenleaf Grocers,Groceries,Greenleaf Grocers,-75.74,debit_card
+TXN00627,P1,Maya Chen,2026-09-12,Metro Electric,Utilities,Metro Electric,-77.76,ach
+TXN00628,P2,Jordan Rivera,2026-09-12,QuickBite Delivery,Food Delivery,Delivery order,-27.39,credit_card
+TXN00629,P2,Jordan Rivera,2026-09-12,DashDish Delivery,Food Delivery,Delivery order,-38.49,credit_card
+TXN00630,P2,Jordan Rivera,2026-09-12,QuickBite Delivery,Food Delivery,Delivery order,-57.39,credit_card
+TXN00631,P3,Sam Okafor,2026-09-12,ValueMart,Groceries,ValueMart,-67.4,debit_card
+TXN00632,P4,Priya Nair,2026-09-12,Fresh Basket Market,Groceries,Fresh Basket Market,-31.23,debit_card
+TXN00633,P5,Daniel Wright,2026-09-12,Valley Power & Light,Utilities,Electric bill,-171.18,ach
+TXN00634,P1,Maya Chen,2026-09-13,Greenleaf Grocers,Groceries,Greenleaf Grocers,-58.15,debit_card
+TXN00635,P2,Jordan Rivera,2026-09-13,QuickBite Delivery,Food Delivery,Delivery order,-33.72,credit_card
+TXN00636,P2,Jordan Rivera,2026-09-13,QuickBite Delivery,Food Delivery,Delivery order,-51.23,credit_card
+TXN00637,P4,Priya Nair,2026-09-13,QuickFuel,Transportation,QuickFuel,-38.82,credit_card
+TXN00638,P4,Priya Nair,2026-09-13,Metro Electric,Utilities,Metro Electric,-58,ach
+TXN00639,P5,Daniel Wright,2026-09-13,Noodle Theory,Dining Out,Noodle Theory,-12.06,credit_card
+TXN00640,P1,Maya Chen,2026-09-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00641,P2,Jordan Rivera,2026-09-14,Fresh Basket Market,Groceries,Fresh Basket Market,-44.86,debit_card
+TXN00642,P3,Sam Okafor,2026-09-14,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.52,credit_card
+TXN00643,P4,Priya Nair,2026-09-14,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00644,P4,Priya Nair,2026-09-14,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00645,P2,Jordan Rivera,2026-09-15,Metro Electric,Utilities,Metro Electric,-60.71,ach
+TXN00646,P3,Sam Okafor,2026-09-15,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00647,P3,Sam Okafor,2026-09-15,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.05,credit_card
+TXN00648,P4,Priya Nair,2026-09-15,QuickFuel,Transportation,QuickFuel,-33.25,credit_card
+TXN00649,P5,Daniel Wright,2026-09-15,ValueMart,Groceries,ValueMart,-49.54,debit_card
+TXN00650,P1,Maya Chen,2026-09-16,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-39.86,credit_card
+TXN00651,P2,Jordan Rivera,2026-09-16,QuickFuel,Transportation,QuickFuel,-29.6,credit_card
+TXN00652,P3,Sam Okafor,2026-09-16,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.47,credit_card
+TXN00653,P3,Sam Okafor,2026-09-16,Metro Parking,Transportation,Metro Parking,-16.89,credit_card
+TXN00654,P3,Sam Okafor,2026-09-16,Pagebound Books,Entertainment,Pagebound Books,-17.63,credit_card
+TXN00655,P3,Sam Okafor,2026-09-16,Greenleaf Grocers,Groceries,Greenleaf Grocers,-50.63,debit_card
+TXN00656,P5,Daniel Wright,2026-09-16,Summit Print Co,Income,Client payment (invoice),2168.27,direct_deposit
+TXN00657,P5,Daniel Wright,2026-09-16,ValueMart,Groceries,ValueMart,-27.79,debit_card
+TXN00658,P5,Daniel Wright,2026-09-17,QuickFuel,Transportation,QuickFuel,-46.3,credit_card
+TXN00659,P5,Daniel Wright,2026-09-17,Target Plus,Shopping,Target Plus,-57.84,credit_card
+TXN00660,P1,Maya Chen,2026-09-18,QuickFuel,Transportation,QuickFuel,-35.51,credit_card
+TXN00661,P2,Jordan Rivera,2026-09-18,QuickBite Delivery,Food Delivery,Delivery order,-52.03,credit_card
+TXN00662,P3,Sam Okafor,2026-09-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00663,P3,Sam Okafor,2026-09-18,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.91,credit_card
+TXN00664,P3,Sam Okafor,2026-09-18,Metro Parking,Transportation,Metro Parking,-10.9,credit_card
+TXN00665,P4,Priya Nair,2026-09-18,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00666,P5,Daniel Wright,2026-09-18,QuickFuel,Transportation,QuickFuel,-53.55,credit_card
+TXN00667,P5,Daniel Wright,2026-09-18,Northstar Mobile,Utilities,Northstar Mobile,-65.28,ach
+TXN00668,P1,Maya Chen,2026-09-19,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-44.9,credit_card
+TXN00669,P2,Jordan Rivera,2026-09-19,DashDish Delivery,Food Delivery,Delivery order,-28.02,credit_card
+TXN00670,P2,Jordan Rivera,2026-09-19,QuickBite Delivery,Food Delivery,Delivery order,-46.22,credit_card
+TXN00671,P2,Jordan Rivera,2026-09-19,QuickBite Delivery,Food Delivery,Delivery order,-57.39,credit_card
+TXN00672,P3,Sam Okafor,2026-09-19,Noodle Theory,Dining Out,Noodle Theory,-18.38,credit_card
+TXN00673,P3,Sam Okafor,2026-09-19,Greenleaf Grocers,Groceries,Greenleaf Grocers,-69.7,debit_card
+TXN00674,P3,Sam Okafor,2026-09-19,Northstar Mobile,Utilities,Northstar Mobile,-71.52,ach
+TXN00675,P4,Priya Nair,2026-09-19,Target Plus,Shopping,Target Plus,-22.63,credit_card
+TXN00676,P4,Priya Nair,2026-09-19,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00677,P5,Daniel Wright,2026-09-19,Taco Corner,Dining Out,Taco Corner,-26.24,credit_card
+TXN00678,P1,Maya Chen,2026-09-20,ValueMart,Groceries,ValueMart,-46.58,debit_card
+TXN00679,P1,Maya Chen,2026-09-20,Northstar Mobile,Utilities,Northstar Mobile,-55,ach
+TXN00680,P1,Maya Chen,2026-09-20,ValueMart,Groceries,ValueMart,-60.47,debit_card
+TXN00681,P2,Jordan Rivera,2026-09-20,DashDish Delivery,Food Delivery,Delivery order,-35.39,credit_card
+TXN00682,P2,Jordan Rivera,2026-09-20,DashDish Delivery,Food Delivery,Delivery order,-51.32,credit_card
+TXN00683,P3,Sam Okafor,2026-09-20,QuickFuel,Transportation,QuickFuel,-52.06,credit_card
+TXN00684,P4,Priya Nair,2026-09-20,Fresh Basket Market,Groceries,Fresh Basket Market,-69.65,debit_card
+TXN00685,P1,Maya Chen,2026-09-21,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-26.47,credit_card
+TXN00686,P3,Sam Okafor,2026-09-21,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.31,credit_card
+TXN00687,P4,Priya Nair,2026-09-21,Northstar Mobile,Utilities,Northstar Mobile,-45,ach
+TXN00688,P5,Daniel Wright,2026-09-21,Sizzle Grill,Dining Out,Sizzle Grill,-35.32,credit_card
+TXN00689,P2,Jordan Rivera,2026-09-22,Northstar Mobile,Utilities,Northstar Mobile,-40,ach
+TXN00690,P2,Jordan Rivera,2026-09-22,Fresh Basket Market,Groceries,Fresh Basket Market,-56.91,debit_card
+TXN00691,P3,Sam Okafor,2026-09-22,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.37,credit_card
+TXN00692,P3,Sam Okafor,2026-09-22,Fresh Basket Market,Groceries,Fresh Basket Market,-60.56,debit_card
+TXN00693,P5,Daniel Wright,2026-09-22,Pinecrest Dental,Income,Client payment (invoice),935.0,direct_deposit
+TXN00694,P5,Daniel Wright,2026-09-22,Greenleaf Grocers,Groceries,Greenleaf Grocers,-83.06,debit_card
+TXN00695,P2,Jordan Rivera,2026-09-23,Taco Corner,Dining Out,Taco Corner,-17.63,credit_card
+TXN00696,P3,Sam Okafor,2026-09-23,Sizzle Grill,Dining Out,Sizzle Grill,-43.95,credit_card
+TXN00697,P4,Priya Nair,2026-09-23,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.56,credit_card
+TXN00698,P1,Maya Chen,2026-09-24,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-27.94,credit_card
+TXN00699,P1,Maya Chen,2026-09-24,Fresh Basket Market,Groceries,Fresh Basket Market,-75.81,debit_card
+TXN00700,P2,Jordan Rivera,2026-09-24,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00701,P4,Priya Nair,2026-09-24,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00702,P5,Daniel Wright,2026-09-24,Overdraft Fee,Bank Fees,Overdraft fee,-35.0,fee
+TXN00703,P1,Maya Chen,2026-09-25,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00704,P1,Maya Chen,2026-09-25,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00705,P2,Jordan Rivera,2026-09-25,QuickBite Delivery,Food Delivery,Delivery order,-27.17,credit_card
+TXN00706,P2,Jordan Rivera,2026-09-25,Fresh Basket Market,Groceries,Fresh Basket Market,-43.7,debit_card
+TXN00707,P3,Sam Okafor,2026-09-25,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.37,credit_card
+TXN00708,P3,Sam Okafor,2026-09-25,QuickFuel,Transportation,QuickFuel,-50.59,credit_card
+TXN00709,P1,Maya Chen,2026-09-26,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-22.59,credit_card
+TXN00710,P2,Jordan Rivera,2026-09-26,QuickBite Delivery,Food Delivery,Delivery order,-53.59,credit_card
+TXN00711,P2,Jordan Rivera,2026-09-26,DashDish Delivery,Food Delivery,Delivery order,-53.71,credit_card
+TXN00712,P3,Sam Okafor,2026-09-26,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-56.34,credit_card
+TXN00713,P3,Sam Okafor,2026-09-26,Fresh Basket Market,Groceries,Fresh Basket Market,-103.49,debit_card
+TXN00714,P4,Priya Nair,2026-09-26,Greenleaf Grocers,Groceries,Greenleaf Grocers,-64.75,debit_card
+TXN00715,P5,Daniel Wright,2026-09-26,Cinema Eight,Entertainment,Cinema Eight,-23.0,credit_card
+TXN00716,P1,Maya Chen,2026-09-27,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00717,P2,Jordan Rivera,2026-09-27,QuickBite Delivery,Food Delivery,Delivery order,-39.98,credit_card
+TXN00718,P2,Jordan Rivera,2026-09-27,QuickBite Delivery,Food Delivery,Delivery order,-49.79,credit_card
+TXN00719,P5,Daniel Wright,2026-09-27,QuickFuel,Transportation,QuickFuel,-45.45,credit_card
+TXN00720,P5,Daniel Wright,2026-09-27,ValueMart,Groceries,ValueMart,-86.35,debit_card
+TXN00721,P2,Jordan Rivera,2026-09-28,Fresh Basket Market,Groceries,Fresh Basket Market,-69.93,debit_card
+TXN00722,P3,Sam Okafor,2026-09-28,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.13,credit_card
+TXN00723,P3,Sam Okafor,2026-09-28,Sizzle Grill,Dining Out,Sizzle Grill,-40.35,credit_card
+TXN00724,P4,Priya Nair,2026-09-28,Fresh Basket Market,Groceries,Fresh Basket Market,-49.43,debit_card
+TXN00725,P1,Maya Chen,2026-09-29,Cinema Eight,Entertainment,Cinema Eight,-26.08,credit_card
+TXN00726,P3,Sam Okafor,2026-09-29,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.92,credit_card
+TXN00727,P4,Priya Nair,2026-09-29,Noodle Theory,Dining Out,Noodle Theory,-14.37,credit_card
+TXN00728,P4,Priya Nair,2026-09-29,Greenleaf Grocers,Groceries,Greenleaf Grocers,-47.62,debit_card
+TXN00729,P5,Daniel Wright,2026-09-29,QuickFuel,Transportation,QuickFuel,-41.36,credit_card
+TXN00730,P1,Maya Chen,2026-09-30,QuickFuel,Transportation,QuickFuel,-42.24,credit_card
+TXN00731,P1,Maya Chen,2026-09-30,Greenleaf Grocers,Groceries,Greenleaf Grocers,-87.83,debit_card
+TXN00732,P3,Sam Okafor,2026-09-30,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00733,P3,Sam Okafor,2026-09-30,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.45,credit_card
+TXN00734,P5,Daniel Wright,2026-09-30,QuickFuel,Transportation,QuickFuel,-47.82,credit_card
+TXN00735,P1,Maya Chen,2026-10-01,Noodle Theory,Dining Out,Noodle Theory,-38.02,credit_card
+TXN00736,P1,Maya Chen,2026-10-01,Lakeside Apartments,Housing,Monthly rent,-1650,ach
+TXN00737,P2,Jordan Rivera,2026-10-01,Oakview Property Mgmt,Housing,Monthly rent,-1200,ach
+TXN00738,P3,Sam Okafor,2026-10-01,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.96,credit_card
+TXN00739,P3,Sam Okafor,2026-10-01,Sizzle Grill,Dining Out,Sizzle Grill,-18.7,credit_card
+TXN00740,P3,Sam Okafor,2026-10-01,Parkview Residences,Housing,Monthly housing payment,-2100,ach
+TXN00741,P4,Priya Nair,2026-10-01,Taco Corner,Dining Out,Taco Corner,-22.67,credit_card
+TXN00742,P4,Priya Nair,2026-10-01,Maple Court Apartments,Housing,Monthly rent,-950,ach
+TXN00743,P5,Daniel Wright,2026-10-01,Greenleaf Grocers,Groceries,Greenleaf Grocers,-28.85,debit_card
+TXN00744,P5,Daniel Wright,2026-10-01,Elm Street Rentals,Housing,Monthly housing payment,-1350,ach
+TXN00745,P1,Maya Chen,2026-10-02,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-35.38,credit_card
+TXN00746,P2,Jordan Rivera,2026-10-02,Cinema Eight,Entertainment,Cinema Eight,-23.8,credit_card
+TXN00747,P2,Jordan Rivera,2026-10-02,QuickBite Delivery,Food Delivery,Delivery order,-28.53,credit_card
+TXN00748,P2,Jordan Rivera,2026-10-02,QuickBite Delivery,Food Delivery,Delivery order,-51.64,credit_card
+TXN00749,P3,Sam Okafor,2026-10-02,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.15,credit_card
+TXN00750,P3,Sam Okafor,2026-10-02,ValueMart,Groceries,ValueMart,-46.4,debit_card
+TXN00751,P3,Sam Okafor,2026-10-02,Greenleaf Grocers,Groceries,Greenleaf Grocers,-117.26,debit_card
+TXN00752,P4,Priya Nair,2026-10-02,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00753,P5,Daniel Wright,2026-10-02,QuickFuel,Transportation,QuickFuel,-46.43,credit_card
+TXN00754,P1,Maya Chen,2026-10-03,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00755,P2,Jordan Rivera,2026-10-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00756,P2,Jordan Rivera,2026-10-03,QuickBite Delivery,Food Delivery,Delivery order,-36.28,credit_card
+TXN00757,P2,Jordan Rivera,2026-10-03,DashDish Delivery,Food Delivery,Delivery order,-36.49,credit_card
+TXN00758,P2,Jordan Rivera,2026-10-03,Greenleaf Grocers,Groceries,Greenleaf Grocers,-43.99,debit_card
+TXN00759,P4,Priya Nair,2026-10-03,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00760,P1,Maya Chen,2026-10-04,Sizzle Grill,Dining Out,Sizzle Grill,-22.93,credit_card
+TXN00761,P2,Jordan Rivera,2026-10-04,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-18.45,credit_card
+TXN00762,P2,Jordan Rivera,2026-10-04,QuickBite Delivery,Food Delivery,Delivery order,-31.33,credit_card
+TXN00763,P2,Jordan Rivera,2026-10-04,QuickBite Delivery,Food Delivery,Delivery order,-37.25,credit_card
+TXN00764,P3,Sam Okafor,2026-10-04,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-9.87,credit_card
+TXN00765,P5,Daniel Wright,2026-10-04,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-14.78,credit_card
+TXN00766,P1,Maya Chen,2026-10-05,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00767,P1,Maya Chen,2026-10-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00768,P2,Jordan Rivera,2026-10-05,DashDish Delivery,Food Delivery,Delivery order,-22.83,credit_card
+TXN00769,P3,Sam Okafor,2026-10-05,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-7.05,credit_card
+TXN00770,P3,Sam Okafor,2026-10-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00771,P4,Priya Nair,2026-10-05,Sizzle Grill,Dining Out,Sizzle Grill,-20.96,credit_card
+TXN00772,P5,Daniel Wright,2026-10-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00773,P1,Maya Chen,2026-10-06,Taco Corner,Dining Out,Taco Corner,-39.53,credit_card
+TXN00774,P1,Maya Chen,2026-10-06,Fresh Basket Market,Groceries,Fresh Basket Market,-53.66,debit_card
+TXN00775,P3,Sam Okafor,2026-10-06,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.29,credit_card
+TXN00776,P3,Sam Okafor,2026-10-06,Greenleaf Grocers,Groceries,Greenleaf Grocers,-89.97,debit_card
+TXN00777,P4,Priya Nair,2026-10-06,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00778,P4,Priya Nair,2026-10-06,Greenleaf Grocers,Groceries,Greenleaf Grocers,-28.47,debit_card
+TXN00779,P5,Daniel Wright,2026-10-06,Sizzle Grill,Dining Out,Sizzle Grill,-36.19,credit_card
+TXN00780,P5,Daniel Wright,2026-10-06,QuickFuel,Transportation,QuickFuel,-60.62,credit_card
+TXN00781,P5,Daniel Wright,2026-10-06,QuickFuel,Transportation,QuickFuel,-61.25,credit_card
+TXN00782,P3,Sam Okafor,2026-10-07,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.12,credit_card
+TXN00783,P3,Sam Okafor,2026-10-07,FiberNet Internet,Utilities,FiberNet Internet,-63.46,ach
+TXN00784,P5,Daniel Wright,2026-10-07,Fresh Basket Market,Groceries,Fresh Basket Market,-69.68,debit_card
+TXN00785,P1,Maya Chen,2026-10-08,Taco Corner,Dining Out,Taco Corner,-19.82,credit_card
+TXN00786,P1,Maya Chen,2026-10-08,FiberNet Internet,Utilities,FiberNet Internet,-65.32,ach
+TXN00787,P2,Jordan Rivera,2026-10-08,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00788,P2,Jordan Rivera,2026-10-08,Fresh Basket Market,Groceries,Fresh Basket Market,-45.53,debit_card
+TXN00789,P2,Jordan Rivera,2026-10-08,Fresh Basket Market,Groceries,Fresh Basket Market,-65.16,debit_card
+TXN00790,P3,Sam Okafor,2026-10-08,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.31,credit_card
+TXN00791,P1,Maya Chen,2026-10-09,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00792,P1,Maya Chen,2026-10-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00793,P1,Maya Chen,2026-10-09,Cinema Eight,Entertainment,Cinema Eight,-31.39,credit_card
+TXN00794,P1,Maya Chen,2026-10-09,QuickFuel,Transportation,QuickFuel,-43.95,credit_card
+TXN00795,P3,Sam Okafor,2026-10-09,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.77,credit_card
+TXN00796,P3,Sam Okafor,2026-10-09,Taco Corner,Dining Out,Taco Corner,-18.72,credit_card
+TXN00797,P3,Sam Okafor,2026-10-09,Target Plus,Shopping,Target Plus,-48.72,credit_card
+TXN00798,P4,Priya Nair,2026-10-09,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00799,P2,Jordan Rivera,2026-10-10,FiberNet Internet,Utilities,FiberNet Internet,-50,ach
+TXN00800,P5,Daniel Wright,2026-10-10,FiberNet Internet,Utilities,FiberNet Internet,-72.7,ach
+TXN00801,P2,Jordan Rivera,2026-10-11,Taco Corner,Dining Out,Taco Corner,-16.09,credit_card
+TXN00802,P2,Jordan Rivera,2026-10-11,QuickBite Delivery,Food Delivery,Delivery order,-37.63,credit_card
+TXN00803,P2,Jordan Rivera,2026-10-11,DashDish Delivery,Food Delivery,Delivery order,-53.16,credit_card
+TXN00804,P2,Jordan Rivera,2026-10-11,DashDish Delivery,Food Delivery,Delivery order,-56.49,credit_card
+TXN00805,P3,Sam Okafor,2026-10-11,Target Plus,Shopping,Target Plus,-33.13,credit_card
+TXN00806,P3,Sam Okafor,2026-10-11,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-51.86,credit_card
+TXN00807,P3,Sam Okafor,2026-10-11,QuickFuel,Transportation,QuickFuel,-54.15,credit_card
+TXN00808,P3,Sam Okafor,2026-10-11,QuickFuel,Transportation,QuickFuel,-56.95,credit_card
+TXN00809,P3,Sam Okafor,2026-10-11,Metro Electric,Utilities,Metro Electric,-91.88,ach
+TXN00810,P4,Priya Nair,2026-10-11,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00811,P4,Priya Nair,2026-10-11,Noodle Theory,Dining Out,Noodle Theory,-11.37,credit_card
+TXN00812,P1,Maya Chen,2026-10-12,Metro Electric,Utilities,Metro Electric,-76.42,ach
+TXN00813,P3,Sam Okafor,2026-10-12,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.62,credit_card
+TXN00814,P3,Sam Okafor,2026-10-12,Metro Parking,Transportation,Metro Parking,-13.15,credit_card
+TXN00815,P3,Sam Okafor,2026-10-12,Sizzle Grill,Dining Out,Sizzle Grill,-40.02,credit_card
+TXN00816,P4,Priya Nair,2026-10-12,QuickFuel,Transportation,QuickFuel,-34.56,credit_card
+TXN00817,P4,Priya Nair,2026-10-12,Target Plus,Shopping,Target Plus,-41.4,credit_card
+TXN00818,P5,Daniel Wright,2026-10-12,Valley Power & Light,Utilities,Electric bill,-155.29,ach
+TXN00819,P1,Maya Chen,2026-10-13,QuickFuel,Transportation,QuickFuel,-37.79,credit_card
+TXN00820,P1,Maya Chen,2026-10-13,Fresh Basket Market,Groceries,Fresh Basket Market,-55.8,debit_card
+TXN00821,P2,Jordan Rivera,2026-10-13,Fresh Basket Market,Groceries,Fresh Basket Market,-28.06,debit_card
+TXN00822,P3,Sam Okafor,2026-10-13,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.68,credit_card
+TXN00823,P3,Sam Okafor,2026-10-13,Metro Parking,Transportation,Metro Parking,-9.31,credit_card
+TXN00824,P3,Sam Okafor,2026-10-13,Noodle Theory,Dining Out,Noodle Theory,-44.03,credit_card
+TXN00825,P4,Priya Nair,2026-10-13,Metro Electric,Utilities,Metro Electric,-58,ach
+TXN00826,P1,Maya Chen,2026-10-14,QuickFuel,Transportation,QuickFuel,-46.37,credit_card
+TXN00827,P1,Maya Chen,2026-10-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00828,P2,Jordan Rivera,2026-10-14,Cinema Eight,Entertainment,Cinema Eight,-17.41,credit_card
+TXN00829,P3,Sam Okafor,2026-10-14,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.61,credit_card
+TXN00830,P4,Priya Nair,2026-10-14,Greenleaf Grocers,Groceries,Greenleaf Grocers,-70.78,debit_card
+TXN00831,P2,Jordan Rivera,2026-10-15,Metro Electric,Utilities,Metro Electric,-59.77,ach
+TXN00832,P3,Sam Okafor,2026-10-15,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00833,P3,Sam Okafor,2026-10-15,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-7.26,credit_card
+TXN00834,P4,Priya Nair,2026-10-15,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00835,P5,Daniel Wright,2026-10-15,Pinecrest Dental,Income,Client payment (invoice),804.74,direct_deposit
+TXN00836,P5,Daniel Wright,2026-10-15,Noodle Theory,Dining Out,Noodle Theory,-30.64,credit_card
+TXN00837,P1,Maya Chen,2026-10-16,Noodle Theory,Dining Out,Noodle Theory,-16.74,credit_card
+TXN00838,P1,Maya Chen,2026-10-16,Taco Corner,Dining Out,Taco Corner,-31.79,credit_card
+TXN00839,P2,Jordan Rivera,2026-10-16,QuickBite Delivery,Food Delivery,Delivery order,-56.38,credit_card
+TXN00840,P3,Sam Okafor,2026-10-16,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.03,credit_card
+TXN00841,P4,Priya Nair,2026-10-16,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00842,P5,Daniel Wright,2026-10-16,Fresh Basket Market,Groceries,Fresh Basket Market,-86.63,debit_card
+TXN00843,P2,Jordan Rivera,2026-10-17,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-10.29,credit_card
+TXN00844,P2,Jordan Rivera,2026-10-17,RideNow,Transportation,RideNow,-13.94,credit_card
+TXN00845,P2,Jordan Rivera,2026-10-17,QuickBite Delivery,Food Delivery,Delivery order,-40.21,credit_card
+TXN00846,P2,Jordan Rivera,2026-10-17,QuickBite Delivery,Food Delivery,Delivery order,-56.36,credit_card
+TXN00847,P3,Sam Okafor,2026-10-17,Fresh Basket Market,Groceries,Fresh Basket Market,-39.38,debit_card
+TXN00848,P4,Priya Nair,2026-10-17,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00849,P4,Priya Nair,2026-10-17,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00850,P2,Jordan Rivera,2026-10-18,QuickBite Delivery,Food Delivery,Delivery order,-33.99,credit_card
+TXN00851,P2,Jordan Rivera,2026-10-18,QuickFuel,Transportation,QuickFuel,-38.7,credit_card
+TXN00852,P2,Jordan Rivera,2026-10-18,QuickBite Delivery,Food Delivery,Delivery order,-38.74,credit_card
+TXN00853,P3,Sam Okafor,2026-10-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00854,P3,Sam Okafor,2026-10-18,Greenleaf Grocers,Groceries,Greenleaf Grocers,-42.86,debit_card
+TXN00855,P4,Priya Nair,2026-10-18,Greenleaf Grocers,Groceries,Greenleaf Grocers,-57.64,debit_card
+TXN00856,P5,Daniel Wright,2026-10-18,ValueMart,Groceries,ValueMart,-61.75,debit_card
+TXN00857,P5,Daniel Wright,2026-10-18,Northstar Mobile,Utilities,Northstar Mobile,-63.17,ach
+TXN00858,P3,Sam Okafor,2026-10-19,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.46,credit_card
+TXN00859,P3,Sam Okafor,2026-10-19,Northstar Mobile,Utilities,Northstar Mobile,-70.6,ach
+TXN00860,P4,Priya Nair,2026-10-19,Fresh Basket Market,Groceries,Fresh Basket Market,-54.59,debit_card
+TXN00861,P5,Daniel Wright,2026-10-19,Summit Print Co,Income,Client payment (invoice),1176.59,direct_deposit
+TXN00862,P1,Maya Chen,2026-10-20,HomeNest Goods,Shopping,HomeNest Goods,-25.72,credit_card
+TXN00863,P1,Maya Chen,2026-10-20,Northstar Mobile,Utilities,Northstar Mobile,-55,ach
+TXN00864,P1,Maya Chen,2026-10-20,HomeNest Goods,Shopping,HomeNest Goods,-109.65,credit_card
+TXN00865,P2,Jordan Rivera,2026-10-20,QuickFuel,Transportation,QuickFuel,-31.16,credit_card
+TXN00866,P2,Jordan Rivera,2026-10-20,QuickFuel,Transportation,QuickFuel,-36.35,credit_card
+TXN00867,P3,Sam Okafor,2026-10-20,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.89,credit_card
+TXN00868,P4,Priya Nair,2026-10-20,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00869,P4,Priya Nair,2026-10-20,HomeNest Goods,Shopping,HomeNest Goods,-35.53,credit_card
+TXN00870,P1,Maya Chen,2026-10-21,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00871,P3,Sam Okafor,2026-10-21,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.65,credit_card
+TXN00872,P3,Sam Okafor,2026-10-21,Taco Corner,Dining Out,Taco Corner,-51.39,credit_card
+TXN00873,P4,Priya Nair,2026-10-21,Northstar Mobile,Utilities,Northstar Mobile,-45,ach
+TXN00874,P5,Daniel Wright,2026-10-21,Harbor Logistics,Income,Client payment (invoice),1964.68,direct_deposit
+TXN00875,P5,Daniel Wright,2026-10-21,ValueMart,Groceries,ValueMart,-58.43,debit_card
+TXN00876,P1,Maya Chen,2026-10-22,Greenleaf Grocers,Groceries,Greenleaf Grocers,-32.17,debit_card
+TXN00877,P1,Maya Chen,2026-10-22,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-38.26,credit_card
+TXN00878,P2,Jordan Rivera,2026-10-22,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850,direct_deposit
+TXN00879,P2,Jordan Rivera,2026-10-22,Northstar Mobile,Utilities,Northstar Mobile,-40,ach
+TXN00880,P3,Sam Okafor,2026-10-22,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.16,credit_card
+TXN00881,P4,Priya Nair,2026-10-22,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00882,P4,Priya Nair,2026-10-22,Noodle Theory,Dining Out,Noodle Theory,-12.56,credit_card
+TXN00883,P5,Daniel Wright,2026-10-22,Sizzle Grill,Dining Out,Sizzle Grill,-36.09,credit_card
+TXN00884,P5,Daniel Wright,2026-10-22,Ace Auto Parts,Transportation,Ace Auto Parts,-42.82,credit_card
+TXN00885,P1,Maya Chen,2026-10-23,Brightwave Software Inc,Income,Payroll direct deposit,2900,direct_deposit
+TXN00886,P2,Jordan Rivera,2026-10-23,Greenleaf Grocers,Groceries,Greenleaf Grocers,-40.28,debit_card
+TXN00887,P2,Jordan Rivera,2026-10-23,QuickBite Delivery,Food Delivery,Delivery order,-48.53,credit_card
+TXN00888,P3,Sam Okafor,2026-10-23,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.12,credit_card
+TXN00889,P3,Sam Okafor,2026-10-23,ValueMart,Groceries,ValueMart,-38.36,debit_card
+TXN00890,P1,Maya Chen,2026-10-24,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-34.67,credit_card
+TXN00891,P2,Jordan Rivera,2026-10-24,QuickBite Delivery,Food Delivery,Delivery order,-32.41,credit_card
+TXN00892,P2,Jordan Rivera,2026-10-24,QuickBite Delivery,Food Delivery,Delivery order,-48.21,credit_card
+TXN00893,P2,Jordan Rivera,2026-10-24,DashDish Delivery,Food Delivery,Delivery order,-53.29,credit_card
+TXN00894,P5,Daniel Wright,2026-10-24,ValueMart,Groceries,ValueMart,-31.91,debit_card
+TXN00895,P2,Jordan Rivera,2026-10-25,DashDish Delivery,Food Delivery,Delivery order,-43.6,credit_card
+TXN00896,P2,Jordan Rivera,2026-10-25,QuickBite Delivery,Food Delivery,Delivery order,-47.37,credit_card
+TXN00897,P2,Jordan Rivera,2026-10-25,QuickBite Delivery,Food Delivery,Delivery order,-57.91,credit_card
+TXN00898,P4,Priya Nair,2026-10-25,Taco Corner,Dining Out,Taco Corner,-13.08,credit_card
+TXN00899,P1,Maya Chen,2026-10-26,Sizzle Grill,Dining Out,Sizzle Grill,-23.42,credit_card
+TXN00900,P1,Maya Chen,2026-10-26,ValueMart,Groceries,ValueMart,-53.49,debit_card
+TXN00901,P3,Sam Okafor,2026-10-26,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.68,credit_card
+TXN00902,P4,Priya Nair,2026-10-26,Noodle Theory,Dining Out,Noodle Theory,-26.71,credit_card
+TXN00903,P5,Daniel Wright,2026-10-26,QuickFuel,Transportation,QuickFuel,-40.2,credit_card
+TXN00904,P3,Sam Okafor,2026-10-27,Daily Grind Cafe,Coffee Shops,Coffee purchase,-7.71,credit_card
+TXN00905,P4,Priya Nair,2026-10-27,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.92,credit_card
+TXN00906,P5,Daniel Wright,2026-10-27,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-30.02,credit_card
+TXN00907,P5,Daniel Wright,2026-10-27,Greenleaf Grocers,Groceries,Greenleaf Grocers,-47.44,debit_card
+TXN00908,P1,Maya Chen,2026-10-28,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00909,P2,Jordan Rivera,2026-10-28,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-10.06,credit_card
+TXN00910,P2,Jordan Rivera,2026-10-28,Greenleaf Grocers,Groceries,Greenleaf Grocers,-46.27,debit_card
+TXN00911,P3,Sam Okafor,2026-10-28,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-7.8,credit_card
+TXN00912,P3,Sam Okafor,2026-10-28,QuickFuel,Transportation,QuickFuel,-45.6,credit_card
+TXN00913,P4,Priya Nair,2026-10-28,QuickFuel,Transportation,QuickFuel,-37.52,credit_card
+TXN00914,P1,Maya Chen,2026-10-29,ValueMart,Groceries,ValueMart,-91.39,debit_card
+TXN00915,P3,Sam Okafor,2026-10-29,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.29,credit_card
+TXN00916,P3,Sam Okafor,2026-10-29,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-41.73,credit_card
+TXN00917,P4,Priya Nair,2026-10-29,Sizzle Grill,Dining Out,Sizzle Grill,-17.71,credit_card
+TXN00918,P5,Daniel Wright,2026-10-29,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-29.12,credit_card
+TXN00919,P2,Jordan Rivera,2026-10-30,RideNow,Transportation,RideNow,-14.76,credit_card
+TXN00920,P2,Jordan Rivera,2026-10-30,QuickBite Delivery,Food Delivery,Delivery order,-42.28,credit_card
+TXN00921,P3,Sam Okafor,2026-10-30,Harlow & Pine Marketing,Income,Payroll direct deposit,3400,direct_deposit
+TXN00922,P3,Sam Okafor,2026-10-30,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.63,credit_card
+TXN00923,P4,Priya Nair,2026-10-30,Riverside Health System,Income,Payroll direct deposit,2400,direct_deposit
+TXN00924,P4,Priya Nair,2026-10-30,Fresh Basket Market,Groceries,Fresh Basket Market,-44.88,debit_card
+TXN00925,P5,Daniel Wright,2026-10-30,Pagebound Books,Entertainment,Pagebound Books,-28.72,credit_card
+TXN00926,P5,Daniel Wright,2026-10-30,Sizzle Grill,Dining Out,Sizzle Grill,-32.08,credit_card
+TXN00927,P2,Jordan Rivera,2026-10-31,QuickBite Delivery,Food Delivery,Delivery order,-26.84,credit_card
+TXN00928,P2,Jordan Rivera,2026-10-31,DashDish Delivery,Food Delivery,Delivery order,-33.58,credit_card
+TXN00929,P4,Priya Nair,2026-10-31,CoinBridge Exchange,Investments & Crypto,Crypto purchase / transfer,-720.0,ach
+TXN00930,P5,Daniel Wright,2026-10-31,ValueMart,Groceries,ValueMart,-49.86,debit_card
+TXN00931,P5,Daniel Wright,2026-10-31,QuickFuel,Transportation,QuickFuel,-55.44,credit_card

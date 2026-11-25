@@ -1,0 +1,9 @@
+persona_id,persona_name,profile,pattern,what_was_planted,how_to_verify
+P1,Maya Chen,"28, software engineer, biweekly net pay $2,900, rent $1,650",Forgotten subscription,"FitPulse Gym charges $49.99 on the 14th every month (all 5 months); no other fitness/gym-related spend, no change in usage signals",Recurring identical charge in Subscriptions; total ~$250 over period
+P2,Jordan Rivera,"34, cafe worker, biweekly net pay $1,850, rent $1,200",Weekend food-delivery spikes,"DashDish/QuickBite orders cluster Fri-Sun ($26-58 each, 3-5 per weekend); weekdays almost none","Food Delivery spend by day of week; Fri-Sun share ~96%, ~$4.9k total"
+P3,Sam Okafor,"41, marketing manager, semi-monthly net pay $3,400, rent $2,100",Gradual coffee spending increase,"Coffee Shops visits rise 6 > 9 > 13 > 18 > 22 per month, avg ticket $4.75 > $6.30 (Jun-Oct)",Monthly Coffee Shops total rises from ~$31 (Jun) to ~$143 (Oct)
+P3,Sam Okafor,,Annual charge surprise,"PrimeShip Annual Membership $139 on 2026-09-03, single occurrence",One-time large Subscriptions charge; good for 'upcoming renewal' alerts
+P4,Priya Nair,"31, nurse, biweekly net pay $2,400, rent $950",30% of paycheck to one merchant type,"Day after every payday, exactly $720 (30% of $2,400) goes to CoinBridge Exchange (Investments & Crypto)",All 11 paychecks have a matching $720 transfer (30%) one day later
+P5,Daniel Wright,"52, freelancer, irregular income (3-5 client payments/month, $450-$2,600), rent $1,350",Utility bill spike,"Valley Power & Light: ~$91 (Jun), ~$95 (Jul), ~$162 (Aug), ~$171 (Sep), ~$155 (Oct)",Electric bill up ~70% from Jul to Aug and stays elevated
+P5,Daniel Wright,,Duplicate charge,Ace Auto Parts $142.37 charged twice on 2026-08-19,Same merchant/amount/date; candidate for dispute
+P5,Daniel Wright,,Overdraft fees before income,"$35 overdraft fees on 2026-06-27, 2026-08-30, 2026-09-24",Fees cluster in cash-flow gaps preceding client deposits; income variability
