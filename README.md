@@ -31,6 +31,31 @@ I will compare four conditions: **local × SQL-only**, **local × purpose-built*
 
 Everything uses free resources: Python, SQLite, Ollama, Groq’s free tier, and synthetic data.
 
+### Ollama cloud chat route
+
+Create a virtual environment and install the dependencies:
+
+```shell
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
+
+Save your key as `OLLAMA_API_KEY` in the root `.env` file, then start the server
+with `.venv/bin/python OllamaServer.py`. The server exposes
+`POST http://127.0.0.1:8000/api/chat`.
+Send JSON containing a non-empty `messages` list, for example:
+
+```json
+{
+  "messages": [
+    {"role": "user", "content": "Summarize how you can help analyze spending."}
+  ]
+}
+```
+
+The route calls Ollama's cloud API with `glm-5.3-flash` and returns the model
+text in the `reply` field. The API key is used only by the Python server.
+
 ### Anticipated challenges
 
 Small local models may fail at multi-step tool use. This is itself a finding, and I will log the failure types. Free-tier rate limits will be managed by caching results and keeping the task set modest.
