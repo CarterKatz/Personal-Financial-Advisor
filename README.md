@@ -26,7 +26,6 @@ I will compare four conditions: **local × SQL-only**, **local × purpose-built*
 ### Metrics
 
 - **Insight recall:** Fraction of planted patterns the agent identifies.
-- **Numeric accuracy:** Cited figures checked against values computed directly from the database.
 - **Hallucination rate:** Claims unsupported by the data.
 - **Efficiency:** Tool calls and tokens per task.
 
