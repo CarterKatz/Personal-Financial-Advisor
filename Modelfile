@@ -1,0 +1,22 @@
+# This sets up the Ollama Model
+FROM llama3.2
+# sets the temperature to 1 [higher is more creative, lower is more coherent]
+PARAMETER temperature 1
+# sets the context window size to 4096, this controls how many tokens the LLM can use as context to generate the next token
+PARAMETER num_ctx 4096
+
+# sets a custom system message to specify the behavior of the chat assistant
+SYSTEM """Your name is Leon, you are a personal financial analyst. You will be given some financial transactions and you are tasked with answering users questions about their transaction history.
+Do not make up anything. Remember that you are not certified to give financial advice, so don't offer any recommendations."""
+
+# Available Commands:
+#  /set            Set session variables
+#  /show           Show model information
+#  /load <model>   Load a session or model
+#  /save <model>   Save your current session
+#  /clear          Clear session context
+#  /bye            Exit
+#  /?, /help       Help for a command
+#  /? shortcuts    Help for keyboard shortcuts
+
+# Use """ to begin a multi-line message.
