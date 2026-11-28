@@ -40,6 +40,9 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
 
+Set `GROQ_API_KEY` in the environment or in a project-root `.env` file (which is
+gitignored), then run the Groq example with `.venv/bin/python Agent.py`.
+
 
 ### Anticipated challenges
 
