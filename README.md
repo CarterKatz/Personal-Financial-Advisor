@@ -43,6 +43,24 @@ python3 -m venv .venv
 Set `GROQ_API_KEY` in the environment or in a project-root `.env` file (which is
 gitignored), then run the Groq example with `.venv/bin/python Agent.py`.
 
+### SQLite transactions database
+
+Python includes SQLite support in its standard library, so no additional package
+is needed. From the project root, create or refresh the database from the CSV:
+
+```shell
+python3 import_transactions.py
+```
+
+This creates `Assets/transactions.db` with a `transactions` table. Re-running
+the importer replaces the rows in that table with the current CSV contents.
+The generated database is gitignored; the CSV remains the source of truth.
+
+For example, query spending totals by category with Python:
+
+```shell
+python3 -c "import sqlite3; db=sqlite3.connect('Assets/transactions.db'); print(db.execute('SELECT category, ROUND(SUM(amount), 2) FROM transactions GROUP BY category ORDER BY category').fetchall())"
+```
 
 ### Anticipated challenges
 
