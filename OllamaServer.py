@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 from ollama import Client, ResponseError
 
 
-MODEL = "qwen2.5:3b"
+MODEL = "Leon"
 MAX_REQUEST_SIZE = 1_000_000
 
 

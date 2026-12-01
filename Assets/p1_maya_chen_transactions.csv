@@ -1,0 +1,174 @@
+transaction_id,persona_id,persona_name,date,merchant,category,description,amount,payment_method
+TXN00001,P1,Maya Chen,2026-06-01,Lakeside Apartments,Housing,Monthly rent,-1650.0,ach
+TXN00013,P1,Maya Chen,2026-06-03,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00014,P1,Maya Chen,2026-06-03,Taco Corner,Dining Out,Taco Corner,-38.11,credit_card
+TXN00025,P1,Maya Chen,2026-06-05,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00026,P1,Maya Chen,2026-06-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00027,P1,Maya Chen,2026-06-05,QuickFuel,Transportation,QuickFuel,-43.78,credit_card
+TXN00035,P1,Maya Chen,2026-06-06,Greenleaf Grocers,Groceries,Greenleaf Grocers,-73.38,debit_card
+TXN00041,P1,Maya Chen,2026-06-07,Cinema Eight,Entertainment,Cinema Eight,-26.04,credit_card
+TXN00047,P1,Maya Chen,2026-06-08,FiberNet Internet,Utilities,FiberNet Internet,-62.53,ach
+TXN00054,P1,Maya Chen,2026-06-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00055,P1,Maya Chen,2026-06-09,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-21.02,credit_card
+TXN00056,P1,Maya Chen,2026-06-09,Cinema Eight,Entertainment,Cinema Eight,-28.0,credit_card
+TXN00057,P1,Maya Chen,2026-06-09,QuickFuel,Transportation,QuickFuel,-35.92,credit_card
+TXN00074,P1,Maya Chen,2026-06-12,ValueMart,Groceries,ValueMart,-48.16,debit_card
+TXN00075,P1,Maya Chen,2026-06-12,Fresh Basket Market,Groceries,Fresh Basket Market,-48.36,debit_card
+TXN00076,P1,Maya Chen,2026-06-12,Metro Electric,Utilities,Metro Electric,-78.87,ach
+TXN00083,P1,Maya Chen,2026-06-13,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-39.6,credit_card
+TXN00090,P1,Maya Chen,2026-06-14,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00091,P1,Maya Chen,2026-06-14,Cinema Eight,Entertainment,Cinema Eight,-15.63,credit_card
+TXN00092,P1,Maya Chen,2026-06-14,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-31.22,credit_card
+TXN00093,P1,Maya Chen,2026-06-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00099,P1,Maya Chen,2026-06-15,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-24.76,credit_card
+TXN00110,P1,Maya Chen,2026-06-17,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00116,P1,Maya Chen,2026-06-18,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00127,P1,Maya Chen,2026-06-19,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00133,P1,Maya Chen,2026-06-20,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-37.17,credit_card
+TXN00134,P1,Maya Chen,2026-06-20,Northstar Mobile,Utilities,Northstar Mobile,-55.0,ach
+TXN00139,P1,Maya Chen,2026-06-21,ValueMart,Groceries,ValueMart,-68.65,debit_card
+TXN00145,P1,Maya Chen,2026-06-22,Sizzle Grill,Dining Out,Sizzle Grill,-34.57,credit_card
+TXN00146,P1,Maya Chen,2026-06-22,QuickFuel,Transportation,QuickFuel,-43.85,credit_card
+TXN00151,P1,Maya Chen,2026-06-23,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-31.09,credit_card
+TXN00154,P1,Maya Chen,2026-06-25,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-32.06,credit_card
+TXN00155,P1,Maya Chen,2026-06-25,Greenleaf Grocers,Groceries,Greenleaf Grocers,-73.27,debit_card
+TXN00173,P1,Maya Chen,2026-06-29,Greenleaf Grocers,Groceries,Greenleaf Grocers,-62.54,debit_card
+TXN00178,P1,Maya Chen,2026-07-01,Lakeside Apartments,Housing,Monthly rent,-1650.0,ach
+TXN00187,P1,Maya Chen,2026-07-02,Noodle Theory,Dining Out,Noodle Theory,-15.61,credit_card
+TXN00191,P1,Maya Chen,2026-07-03,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00192,P1,Maya Chen,2026-07-03,HomeNest Goods,Shopping,HomeNest Goods,-69.68,credit_card
+TXN00199,P1,Maya Chen,2026-07-04,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00200,P1,Maya Chen,2026-07-04,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00207,P1,Maya Chen,2026-07-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00208,P1,Maya Chen,2026-07-05,ValueMart,Groceries,ValueMart,-39.37,debit_card
+TXN00223,P1,Maya Chen,2026-07-07,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-24.46,credit_card
+TXN00227,P1,Maya Chen,2026-07-08,FiberNet Internet,Utilities,FiberNet Internet,-66.59,ach
+TXN00228,P1,Maya Chen,2026-07-08,Fresh Basket Market,Groceries,Fresh Basket Market,-82.83,debit_card
+TXN00232,P1,Maya Chen,2026-07-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00233,P1,Maya Chen,2026-07-09,QuickFuel,Transportation,QuickFuel,-34.49,credit_card
+TXN00250,P1,Maya Chen,2026-07-12,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00251,P1,Maya Chen,2026-07-12,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-22.9,credit_card
+TXN00252,P1,Maya Chen,2026-07-12,Fresh Basket Market,Groceries,Fresh Basket Market,-73.08,debit_card
+TXN00253,P1,Maya Chen,2026-07-12,Metro Electric,Utilities,Metro Electric,-74.92,ach
+TXN00260,P1,Maya Chen,2026-07-13,Taco Corner,Dining Out,Taco Corner,-21.18,credit_card
+TXN00265,P1,Maya Chen,2026-07-14,Fresh Basket Market,Groceries,Fresh Basket Market,-29.64,debit_card
+TXN00266,P1,Maya Chen,2026-07-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00274,P1,Maya Chen,2026-07-16,Sizzle Grill,Dining Out,Sizzle Grill,-37.97,credit_card
+TXN00275,P1,Maya Chen,2026-07-16,Taco Corner,Dining Out,Taco Corner,-40.72,credit_card
+TXN00284,P1,Maya Chen,2026-07-17,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00285,P1,Maya Chen,2026-07-18,HomeNest Goods,Shopping,HomeNest Goods,-31.23,credit_card
+TXN00298,P1,Maya Chen,2026-07-20,Northstar Mobile,Utilities,Northstar Mobile,-55.0,ach
+TXN00310,P1,Maya Chen,2026-07-23,QuickFuel,Transportation,QuickFuel,-38.76,credit_card
+TXN00311,P1,Maya Chen,2026-07-23,ValueMart,Groceries,ValueMart,-84.93,debit_card
+TXN00318,P1,Maya Chen,2026-07-25,Sizzle Grill,Dining Out,Sizzle Grill,-38.14,credit_card
+TXN00327,P1,Maya Chen,2026-07-26,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00334,P1,Maya Chen,2026-07-27,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-44.33,credit_card
+TXN00339,P1,Maya Chen,2026-07-28,Noodle Theory,Dining Out,Noodle Theory,-29.15,credit_card
+TXN00340,P1,Maya Chen,2026-07-28,Sizzle Grill,Dining Out,Sizzle Grill,-33.88,credit_card
+TXN00345,P1,Maya Chen,2026-07-29,Cinema Eight,Entertainment,Cinema Eight,-29.1,credit_card
+TXN00349,P1,Maya Chen,2026-07-30,ValueMart,Groceries,ValueMart,-66.57,debit_card
+TXN00351,P1,Maya Chen,2026-07-31,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00352,P1,Maya Chen,2026-07-31,QuickFuel,Transportation,QuickFuel,-44.22,credit_card
+TXN00358,P1,Maya Chen,2026-08-01,Lakeside Apartments,Housing,Monthly rent,-1650.0,ach
+TXN00365,P1,Maya Chen,2026-08-02,QuickFuel,Transportation,QuickFuel,-42.58,credit_card
+TXN00373,P1,Maya Chen,2026-08-03,QuickFuel,Transportation,QuickFuel,-45.69,credit_card
+TXN00379,P1,Maya Chen,2026-08-04,ValueMart,Groceries,ValueMart,-74.07,debit_card
+TXN00384,P1,Maya Chen,2026-08-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00385,P1,Maya Chen,2026-08-05,Taco Corner,Dining Out,Taco Corner,-19.37,credit_card
+TXN00390,P1,Maya Chen,2026-08-06,Greenleaf Grocers,Groceries,Greenleaf Grocers,-54.78,debit_card
+TXN00395,P1,Maya Chen,2026-08-07,Sizzle Grill,Dining Out,Sizzle Grill,-38.89,credit_card
+TXN00404,P1,Maya Chen,2026-08-08,FiberNet Internet,Utilities,FiberNet Internet,-66.06,ach
+TXN00412,P1,Maya Chen,2026-08-09,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00413,P1,Maya Chen,2026-08-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00428,P1,Maya Chen,2026-08-11,Fresh Basket Market,Groceries,Fresh Basket Market,-81.88,debit_card
+TXN00435,P1,Maya Chen,2026-08-12,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00436,P1,Maya Chen,2026-08-12,Sizzle Grill,Dining Out,Sizzle Grill,-32.52,credit_card
+TXN00437,P1,Maya Chen,2026-08-12,Metro Electric,Utilities,Metro Electric,-78.48,ach
+TXN00446,P1,Maya Chen,2026-08-14,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00447,P1,Maya Chen,2026-08-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00459,P1,Maya Chen,2026-08-16,Fresh Basket Market,Groceries,Fresh Basket Market,-80.15,debit_card
+TXN00475,P1,Maya Chen,2026-08-20,Northstar Mobile,Utilities,Northstar Mobile,-55.0,ach
+TXN00476,P1,Maya Chen,2026-08-20,Target Plus,Shopping,Target Plus,-62.62,credit_card
+TXN00477,P1,Maya Chen,2026-08-20,Fresh Basket Market,Groceries,Fresh Basket Market,-65.35,debit_card
+TXN00480,P1,Maya Chen,2026-08-21,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-26.69,credit_card
+TXN00485,P1,Maya Chen,2026-08-22,Noodle Theory,Dining Out,Noodle Theory,-16.43,credit_card
+TXN00486,P1,Maya Chen,2026-08-22,Noodle Theory,Dining Out,Noodle Theory,-17.26,credit_card
+TXN00494,P1,Maya Chen,2026-08-23,Pagebound Books,Entertainment,Pagebound Books,-33.54,credit_card
+TXN00495,P1,Maya Chen,2026-08-23,Fresh Basket Market,Groceries,Fresh Basket Market,-58.58,debit_card
+TXN00504,P1,Maya Chen,2026-08-24,Cinema Eight,Entertainment,Cinema Eight,-16.14,credit_card
+TXN00508,P1,Maya Chen,2026-08-25,QuickFuel,Transportation,QuickFuel,-36.63,credit_card
+TXN00515,P1,Maya Chen,2026-08-27,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00523,P1,Maya Chen,2026-08-28,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00524,P1,Maya Chen,2026-08-28,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00525,P1,Maya Chen,2026-08-28,Greenleaf Grocers,Groceries,Greenleaf Grocers,-91.65,debit_card
+TXN00528,P1,Maya Chen,2026-08-29,ValueMart,Groceries,ValueMart,-94.19,debit_card
+TXN00531,P1,Maya Chen,2026-08-30,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-39.04,credit_card
+TXN00532,P1,Maya Chen,2026-08-30,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-39.78,credit_card
+TXN00541,P1,Maya Chen,2026-09-01,Lakeside Apartments,Housing,Monthly rent,-1650.0,ach
+TXN00553,P1,Maya Chen,2026-09-03,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00554,P1,Maya Chen,2026-09-03,Taco Corner,Dining Out,Taco Corner,-16.21,credit_card
+TXN00555,P1,Maya Chen,2026-09-03,ValueMart,Groceries,ValueMart,-57.88,debit_card
+TXN00565,P1,Maya Chen,2026-09-04,ValueMart,Groceries,ValueMart,-87.77,debit_card
+TXN00572,P1,Maya Chen,2026-09-05,Taco Corner,Dining Out,Taco Corner,-14.4,credit_card
+TXN00573,P1,Maya Chen,2026-09-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00574,P1,Maya Chen,2026-09-05,HomeNest Goods,Shopping,HomeNest Goods,-43.84,credit_card
+TXN00597,P1,Maya Chen,2026-09-08,FiberNet Internet,Utilities,FiberNet Internet,-63.8,ach
+TXN00599,P1,Maya Chen,2026-09-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00600,P1,Maya Chen,2026-09-09,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-36.63,credit_card
+TXN00606,P1,Maya Chen,2026-09-10,Sizzle Grill,Dining Out,Sizzle Grill,-27.87,credit_card
+TXN00620,P1,Maya Chen,2026-09-11,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00621,P1,Maya Chen,2026-09-11,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00622,P1,Maya Chen,2026-09-11,QuickFuel,Transportation,QuickFuel,-45.49,credit_card
+TXN00627,P1,Maya Chen,2026-09-12,Metro Electric,Utilities,Metro Electric,-77.76,ach
+TXN00634,P1,Maya Chen,2026-09-13,Greenleaf Grocers,Groceries,Greenleaf Grocers,-58.15,debit_card
+TXN00640,P1,Maya Chen,2026-09-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00650,P1,Maya Chen,2026-09-16,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-39.86,credit_card
+TXN00660,P1,Maya Chen,2026-09-18,QuickFuel,Transportation,QuickFuel,-35.51,credit_card
+TXN00668,P1,Maya Chen,2026-09-19,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-44.9,credit_card
+TXN00678,P1,Maya Chen,2026-09-20,ValueMart,Groceries,ValueMart,-46.58,debit_card
+TXN00679,P1,Maya Chen,2026-09-20,Northstar Mobile,Utilities,Northstar Mobile,-55.0,ach
+TXN00680,P1,Maya Chen,2026-09-20,ValueMart,Groceries,ValueMart,-60.47,debit_card
+TXN00685,P1,Maya Chen,2026-09-21,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-26.47,credit_card
+TXN00698,P1,Maya Chen,2026-09-24,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-27.94,credit_card
+TXN00699,P1,Maya Chen,2026-09-24,Fresh Basket Market,Groceries,Fresh Basket Market,-75.81,debit_card
+TXN00703,P1,Maya Chen,2026-09-25,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00704,P1,Maya Chen,2026-09-25,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00709,P1,Maya Chen,2026-09-26,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-22.59,credit_card
+TXN00716,P1,Maya Chen,2026-09-27,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00725,P1,Maya Chen,2026-09-29,Cinema Eight,Entertainment,Cinema Eight,-26.08,credit_card
+TXN00730,P1,Maya Chen,2026-09-30,QuickFuel,Transportation,QuickFuel,-42.24,credit_card
+TXN00731,P1,Maya Chen,2026-09-30,Greenleaf Grocers,Groceries,Greenleaf Grocers,-87.83,debit_card
+TXN00735,P1,Maya Chen,2026-10-01,Noodle Theory,Dining Out,Noodle Theory,-38.02,credit_card
+TXN00736,P1,Maya Chen,2026-10-01,Lakeside Apartments,Housing,Monthly rent,-1650.0,ach
+TXN00745,P1,Maya Chen,2026-10-02,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-35.38,credit_card
+TXN00754,P1,Maya Chen,2026-10-03,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00760,P1,Maya Chen,2026-10-04,Sizzle Grill,Dining Out,Sizzle Grill,-22.93,credit_card
+TXN00766,P1,Maya Chen,2026-10-05,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00767,P1,Maya Chen,2026-10-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00773,P1,Maya Chen,2026-10-06,Taco Corner,Dining Out,Taco Corner,-39.53,credit_card
+TXN00774,P1,Maya Chen,2026-10-06,Fresh Basket Market,Groceries,Fresh Basket Market,-53.66,debit_card
+TXN00785,P1,Maya Chen,2026-10-08,Taco Corner,Dining Out,Taco Corner,-19.82,credit_card
+TXN00786,P1,Maya Chen,2026-10-08,FiberNet Internet,Utilities,FiberNet Internet,-65.32,ach
+TXN00791,P1,Maya Chen,2026-10-09,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00792,P1,Maya Chen,2026-10-09,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+TXN00793,P1,Maya Chen,2026-10-09,Cinema Eight,Entertainment,Cinema Eight,-31.39,credit_card
+TXN00794,P1,Maya Chen,2026-10-09,QuickFuel,Transportation,QuickFuel,-43.95,credit_card
+TXN00812,P1,Maya Chen,2026-10-12,Metro Electric,Utilities,Metro Electric,-76.42,ach
+TXN00819,P1,Maya Chen,2026-10-13,QuickFuel,Transportation,QuickFuel,-37.79,credit_card
+TXN00820,P1,Maya Chen,2026-10-13,Fresh Basket Market,Groceries,Fresh Basket Market,-55.8,debit_card
+TXN00826,P1,Maya Chen,2026-10-14,QuickFuel,Transportation,QuickFuel,-46.37,credit_card
+TXN00827,P1,Maya Chen,2026-10-14,FitPulse Gym,Subscriptions,FitPulse Gym,-49.99,credit_card
+TXN00837,P1,Maya Chen,2026-10-16,Noodle Theory,Dining Out,Noodle Theory,-16.74,credit_card
+TXN00838,P1,Maya Chen,2026-10-16,Taco Corner,Dining Out,Taco Corner,-31.79,credit_card
+TXN00862,P1,Maya Chen,2026-10-20,HomeNest Goods,Shopping,HomeNest Goods,-25.72,credit_card
+TXN00863,P1,Maya Chen,2026-10-20,Northstar Mobile,Utilities,Northstar Mobile,-55.0,ach
+TXN00864,P1,Maya Chen,2026-10-20,HomeNest Goods,Shopping,HomeNest Goods,-109.65,credit_card
+TXN00870,P1,Maya Chen,2026-10-21,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00876,P1,Maya Chen,2026-10-22,Greenleaf Grocers,Groceries,Greenleaf Grocers,-32.17,debit_card
+TXN00877,P1,Maya Chen,2026-10-22,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-38.26,credit_card
+TXN00885,P1,Maya Chen,2026-10-23,Brightwave Software Inc,Income,Payroll direct deposit,2900.0,direct_deposit
+TXN00890,P1,Maya Chen,2026-10-24,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-34.67,credit_card
+TXN00899,P1,Maya Chen,2026-10-26,Sizzle Grill,Dining Out,Sizzle Grill,-23.42,credit_card
+TXN00900,P1,Maya Chen,2026-10-26,ValueMart,Groceries,ValueMart,-53.49,debit_card
+TXN00908,P1,Maya Chen,2026-10-28,CityRide Transit,Transportation,CityRide Transit,-2.5,credit_card
+TXN00914,P1,Maya Chen,2026-10-29,ValueMart,Groceries,ValueMart,-91.39,debit_card

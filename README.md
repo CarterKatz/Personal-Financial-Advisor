@@ -31,17 +31,28 @@ I will compare four conditions: **local × SQL-only**, **local × purpose-built*
 
 Everything uses free resources: Python, SQLite, Ollama, Groq’s free tier, and synthetic data.
 
-### Ollama cloud chat route
+### Running the Leon model
 
-Create a virtual environment and install the dependencies:
-
+Create the Leon Model
 ```shell
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+ollama pull llama3.2
+ollama create Leon -f Modelfile
 ```
 
-Set `GROQ_API_KEY` in the environment or in a project-root `.env` file (which is
-gitignored), then run the Groq example with `.venv/bin/python Agent.py`.
+Create the public 
+```shell
+ollama serve
+python OllamaServer.py
+```
+
+(In another terminal)
+Call the Leon model
+```shell
+curl http://127.0.0.1:8000/api/chat \
+  -H "Content-Type: application/json" \
+  -d '{"messages":[{"role":"user","content":"What is Compound Interest?"}]}'
+```
+### ADD FUNCTION SUPPORT HERE 
 
 ### SQLite transactions database
 

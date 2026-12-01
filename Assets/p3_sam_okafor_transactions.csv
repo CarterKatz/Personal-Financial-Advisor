@@ -1,0 +1,220 @@
+transaction_id,persona_id,persona_name,date,merchant,category,description,amount,payment_method
+TXN00004,P3,Sam Okafor,2026-06-01,Parkview Residences,Housing,Monthly housing payment,-2100.0,ach
+TXN00009,P3,Sam Okafor,2026-06-02,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.28,credit_card
+TXN00010,P3,Sam Okafor,2026-06-02,Taco Corner,Dining Out,Taco Corner,-30.73,credit_card
+TXN00011,P3,Sam Okafor,2026-06-02,Fresh Basket Market,Groceries,Fresh Basket Market,-100.1,debit_card
+TXN00016,P3,Sam Okafor,2026-06-03,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.67,credit_card
+TXN00020,P3,Sam Okafor,2026-06-04,Fresh Basket Market,Groceries,Fresh Basket Market,-59.4,debit_card
+TXN00029,P3,Sam Okafor,2026-06-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00038,P3,Sam Okafor,2026-06-06,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-27.11,credit_card
+TXN00045,P3,Sam Okafor,2026-06-07,FiberNet Internet,Utilities,FiberNet Internet,-64.32,ach
+TXN00050,P3,Sam Okafor,2026-06-08,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-56.41,credit_card
+TXN00059,P3,Sam Okafor,2026-06-09,Noodle Theory,Dining Out,Noodle Theory,-58.41,credit_card
+TXN00063,P3,Sam Okafor,2026-06-10,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.3,credit_card
+TXN00064,P3,Sam Okafor,2026-06-10,QuickFuel,Transportation,QuickFuel,-46.76,credit_card
+TXN00068,P3,Sam Okafor,2026-06-11,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-31.77,credit_card
+TXN00069,P3,Sam Okafor,2026-06-11,Metro Electric,Utilities,Metro Electric,-92.4,ach
+TXN00070,P3,Sam Okafor,2026-06-11,Greenleaf Grocers,Groceries,Greenleaf Grocers,-108.92,debit_card
+TXN00079,P3,Sam Okafor,2026-06-12,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.19,credit_card
+TXN00086,P3,Sam Okafor,2026-06-13,Greenleaf Grocers,Groceries,Greenleaf Grocers,-66.83,debit_card
+TXN00101,P3,Sam Okafor,2026-06-15,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00102,P3,Sam Okafor,2026-06-15,HomeNest Goods,Shopping,HomeNest Goods,-81.21,credit_card
+TXN00106,P3,Sam Okafor,2026-06-16,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-31.51,credit_card
+TXN00112,P3,Sam Okafor,2026-06-17,Daily Grind Cafe,Coffee Shops,Coffee purchase,-4.54,credit_card
+TXN00113,P3,Sam Okafor,2026-06-17,Metro Parking,Transportation,Metro Parking,-12.11,credit_card
+TXN00121,P3,Sam Okafor,2026-06-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00122,P3,Sam Okafor,2026-06-18,QuickFuel,Transportation,QuickFuel,-40.85,credit_card
+TXN00123,P3,Sam Okafor,2026-06-18,Fresh Basket Market,Groceries,Fresh Basket Market,-93.03,debit_card
+TXN00131,P3,Sam Okafor,2026-06-19,Northstar Mobile,Utilities,Northstar Mobile,-71.7,ach
+TXN00137,P3,Sam Okafor,2026-06-20,Noodle Theory,Dining Out,Noodle Theory,-34.66,credit_card
+TXN00138,P3,Sam Okafor,2026-06-20,ValueMart,Groceries,ValueMart,-46.3,debit_card
+TXN00148,P3,Sam Okafor,2026-06-22,Fresh Basket Market,Groceries,Fresh Basket Market,-119.39,debit_card
+TXN00152,P3,Sam Okafor,2026-06-23,Metro Parking,Transportation,Metro Parking,-15.19,credit_card
+TXN00156,P3,Sam Okafor,2026-06-25,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-45.25,credit_card
+TXN00157,P3,Sam Okafor,2026-06-25,ValueMart,Groceries,ValueMart,-45.82,debit_card
+TXN00161,P3,Sam Okafor,2026-06-26,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.22,credit_card
+TXN00166,P3,Sam Okafor,2026-06-27,HomeNest Goods,Shopping,HomeNest Goods,-71.74,credit_card
+TXN00174,P3,Sam Okafor,2026-06-29,QuickFuel,Transportation,QuickFuel,-39.9,credit_card
+TXN00176,P3,Sam Okafor,2026-06-30,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00181,P3,Sam Okafor,2026-07-01,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-55.08,credit_card
+TXN00182,P3,Sam Okafor,2026-07-01,Greenleaf Grocers,Groceries,Greenleaf Grocers,-92.25,debit_card
+TXN00183,P3,Sam Okafor,2026-07-01,Parkview Residences,Housing,Monthly housing payment,-2100.0,ach
+TXN00190,P3,Sam Okafor,2026-07-02,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.67,credit_card
+TXN00196,P3,Sam Okafor,2026-07-03,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.77,credit_card
+TXN00203,P3,Sam Okafor,2026-07-04,Metro Parking,Transportation,Metro Parking,-13.18,credit_card
+TXN00212,P3,Sam Okafor,2026-07-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00213,P3,Sam Okafor,2026-07-05,Fresh Basket Market,Groceries,Fresh Basket Market,-99.28,debit_card
+TXN00219,P3,Sam Okafor,2026-07-06,Pagebound Books,Entertainment,Pagebound Books,-15.73,credit_card
+TXN00225,P3,Sam Okafor,2026-07-07,Greenleaf Grocers,Groceries,Greenleaf Grocers,-64.42,debit_card
+TXN00226,P3,Sam Okafor,2026-07-07,FiberNet Internet,Utilities,FiberNet Internet,-66.97,ach
+TXN00235,P3,Sam Okafor,2026-07-09,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.53,credit_card
+TXN00240,P3,Sam Okafor,2026-07-10,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.68,credit_card
+TXN00241,P3,Sam Okafor,2026-07-10,Greenleaf Grocers,Groceries,Greenleaf Grocers,-104.99,debit_card
+TXN00247,P3,Sam Okafor,2026-07-11,Metro Electric,Utilities,Metro Electric,-90.86,ach
+TXN00257,P3,Sam Okafor,2026-07-12,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-43.06,credit_card
+TXN00258,P3,Sam Okafor,2026-07-12,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-49.99,credit_card
+TXN00261,P3,Sam Okafor,2026-07-13,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.9,credit_card
+TXN00267,P3,Sam Okafor,2026-07-14,Taco Corner,Dining Out,Taco Corner,-31.14,credit_card
+TXN00268,P3,Sam Okafor,2026-07-14,QuickFuel,Transportation,QuickFuel,-49.06,credit_card
+TXN00270,P3,Sam Okafor,2026-07-15,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00271,P3,Sam Okafor,2026-07-15,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.8,credit_card
+TXN00290,P3,Sam Okafor,2026-07-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00291,P3,Sam Okafor,2026-07-18,Fresh Basket Market,Groceries,Fresh Basket Market,-37.74,debit_card
+TXN00294,P3,Sam Okafor,2026-07-19,Northstar Mobile,Utilities,Northstar Mobile,-71.57,ach
+TXN00301,P3,Sam Okafor,2026-07-20,Fresh Basket Market,Groceries,Fresh Basket Market,-85.49,debit_card
+TXN00304,P3,Sam Okafor,2026-07-21,QuickFuel,Transportation,QuickFuel,-50.93,credit_card
+TXN00308,P3,Sam Okafor,2026-07-22,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.73,credit_card
+TXN00316,P3,Sam Okafor,2026-07-24,Fresh Basket Market,Groceries,Fresh Basket Market,-55.46,debit_card
+TXN00323,P3,Sam Okafor,2026-07-25,QuickFuel,Transportation,QuickFuel,-59.26,credit_card
+TXN00331,P3,Sam Okafor,2026-07-26,Noodle Theory,Dining Out,Noodle Theory,-49.13,credit_card
+TXN00336,P3,Sam Okafor,2026-07-27,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.89,credit_card
+TXN00342,P3,Sam Okafor,2026-07-28,Metro Parking,Transportation,Metro Parking,-8.55,credit_card
+TXN00343,P3,Sam Okafor,2026-07-28,ValueMart,Groceries,ValueMart,-38.76,debit_card
+TXN00347,P3,Sam Okafor,2026-07-29,Cinema Eight,Entertainment,Cinema Eight,-16.97,credit_card
+TXN00353,P3,Sam Okafor,2026-07-31,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00354,P3,Sam Okafor,2026-07-31,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.88,credit_card
+TXN00355,P3,Sam Okafor,2026-07-31,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-42.32,credit_card
+TXN00360,P3,Sam Okafor,2026-08-01,ValueMart,Groceries,ValueMart,-109.14,debit_card
+TXN00361,P3,Sam Okafor,2026-08-01,Parkview Residences,Housing,Monthly housing payment,-2100.0,ach
+TXN00376,P3,Sam Okafor,2026-08-03,QuickFuel,Transportation,QuickFuel,-49.06,credit_card
+TXN00381,P3,Sam Okafor,2026-08-04,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.79,credit_card
+TXN00382,P3,Sam Okafor,2026-08-04,Noodle Theory,Dining Out,Noodle Theory,-31.85,credit_card
+TXN00386,P3,Sam Okafor,2026-08-05,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.78,credit_card
+TXN00387,P3,Sam Okafor,2026-08-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00392,P3,Sam Okafor,2026-08-06,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.04,credit_card
+TXN00393,P3,Sam Okafor,2026-08-06,Metro Parking,Transportation,Metro Parking,-13.92,credit_card
+TXN00399,P3,Sam Okafor,2026-08-07,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.86,credit_card
+TXN00400,P3,Sam Okafor,2026-08-07,FiberNet Internet,Utilities,FiberNet Internet,-63.42,ach
+TXN00401,P3,Sam Okafor,2026-08-07,Fresh Basket Market,Groceries,Fresh Basket Market,-99.12,debit_card
+TXN00418,P3,Sam Okafor,2026-08-09,QuickFuel,Transportation,QuickFuel,-40.75,credit_card
+TXN00419,P3,Sam Okafor,2026-08-09,Fresh Basket Market,Groceries,Fresh Basket Market,-46.91,debit_card
+TXN00423,P3,Sam Okafor,2026-08-10,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.66,credit_card
+TXN00424,P3,Sam Okafor,2026-08-10,QuickFuel,Transportation,QuickFuel,-51.52,credit_card
+TXN00430,P3,Sam Okafor,2026-08-11,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.56,credit_card
+TXN00431,P3,Sam Okafor,2026-08-11,ValueMart,Groceries,ValueMart,-83.97,debit_card
+TXN00432,P3,Sam Okafor,2026-08-11,Metro Electric,Utilities,Metro Electric,-88.9,ach
+TXN00449,P3,Sam Okafor,2026-08-14,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00450,P3,Sam Okafor,2026-08-14,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.39,credit_card
+TXN00451,P3,Sam Okafor,2026-08-14,ValueMart,Groceries,ValueMart,-100.67,debit_card
+TXN00460,P3,Sam Okafor,2026-08-16,Noodle Theory,Dining Out,Noodle Theory,-38.97,credit_card
+TXN00465,P3,Sam Okafor,2026-08-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00466,P3,Sam Okafor,2026-08-18,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.19,credit_card
+TXN00467,P3,Sam Okafor,2026-08-18,Greenleaf Grocers,Groceries,Greenleaf Grocers,-109.48,debit_card
+TXN00469,P3,Sam Okafor,2026-08-19,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-4.88,credit_card
+TXN00470,P3,Sam Okafor,2026-08-19,Metro Parking,Transportation,Metro Parking,-9.54,credit_card
+TXN00471,P3,Sam Okafor,2026-08-19,Northstar Mobile,Utilities,Northstar Mobile,-72.56,ach
+TXN00478,P3,Sam Okafor,2026-08-20,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.74,credit_card
+TXN00481,P3,Sam Okafor,2026-08-21,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.78,credit_card
+TXN00491,P3,Sam Okafor,2026-08-22,Taco Corner,Dining Out,Taco Corner,-28.81,credit_card
+TXN00492,P3,Sam Okafor,2026-08-22,ValueMart,Groceries,ValueMart,-53.79,debit_card
+TXN00502,P3,Sam Okafor,2026-08-23,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-58.59,credit_card
+TXN00505,P3,Sam Okafor,2026-08-24,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.17,credit_card
+TXN00506,P3,Sam Okafor,2026-08-24,Cinema Eight,Entertainment,Cinema Eight,-29.94,credit_card
+TXN00507,P3,Sam Okafor,2026-08-24,ValueMart,Groceries,ValueMart,-115.62,debit_card
+TXN00510,P3,Sam Okafor,2026-08-25,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.6,credit_card
+TXN00517,P3,Sam Okafor,2026-08-27,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-25.07,credit_card
+TXN00518,P3,Sam Okafor,2026-08-27,Pagebound Books,Entertainment,Pagebound Books,-33.25,credit_card
+TXN00519,P3,Sam Okafor,2026-08-27,Target Plus,Shopping,Target Plus,-79.78,credit_card
+TXN00535,P3,Sam Okafor,2026-08-30,Taco Corner,Dining Out,Taco Corner,-25.11,credit_card
+TXN00540,P3,Sam Okafor,2026-08-31,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00544,P3,Sam Okafor,2026-09-01,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.49,credit_card
+TXN00545,P3,Sam Okafor,2026-09-01,ValueMart,Groceries,ValueMart,-92.69,debit_card
+TXN00546,P3,Sam Okafor,2026-09-01,Parkview Residences,Housing,Monthly housing payment,-2100.0,ach
+TXN00551,P3,Sam Okafor,2026-09-02,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.45,credit_card
+TXN00559,P3,Sam Okafor,2026-09-03,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.16,credit_card
+TXN00560,P3,Sam Okafor,2026-09-03,Noodle Theory,Dining Out,Noodle Theory,-56.51,credit_card
+TXN00561,P3,Sam Okafor,2026-09-03,PrimeShip Annual Membership,Subscriptions,Annual membership renewal,-139.0,credit_card
+TXN00568,P3,Sam Okafor,2026-09-04,Daily Grind Cafe,Coffee Shops,Coffee purchase,-7.16,credit_card
+TXN00569,P3,Sam Okafor,2026-09-04,Greenleaf Grocers,Groceries,Greenleaf Grocers,-38.99,debit_card
+TXN00570,P3,Sam Okafor,2026-09-04,Sizzle Grill,Dining Out,Sizzle Grill,-40.01,credit_card
+TXN00579,P3,Sam Okafor,2026-09-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00588,P3,Sam Okafor,2026-09-06,Target Plus,Shopping,Target Plus,-47.97,credit_card
+TXN00591,P3,Sam Okafor,2026-09-07,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.05,credit_card
+TXN00592,P3,Sam Okafor,2026-09-07,Sizzle Grill,Dining Out,Sizzle Grill,-50.1,credit_card
+TXN00593,P3,Sam Okafor,2026-09-07,FiberNet Internet,Utilities,FiberNet Internet,-67.33,ach
+TXN00603,P3,Sam Okafor,2026-09-09,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.7,credit_card
+TXN00604,P3,Sam Okafor,2026-09-09,QuickFuel,Transportation,QuickFuel,-52.32,credit_card
+TXN00611,P3,Sam Okafor,2026-09-10,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.51,credit_card
+TXN00612,P3,Sam Okafor,2026-09-10,Noodle Theory,Dining Out,Noodle Theory,-53.39,credit_card
+TXN00613,P3,Sam Okafor,2026-09-10,HomeNest Goods,Shopping,HomeNest Goods,-60.82,credit_card
+TXN00624,P3,Sam Okafor,2026-09-11,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.94,credit_card
+TXN00625,P3,Sam Okafor,2026-09-11,Metro Electric,Utilities,Metro Electric,-88.92,ach
+TXN00631,P3,Sam Okafor,2026-09-12,ValueMart,Groceries,ValueMart,-67.4,debit_card
+TXN00642,P3,Sam Okafor,2026-09-14,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.52,credit_card
+TXN00646,P3,Sam Okafor,2026-09-15,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00647,P3,Sam Okafor,2026-09-15,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.05,credit_card
+TXN00652,P3,Sam Okafor,2026-09-16,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.47,credit_card
+TXN00653,P3,Sam Okafor,2026-09-16,Metro Parking,Transportation,Metro Parking,-16.89,credit_card
+TXN00654,P3,Sam Okafor,2026-09-16,Pagebound Books,Entertainment,Pagebound Books,-17.63,credit_card
+TXN00655,P3,Sam Okafor,2026-09-16,Greenleaf Grocers,Groceries,Greenleaf Grocers,-50.63,debit_card
+TXN00662,P3,Sam Okafor,2026-09-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00663,P3,Sam Okafor,2026-09-18,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.91,credit_card
+TXN00664,P3,Sam Okafor,2026-09-18,Metro Parking,Transportation,Metro Parking,-10.9,credit_card
+TXN00672,P3,Sam Okafor,2026-09-19,Noodle Theory,Dining Out,Noodle Theory,-18.38,credit_card
+TXN00673,P3,Sam Okafor,2026-09-19,Greenleaf Grocers,Groceries,Greenleaf Grocers,-69.7,debit_card
+TXN00674,P3,Sam Okafor,2026-09-19,Northstar Mobile,Utilities,Northstar Mobile,-71.52,ach
+TXN00683,P3,Sam Okafor,2026-09-20,QuickFuel,Transportation,QuickFuel,-52.06,credit_card
+TXN00686,P3,Sam Okafor,2026-09-21,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.31,credit_card
+TXN00691,P3,Sam Okafor,2026-09-22,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.37,credit_card
+TXN00692,P3,Sam Okafor,2026-09-22,Fresh Basket Market,Groceries,Fresh Basket Market,-60.56,debit_card
+TXN00696,P3,Sam Okafor,2026-09-23,Sizzle Grill,Dining Out,Sizzle Grill,-43.95,credit_card
+TXN00707,P3,Sam Okafor,2026-09-25,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.37,credit_card
+TXN00708,P3,Sam Okafor,2026-09-25,QuickFuel,Transportation,QuickFuel,-50.59,credit_card
+TXN00712,P3,Sam Okafor,2026-09-26,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-56.34,credit_card
+TXN00713,P3,Sam Okafor,2026-09-26,Fresh Basket Market,Groceries,Fresh Basket Market,-103.49,debit_card
+TXN00722,P3,Sam Okafor,2026-09-28,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.13,credit_card
+TXN00723,P3,Sam Okafor,2026-09-28,Sizzle Grill,Dining Out,Sizzle Grill,-40.35,credit_card
+TXN00726,P3,Sam Okafor,2026-09-29,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.92,credit_card
+TXN00732,P3,Sam Okafor,2026-09-30,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00733,P3,Sam Okafor,2026-09-30,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.45,credit_card
+TXN00738,P3,Sam Okafor,2026-10-01,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.96,credit_card
+TXN00739,P3,Sam Okafor,2026-10-01,Sizzle Grill,Dining Out,Sizzle Grill,-18.7,credit_card
+TXN00740,P3,Sam Okafor,2026-10-01,Parkview Residences,Housing,Monthly housing payment,-2100.0,ach
+TXN00749,P3,Sam Okafor,2026-10-02,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.15,credit_card
+TXN00750,P3,Sam Okafor,2026-10-02,ValueMart,Groceries,ValueMart,-46.4,debit_card
+TXN00751,P3,Sam Okafor,2026-10-02,Greenleaf Grocers,Groceries,Greenleaf Grocers,-117.26,debit_card
+TXN00764,P3,Sam Okafor,2026-10-04,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-9.87,credit_card
+TXN00769,P3,Sam Okafor,2026-10-05,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-7.05,credit_card
+TXN00770,P3,Sam Okafor,2026-10-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00775,P3,Sam Okafor,2026-10-06,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.29,credit_card
+TXN00776,P3,Sam Okafor,2026-10-06,Greenleaf Grocers,Groceries,Greenleaf Grocers,-89.97,debit_card
+TXN00782,P3,Sam Okafor,2026-10-07,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.12,credit_card
+TXN00783,P3,Sam Okafor,2026-10-07,FiberNet Internet,Utilities,FiberNet Internet,-63.46,ach
+TXN00790,P3,Sam Okafor,2026-10-08,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.31,credit_card
+TXN00795,P3,Sam Okafor,2026-10-09,Daily Grind Cafe,Coffee Shops,Coffee purchase,-5.77,credit_card
+TXN00796,P3,Sam Okafor,2026-10-09,Taco Corner,Dining Out,Taco Corner,-18.72,credit_card
+TXN00797,P3,Sam Okafor,2026-10-09,Target Plus,Shopping,Target Plus,-48.72,credit_card
+TXN00805,P3,Sam Okafor,2026-10-11,Target Plus,Shopping,Target Plus,-33.13,credit_card
+TXN00806,P3,Sam Okafor,2026-10-11,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-51.86,credit_card
+TXN00807,P3,Sam Okafor,2026-10-11,QuickFuel,Transportation,QuickFuel,-54.15,credit_card
+TXN00808,P3,Sam Okafor,2026-10-11,QuickFuel,Transportation,QuickFuel,-56.95,credit_card
+TXN00809,P3,Sam Okafor,2026-10-11,Metro Electric,Utilities,Metro Electric,-91.88,ach
+TXN00813,P3,Sam Okafor,2026-10-12,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.62,credit_card
+TXN00814,P3,Sam Okafor,2026-10-12,Metro Parking,Transportation,Metro Parking,-13.15,credit_card
+TXN00815,P3,Sam Okafor,2026-10-12,Sizzle Grill,Dining Out,Sizzle Grill,-40.02,credit_card
+TXN00822,P3,Sam Okafor,2026-10-13,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.68,credit_card
+TXN00823,P3,Sam Okafor,2026-10-13,Metro Parking,Transportation,Metro Parking,-9.31,credit_card
+TXN00824,P3,Sam Okafor,2026-10-13,Noodle Theory,Dining Out,Noodle Theory,-44.03,credit_card
+TXN00829,P3,Sam Okafor,2026-10-14,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.61,credit_card
+TXN00832,P3,Sam Okafor,2026-10-15,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00833,P3,Sam Okafor,2026-10-15,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-7.26,credit_card
+TXN00840,P3,Sam Okafor,2026-10-16,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.03,credit_card
+TXN00847,P3,Sam Okafor,2026-10-17,Fresh Basket Market,Groceries,Fresh Basket Market,-39.38,debit_card
+TXN00853,P3,Sam Okafor,2026-10-18,Cloudstore Storage,Subscriptions,Cloudstore Storage,-2.99,credit_card
+TXN00854,P3,Sam Okafor,2026-10-18,Greenleaf Grocers,Groceries,Greenleaf Grocers,-42.86,debit_card
+TXN00858,P3,Sam Okafor,2026-10-19,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-5.46,credit_card
+TXN00859,P3,Sam Okafor,2026-10-19,Northstar Mobile,Utilities,Northstar Mobile,-70.6,ach
+TXN00867,P3,Sam Okafor,2026-10-20,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.89,credit_card
+TXN00871,P3,Sam Okafor,2026-10-21,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.65,credit_card
+TXN00872,P3,Sam Okafor,2026-10-21,Taco Corner,Dining Out,Taco Corner,-51.39,credit_card
+TXN00880,P3,Sam Okafor,2026-10-22,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.16,credit_card
+TXN00888,P3,Sam Okafor,2026-10-23,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.12,credit_card
+TXN00889,P3,Sam Okafor,2026-10-23,ValueMart,Groceries,ValueMart,-38.36,debit_card
+TXN00901,P3,Sam Okafor,2026-10-26,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-6.68,credit_card
+TXN00904,P3,Sam Okafor,2026-10-27,Daily Grind Cafe,Coffee Shops,Coffee purchase,-7.71,credit_card
+TXN00911,P3,Sam Okafor,2026-10-28,Brew & Bean Coffee,Coffee Shops,Coffee purchase,-7.8,credit_card
+TXN00912,P3,Sam Okafor,2026-10-28,QuickFuel,Transportation,QuickFuel,-45.6,credit_card
+TXN00915,P3,Sam Okafor,2026-10-29,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.29,credit_card
+TXN00916,P3,Sam Okafor,2026-10-29,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-41.73,credit_card
+TXN00921,P3,Sam Okafor,2026-10-30,Harlow & Pine Marketing,Income,Payroll direct deposit,3400.0,direct_deposit
+TXN00922,P3,Sam Okafor,2026-10-30,Daily Grind Cafe,Coffee Shops,Coffee purchase,-6.63,credit_card

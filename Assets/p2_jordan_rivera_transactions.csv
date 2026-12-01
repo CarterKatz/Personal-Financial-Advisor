@@ -1,0 +1,238 @@
+transaction_id,persona_id,persona_name,date,merchant,category,description,amount,payment_method
+TXN00002,P2,Jordan Rivera,2026-06-01,Greenleaf Grocers,Groceries,Greenleaf Grocers,-65.65,debit_card
+TXN00003,P2,Jordan Rivera,2026-06-01,Oakview Property Mgmt,Housing,Monthly rent,-1200.0,ach
+TXN00015,P2,Jordan Rivera,2026-06-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00018,P2,Jordan Rivera,2026-06-04,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00019,P2,Jordan Rivera,2026-06-04,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-34.69,credit_card
+TXN00028,P2,Jordan Rivera,2026-06-05,DashDish Delivery,Food Delivery,Delivery order,-49.88,credit_card
+TXN00036,P2,Jordan Rivera,2026-06-06,QuickBite Delivery,Food Delivery,Delivery order,-35.97,credit_card
+TXN00037,P2,Jordan Rivera,2026-06-06,QuickBite Delivery,Food Delivery,Delivery order,-36.91,credit_card
+TXN00042,P2,Jordan Rivera,2026-06-07,DashDish Delivery,Food Delivery,Delivery order,-31.04,credit_card
+TXN00043,P2,Jordan Rivera,2026-06-07,DashDish Delivery,Food Delivery,Delivery order,-47.57,credit_card
+TXN00044,P2,Jordan Rivera,2026-06-07,DashDish Delivery,Food Delivery,Delivery order,-54.27,credit_card
+TXN00048,P2,Jordan Rivera,2026-06-08,Taco Corner,Dining Out,Taco Corner,-14.3,credit_card
+TXN00049,P2,Jordan Rivera,2026-06-08,QuickFuel,Transportation,QuickFuel,-32.29,credit_card
+TXN00058,P2,Jordan Rivera,2026-06-09,HomeNest Goods,Shopping,HomeNest Goods,-47.6,credit_card
+TXN00062,P2,Jordan Rivera,2026-06-10,FiberNet Internet,Utilities,FiberNet Internet,-50.0,ach
+TXN00067,P2,Jordan Rivera,2026-06-11,Fresh Basket Market,Groceries,Fresh Basket Market,-28.71,debit_card
+TXN00077,P2,Jordan Rivera,2026-06-12,DashDish Delivery,Food Delivery,Delivery order,-35.06,credit_card
+TXN00078,P2,Jordan Rivera,2026-06-12,DashDish Delivery,Food Delivery,Delivery order,-37.05,credit_card
+TXN00084,P2,Jordan Rivera,2026-06-13,QuickBite Delivery,Food Delivery,Delivery order,-27.45,credit_card
+TXN00085,P2,Jordan Rivera,2026-06-13,QuickBite Delivery,Food Delivery,Delivery order,-57.5,credit_card
+TXN00094,P2,Jordan Rivera,2026-06-14,RideNow,Transportation,RideNow,-21.96,credit_card
+TXN00095,P2,Jordan Rivera,2026-06-14,DashDish Delivery,Food Delivery,Delivery order,-50.45,credit_card
+TXN00096,P2,Jordan Rivera,2026-06-14,QuickBite Delivery,Food Delivery,Delivery order,-56.25,credit_card
+TXN00100,P2,Jordan Rivera,2026-06-15,Metro Electric,Utilities,Metro Electric,-60.53,ach
+TXN00105,P2,Jordan Rivera,2026-06-16,Fresh Basket Market,Groceries,Fresh Basket Market,-40.65,debit_card
+TXN00111,P2,Jordan Rivera,2026-06-17,Greenleaf Grocers,Groceries,Greenleaf Grocers,-27.57,debit_card
+TXN00117,P2,Jordan Rivera,2026-06-18,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00118,P2,Jordan Rivera,2026-06-18,RideNow,Transportation,RideNow,-13.3,credit_card
+TXN00119,P2,Jordan Rivera,2026-06-18,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-18.27,credit_card
+TXN00120,P2,Jordan Rivera,2026-06-18,QuickFuel,Transportation,QuickFuel,-35.43,credit_card
+TXN00128,P2,Jordan Rivera,2026-06-19,QuickBite Delivery,Food Delivery,Delivery order,-28.31,credit_card
+TXN00129,P2,Jordan Rivera,2026-06-19,QuickFuel,Transportation,QuickFuel,-33.17,credit_card
+TXN00130,P2,Jordan Rivera,2026-06-19,DashDish Delivery,Food Delivery,Delivery order,-42.01,credit_card
+TXN00135,P2,Jordan Rivera,2026-06-20,QuickBite Delivery,Food Delivery,Delivery order,-26.6,credit_card
+TXN00136,P2,Jordan Rivera,2026-06-20,DashDish Delivery,Food Delivery,Delivery order,-53.59,credit_card
+TXN00140,P2,Jordan Rivera,2026-06-21,QuickBite Delivery,Food Delivery,Delivery order,-26.67,credit_card
+TXN00141,P2,Jordan Rivera,2026-06-21,QuickBite Delivery,Food Delivery,Delivery order,-35.26,credit_card
+TXN00142,P2,Jordan Rivera,2026-06-21,QuickBite Delivery,Food Delivery,Delivery order,-48.7,credit_card
+TXN00147,P2,Jordan Rivera,2026-06-22,Northstar Mobile,Utilities,Northstar Mobile,-40.0,ach
+TXN00163,P2,Jordan Rivera,2026-06-27,DashDish Delivery,Food Delivery,Delivery order,-39.94,credit_card
+TXN00164,P2,Jordan Rivera,2026-06-27,QuickBite Delivery,Food Delivery,Delivery order,-42.77,credit_card
+TXN00165,P2,Jordan Rivera,2026-06-27,Greenleaf Grocers,Groceries,Greenleaf Grocers,-50.19,debit_card
+TXN00170,P2,Jordan Rivera,2026-06-28,DashDish Delivery,Food Delivery,Delivery order,-28.44,credit_card
+TXN00171,P2,Jordan Rivera,2026-06-28,QuickBite Delivery,Food Delivery,Delivery order,-33.09,credit_card
+TXN00179,P2,Jordan Rivera,2026-07-01,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-13.13,credit_card
+TXN00180,P2,Jordan Rivera,2026-07-01,Oakview Property Mgmt,Housing,Monthly rent,-1200.0,ach
+TXN00188,P2,Jordan Rivera,2026-07-02,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00189,P2,Jordan Rivera,2026-07-02,Fresh Basket Market,Groceries,Fresh Basket Market,-62.02,debit_card
+TXN00193,P2,Jordan Rivera,2026-07-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00194,P2,Jordan Rivera,2026-07-03,DashDish Delivery,Food Delivery,Delivery order,-33.56,credit_card
+TXN00195,P2,Jordan Rivera,2026-07-03,DashDish Delivery,Food Delivery,Delivery order,-34.19,credit_card
+TXN00201,P2,Jordan Rivera,2026-07-04,DashDish Delivery,Food Delivery,Delivery order,-31.67,credit_card
+TXN00202,P2,Jordan Rivera,2026-07-04,QuickBite Delivery,Food Delivery,Delivery order,-40.85,credit_card
+TXN00209,P2,Jordan Rivera,2026-07-05,QuickBite Delivery,Food Delivery,Delivery order,-30.83,credit_card
+TXN00210,P2,Jordan Rivera,2026-07-05,QuickBite Delivery,Food Delivery,Delivery order,-47.8,credit_card
+TXN00211,P2,Jordan Rivera,2026-07-05,QuickBite Delivery,Food Delivery,Delivery order,-53.66,credit_card
+TXN00218,P2,Jordan Rivera,2026-07-06,DashDish Delivery,Food Delivery,Delivery order,-18.98,credit_card
+TXN00224,P2,Jordan Rivera,2026-07-07,QuickFuel,Transportation,QuickFuel,-31.03,credit_card
+TXN00229,P2,Jordan Rivera,2026-07-08,Fresh Basket Market,Groceries,Fresh Basket Market,-55.13,debit_card
+TXN00234,P2,Jordan Rivera,2026-07-09,DashDish Delivery,Food Delivery,Delivery order,-19.57,credit_card
+TXN00238,P2,Jordan Rivera,2026-07-10,DashDish Delivery,Food Delivery,Delivery order,-27.82,credit_card
+TXN00239,P2,Jordan Rivera,2026-07-10,FiberNet Internet,Utilities,FiberNet Internet,-50.0,ach
+TXN00245,P2,Jordan Rivera,2026-07-11,QuickBite Delivery,Food Delivery,Delivery order,-40.81,credit_card
+TXN00246,P2,Jordan Rivera,2026-07-11,DashDish Delivery,Food Delivery,Delivery order,-45.68,credit_card
+TXN00254,P2,Jordan Rivera,2026-07-12,DashDish Delivery,Food Delivery,Delivery order,-36.29,credit_card
+TXN00255,P2,Jordan Rivera,2026-07-12,DashDish Delivery,Food Delivery,Delivery order,-40.39,credit_card
+TXN00256,P2,Jordan Rivera,2026-07-12,QuickBite Delivery,Food Delivery,Delivery order,-42.04,credit_card
+TXN00269,P2,Jordan Rivera,2026-07-15,Metro Electric,Utilities,Metro Electric,-60.1,ach
+TXN00276,P2,Jordan Rivera,2026-07-16,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00277,P2,Jordan Rivera,2026-07-16,RideNow,Transportation,RideNow,-12.59,credit_card
+TXN00278,P2,Jordan Rivera,2026-07-16,Fresh Basket Market,Groceries,Fresh Basket Market,-63.06,debit_card
+TXN00286,P2,Jordan Rivera,2026-07-18,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-10.67,credit_card
+TXN00287,P2,Jordan Rivera,2026-07-18,DashDish Delivery,Food Delivery,Delivery order,-27.25,credit_card
+TXN00288,P2,Jordan Rivera,2026-07-18,DashDish Delivery,Food Delivery,Delivery order,-37.64,credit_card
+TXN00289,P2,Jordan Rivera,2026-07-18,QuickBite Delivery,Food Delivery,Delivery order,-57.71,credit_card
+TXN00293,P2,Jordan Rivera,2026-07-19,RideNow,Transportation,RideNow,-21.7,credit_card
+TXN00299,P2,Jordan Rivera,2026-07-20,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-10.97,credit_card
+TXN00300,P2,Jordan Rivera,2026-07-20,Cinema Eight,Entertainment,Cinema Eight,-16.94,credit_card
+TXN00307,P2,Jordan Rivera,2026-07-22,Northstar Mobile,Utilities,Northstar Mobile,-40.0,ach
+TXN00312,P2,Jordan Rivera,2026-07-23,DashDish Delivery,Food Delivery,Delivery order,-20.68,credit_card
+TXN00314,P2,Jordan Rivera,2026-07-24,QuickFuel,Transportation,QuickFuel,-35.5,credit_card
+TXN00315,P2,Jordan Rivera,2026-07-24,DashDish Delivery,Food Delivery,Delivery order,-43.85,credit_card
+TXN00319,P2,Jordan Rivera,2026-07-25,DashDish Delivery,Food Delivery,Delivery order,-36.67,credit_card
+TXN00320,P2,Jordan Rivera,2026-07-25,QuickFuel,Transportation,QuickFuel,-37.66,credit_card
+TXN00321,P2,Jordan Rivera,2026-07-25,Greenleaf Grocers,Groceries,Greenleaf Grocers,-48.13,debit_card
+TXN00322,P2,Jordan Rivera,2026-07-25,DashDish Delivery,Food Delivery,Delivery order,-55.34,credit_card
+TXN00328,P2,Jordan Rivera,2026-07-26,QuickBite Delivery,Food Delivery,Delivery order,-30.13,credit_card
+TXN00329,P2,Jordan Rivera,2026-07-26,DashDish Delivery,Food Delivery,Delivery order,-35.91,credit_card
+TXN00330,P2,Jordan Rivera,2026-07-26,QuickBite Delivery,Food Delivery,Delivery order,-46.59,credit_card
+TXN00335,P2,Jordan Rivera,2026-07-27,Target Plus,Shopping,Target Plus,-29.56,credit_card
+TXN00341,P2,Jordan Rivera,2026-07-28,Fresh Basket Market,Groceries,Fresh Basket Market,-67.55,debit_card
+TXN00346,P2,Jordan Rivera,2026-07-29,Fresh Basket Market,Groceries,Fresh Basket Market,-41.11,debit_card
+TXN00350,P2,Jordan Rivera,2026-07-30,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00359,P2,Jordan Rivera,2026-08-01,Oakview Property Mgmt,Housing,Monthly rent,-1200.0,ach
+TXN00366,P2,Jordan Rivera,2026-08-02,Taco Corner,Dining Out,Taco Corner,-15.56,credit_card
+TXN00367,P2,Jordan Rivera,2026-08-02,RideNow,Transportation,RideNow,-16.19,credit_card
+TXN00368,P2,Jordan Rivera,2026-08-02,DashDish Delivery,Food Delivery,Delivery order,-37.6,credit_card
+TXN00369,P2,Jordan Rivera,2026-08-02,QuickBite Delivery,Food Delivery,Delivery order,-42.27,credit_card
+TXN00370,P2,Jordan Rivera,2026-08-02,DashDish Delivery,Food Delivery,Delivery order,-56.44,credit_card
+TXN00374,P2,Jordan Rivera,2026-08-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00375,P2,Jordan Rivera,2026-08-03,Fresh Basket Market,Groceries,Fresh Basket Market,-52.8,debit_card
+TXN00380,P2,Jordan Rivera,2026-08-04,HomeNest Goods,Shopping,HomeNest Goods,-98.54,credit_card
+TXN00391,P2,Jordan Rivera,2026-08-06,QuickFuel,Transportation,QuickFuel,-32.23,credit_card
+TXN00396,P2,Jordan Rivera,2026-08-07,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-16.7,credit_card
+TXN00397,P2,Jordan Rivera,2026-08-07,Fresh Basket Market,Groceries,Fresh Basket Market,-24.43,debit_card
+TXN00398,P2,Jordan Rivera,2026-08-07,DashDish Delivery,Food Delivery,Delivery order,-42.25,credit_card
+TXN00405,P2,Jordan Rivera,2026-08-08,DashDish Delivery,Food Delivery,Delivery order,-31.19,credit_card
+TXN00406,P2,Jordan Rivera,2026-08-08,DashDish Delivery,Food Delivery,Delivery order,-45.11,credit_card
+TXN00407,P2,Jordan Rivera,2026-08-08,DashDish Delivery,Food Delivery,Delivery order,-47.18,credit_card
+TXN00414,P2,Jordan Rivera,2026-08-09,QuickFuel,Transportation,QuickFuel,-28.64,credit_card
+TXN00415,P2,Jordan Rivera,2026-08-09,DashDish Delivery,Food Delivery,Delivery order,-39.15,credit_card
+TXN00416,P2,Jordan Rivera,2026-08-09,DashDish Delivery,Food Delivery,Delivery order,-49.08,credit_card
+TXN00417,P2,Jordan Rivera,2026-08-09,DashDish Delivery,Food Delivery,Delivery order,-57.03,credit_card
+TXN00421,P2,Jordan Rivera,2026-08-10,Cinema Eight,Entertainment,Cinema Eight,-20.86,credit_card
+TXN00422,P2,Jordan Rivera,2026-08-10,FiberNet Internet,Utilities,FiberNet Internet,-50.0,ach
+TXN00429,P2,Jordan Rivera,2026-08-11,Fresh Basket Market,Groceries,Fresh Basket Market,-25.29,debit_card
+TXN00440,P2,Jordan Rivera,2026-08-13,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00448,P2,Jordan Rivera,2026-08-14,DashDish Delivery,Food Delivery,Delivery order,-37.77,credit_card
+TXN00456,P2,Jordan Rivera,2026-08-15,Metro Electric,Utilities,Metro Electric,-59.67,ach
+TXN00463,P2,Jordan Rivera,2026-08-18,Greenleaf Grocers,Groceries,Greenleaf Grocers,-59.17,debit_card
+TXN00464,P2,Jordan Rivera,2026-08-18,Fresh Basket Market,Groceries,Fresh Basket Market,-61.03,debit_card
+TXN00487,P2,Jordan Rivera,2026-08-22,Northstar Mobile,Utilities,Northstar Mobile,-40.0,ach
+TXN00488,P2,Jordan Rivera,2026-08-22,QuickBite Delivery,Food Delivery,Delivery order,-43.75,credit_card
+TXN00489,P2,Jordan Rivera,2026-08-22,DashDish Delivery,Food Delivery,Delivery order,-46.52,credit_card
+TXN00490,P2,Jordan Rivera,2026-08-22,DashDish Delivery,Food Delivery,Delivery order,-53.94,credit_card
+TXN00496,P2,Jordan Rivera,2026-08-23,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-18.68,credit_card
+TXN00497,P2,Jordan Rivera,2026-08-23,RideNow,Transportation,RideNow,-21.27,credit_card
+TXN00498,P2,Jordan Rivera,2026-08-23,DashDish Delivery,Food Delivery,Delivery order,-34.73,credit_card
+TXN00499,P2,Jordan Rivera,2026-08-23,DashDish Delivery,Food Delivery,Delivery order,-35.12,credit_card
+TXN00500,P2,Jordan Rivera,2026-08-23,QuickFuel,Transportation,QuickFuel,-35.48,credit_card
+TXN00501,P2,Jordan Rivera,2026-08-23,DashDish Delivery,Food Delivery,Delivery order,-52.59,credit_card
+TXN00509,P2,Jordan Rivera,2026-08-25,Fresh Basket Market,Groceries,Fresh Basket Market,-47.93,debit_card
+TXN00512,P2,Jordan Rivera,2026-08-26,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-13.52,credit_card
+TXN00516,P2,Jordan Rivera,2026-08-27,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00526,P2,Jordan Rivera,2026-08-28,Fresh Basket Market,Groceries,Fresh Basket Market,-35.31,debit_card
+TXN00529,P2,Jordan Rivera,2026-08-29,QuickBite Delivery,Food Delivery,Delivery order,-33.54,credit_card
+TXN00530,P2,Jordan Rivera,2026-08-29,DashDish Delivery,Food Delivery,Delivery order,-38.0,credit_card
+TXN00533,P2,Jordan Rivera,2026-08-30,DashDish Delivery,Food Delivery,Delivery order,-27.23,credit_card
+TXN00534,P2,Jordan Rivera,2026-08-30,QuickBite Delivery,Food Delivery,Delivery order,-51.32,credit_card
+TXN00539,P2,Jordan Rivera,2026-08-31,Fresh Basket Market,Groceries,Fresh Basket Market,-28.33,debit_card
+TXN00542,P2,Jordan Rivera,2026-09-01,Taco Corner,Dining Out,Taco Corner,-16.57,credit_card
+TXN00543,P2,Jordan Rivera,2026-09-01,Oakview Property Mgmt,Housing,Monthly rent,-1200.0,ach
+TXN00550,P2,Jordan Rivera,2026-09-02,Fresh Basket Market,Groceries,Fresh Basket Market,-50.26,debit_card
+TXN00556,P2,Jordan Rivera,2026-09-03,RideNow,Transportation,RideNow,-14.21,credit_card
+TXN00557,P2,Jordan Rivera,2026-09-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00558,P2,Jordan Rivera,2026-09-03,RideNow,Transportation,RideNow,-16.5,credit_card
+TXN00566,P2,Jordan Rivera,2026-09-04,DashDish Delivery,Food Delivery,Delivery order,-34.19,credit_card
+TXN00567,P2,Jordan Rivera,2026-09-04,DashDish Delivery,Food Delivery,Delivery order,-54.99,credit_card
+TXN00575,P2,Jordan Rivera,2026-09-05,Target Plus,Shopping,Target Plus,-26.19,credit_card
+TXN00576,P2,Jordan Rivera,2026-09-05,DashDish Delivery,Food Delivery,Delivery order,-27.53,credit_card
+TXN00577,P2,Jordan Rivera,2026-09-05,QuickBite Delivery,Food Delivery,Delivery order,-29.56,credit_card
+TXN00578,P2,Jordan Rivera,2026-09-05,QuickBite Delivery,Food Delivery,Delivery order,-33.6,credit_card
+TXN00584,P2,Jordan Rivera,2026-09-06,QuickBite Delivery,Food Delivery,Delivery order,-28.01,credit_card
+TXN00585,P2,Jordan Rivera,2026-09-06,QuickFuel,Transportation,QuickFuel,-41.52,credit_card
+TXN00586,P2,Jordan Rivera,2026-09-06,QuickBite Delivery,Food Delivery,Delivery order,-45.1,credit_card
+TXN00587,P2,Jordan Rivera,2026-09-06,DashDish Delivery,Food Delivery,Delivery order,-46.22,credit_card
+TXN00601,P2,Jordan Rivera,2026-09-09,Fresh Basket Market,Groceries,Fresh Basket Market,-28.08,debit_card
+TXN00602,P2,Jordan Rivera,2026-09-09,QuickFuel,Transportation,QuickFuel,-41.17,credit_card
+TXN00607,P2,Jordan Rivera,2026-09-10,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00608,P2,Jordan Rivera,2026-09-10,Cinema Eight,Entertainment,Cinema Eight,-12.79,credit_card
+TXN00609,P2,Jordan Rivera,2026-09-10,DashDish Delivery,Food Delivery,Delivery order,-18.18,credit_card
+TXN00610,P2,Jordan Rivera,2026-09-10,FiberNet Internet,Utilities,FiberNet Internet,-50.0,ach
+TXN00623,P2,Jordan Rivera,2026-09-11,DashDish Delivery,Food Delivery,Delivery order,-42.75,credit_card
+TXN00628,P2,Jordan Rivera,2026-09-12,QuickBite Delivery,Food Delivery,Delivery order,-27.39,credit_card
+TXN00629,P2,Jordan Rivera,2026-09-12,DashDish Delivery,Food Delivery,Delivery order,-38.49,credit_card
+TXN00630,P2,Jordan Rivera,2026-09-12,QuickBite Delivery,Food Delivery,Delivery order,-57.39,credit_card
+TXN00635,P2,Jordan Rivera,2026-09-13,QuickBite Delivery,Food Delivery,Delivery order,-33.72,credit_card
+TXN00636,P2,Jordan Rivera,2026-09-13,QuickBite Delivery,Food Delivery,Delivery order,-51.23,credit_card
+TXN00641,P2,Jordan Rivera,2026-09-14,Fresh Basket Market,Groceries,Fresh Basket Market,-44.86,debit_card
+TXN00645,P2,Jordan Rivera,2026-09-15,Metro Electric,Utilities,Metro Electric,-60.71,ach
+TXN00651,P2,Jordan Rivera,2026-09-16,QuickFuel,Transportation,QuickFuel,-29.6,credit_card
+TXN00661,P2,Jordan Rivera,2026-09-18,QuickBite Delivery,Food Delivery,Delivery order,-52.03,credit_card
+TXN00669,P2,Jordan Rivera,2026-09-19,DashDish Delivery,Food Delivery,Delivery order,-28.02,credit_card
+TXN00670,P2,Jordan Rivera,2026-09-19,QuickBite Delivery,Food Delivery,Delivery order,-46.22,credit_card
+TXN00671,P2,Jordan Rivera,2026-09-19,QuickBite Delivery,Food Delivery,Delivery order,-57.39,credit_card
+TXN00681,P2,Jordan Rivera,2026-09-20,DashDish Delivery,Food Delivery,Delivery order,-35.39,credit_card
+TXN00682,P2,Jordan Rivera,2026-09-20,DashDish Delivery,Food Delivery,Delivery order,-51.32,credit_card
+TXN00689,P2,Jordan Rivera,2026-09-22,Northstar Mobile,Utilities,Northstar Mobile,-40.0,ach
+TXN00690,P2,Jordan Rivera,2026-09-22,Fresh Basket Market,Groceries,Fresh Basket Market,-56.91,debit_card
+TXN00695,P2,Jordan Rivera,2026-09-23,Taco Corner,Dining Out,Taco Corner,-17.63,credit_card
+TXN00700,P2,Jordan Rivera,2026-09-24,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00705,P2,Jordan Rivera,2026-09-25,QuickBite Delivery,Food Delivery,Delivery order,-27.17,credit_card
+TXN00706,P2,Jordan Rivera,2026-09-25,Fresh Basket Market,Groceries,Fresh Basket Market,-43.7,debit_card
+TXN00710,P2,Jordan Rivera,2026-09-26,QuickBite Delivery,Food Delivery,Delivery order,-53.59,credit_card
+TXN00711,P2,Jordan Rivera,2026-09-26,DashDish Delivery,Food Delivery,Delivery order,-53.71,credit_card
+TXN00717,P2,Jordan Rivera,2026-09-27,QuickBite Delivery,Food Delivery,Delivery order,-39.98,credit_card
+TXN00718,P2,Jordan Rivera,2026-09-27,QuickBite Delivery,Food Delivery,Delivery order,-49.79,credit_card
+TXN00721,P2,Jordan Rivera,2026-09-28,Fresh Basket Market,Groceries,Fresh Basket Market,-69.93,debit_card
+TXN00737,P2,Jordan Rivera,2026-10-01,Oakview Property Mgmt,Housing,Monthly rent,-1200.0,ach
+TXN00746,P2,Jordan Rivera,2026-10-02,Cinema Eight,Entertainment,Cinema Eight,-23.8,credit_card
+TXN00747,P2,Jordan Rivera,2026-10-02,QuickBite Delivery,Food Delivery,Delivery order,-28.53,credit_card
+TXN00748,P2,Jordan Rivera,2026-10-02,QuickBite Delivery,Food Delivery,Delivery order,-51.64,credit_card
+TXN00755,P2,Jordan Rivera,2026-10-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00756,P2,Jordan Rivera,2026-10-03,QuickBite Delivery,Food Delivery,Delivery order,-36.28,credit_card
+TXN00757,P2,Jordan Rivera,2026-10-03,DashDish Delivery,Food Delivery,Delivery order,-36.49,credit_card
+TXN00758,P2,Jordan Rivera,2026-10-03,Greenleaf Grocers,Groceries,Greenleaf Grocers,-43.99,debit_card
+TXN00761,P2,Jordan Rivera,2026-10-04,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-18.45,credit_card
+TXN00762,P2,Jordan Rivera,2026-10-04,QuickBite Delivery,Food Delivery,Delivery order,-31.33,credit_card
+TXN00763,P2,Jordan Rivera,2026-10-04,QuickBite Delivery,Food Delivery,Delivery order,-37.25,credit_card
+TXN00768,P2,Jordan Rivera,2026-10-05,DashDish Delivery,Food Delivery,Delivery order,-22.83,credit_card
+TXN00787,P2,Jordan Rivera,2026-10-08,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00788,P2,Jordan Rivera,2026-10-08,Fresh Basket Market,Groceries,Fresh Basket Market,-45.53,debit_card
+TXN00789,P2,Jordan Rivera,2026-10-08,Fresh Basket Market,Groceries,Fresh Basket Market,-65.16,debit_card
+TXN00799,P2,Jordan Rivera,2026-10-10,FiberNet Internet,Utilities,FiberNet Internet,-50.0,ach
+TXN00801,P2,Jordan Rivera,2026-10-11,Taco Corner,Dining Out,Taco Corner,-16.09,credit_card
+TXN00802,P2,Jordan Rivera,2026-10-11,QuickBite Delivery,Food Delivery,Delivery order,-37.63,credit_card
+TXN00803,P2,Jordan Rivera,2026-10-11,DashDish Delivery,Food Delivery,Delivery order,-53.16,credit_card
+TXN00804,P2,Jordan Rivera,2026-10-11,DashDish Delivery,Food Delivery,Delivery order,-56.49,credit_card
+TXN00821,P2,Jordan Rivera,2026-10-13,Fresh Basket Market,Groceries,Fresh Basket Market,-28.06,debit_card
+TXN00828,P2,Jordan Rivera,2026-10-14,Cinema Eight,Entertainment,Cinema Eight,-17.41,credit_card
+TXN00831,P2,Jordan Rivera,2026-10-15,Metro Electric,Utilities,Metro Electric,-59.77,ach
+TXN00839,P2,Jordan Rivera,2026-10-16,QuickBite Delivery,Food Delivery,Delivery order,-56.38,credit_card
+TXN00843,P2,Jordan Rivera,2026-10-17,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-10.29,credit_card
+TXN00844,P2,Jordan Rivera,2026-10-17,RideNow,Transportation,RideNow,-13.94,credit_card
+TXN00845,P2,Jordan Rivera,2026-10-17,QuickBite Delivery,Food Delivery,Delivery order,-40.21,credit_card
+TXN00846,P2,Jordan Rivera,2026-10-17,QuickBite Delivery,Food Delivery,Delivery order,-56.36,credit_card
+TXN00850,P2,Jordan Rivera,2026-10-18,QuickBite Delivery,Food Delivery,Delivery order,-33.99,credit_card
+TXN00851,P2,Jordan Rivera,2026-10-18,QuickFuel,Transportation,QuickFuel,-38.7,credit_card
+TXN00852,P2,Jordan Rivera,2026-10-18,QuickBite Delivery,Food Delivery,Delivery order,-38.74,credit_card
+TXN00865,P2,Jordan Rivera,2026-10-20,QuickFuel,Transportation,QuickFuel,-31.16,credit_card
+TXN00866,P2,Jordan Rivera,2026-10-20,QuickFuel,Transportation,QuickFuel,-36.35,credit_card
+TXN00878,P2,Jordan Rivera,2026-10-22,Corner Roast Cafe LLC,Income,Payroll direct deposit,1850.0,direct_deposit
+TXN00879,P2,Jordan Rivera,2026-10-22,Northstar Mobile,Utilities,Northstar Mobile,-40.0,ach
+TXN00886,P2,Jordan Rivera,2026-10-23,Greenleaf Grocers,Groceries,Greenleaf Grocers,-40.28,debit_card
+TXN00887,P2,Jordan Rivera,2026-10-23,QuickBite Delivery,Food Delivery,Delivery order,-48.53,credit_card
+TXN00891,P2,Jordan Rivera,2026-10-24,QuickBite Delivery,Food Delivery,Delivery order,-32.41,credit_card
+TXN00892,P2,Jordan Rivera,2026-10-24,QuickBite Delivery,Food Delivery,Delivery order,-48.21,credit_card
+TXN00893,P2,Jordan Rivera,2026-10-24,DashDish Delivery,Food Delivery,Delivery order,-53.29,credit_card
+TXN00895,P2,Jordan Rivera,2026-10-25,DashDish Delivery,Food Delivery,Delivery order,-43.6,credit_card
+TXN00896,P2,Jordan Rivera,2026-10-25,QuickBite Delivery,Food Delivery,Delivery order,-47.37,credit_card
+TXN00897,P2,Jordan Rivera,2026-10-25,QuickBite Delivery,Food Delivery,Delivery order,-57.91,credit_card
+TXN00909,P2,Jordan Rivera,2026-10-28,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-10.06,credit_card
+TXN00910,P2,Jordan Rivera,2026-10-28,Greenleaf Grocers,Groceries,Greenleaf Grocers,-46.27,debit_card
+TXN00919,P2,Jordan Rivera,2026-10-30,RideNow,Transportation,RideNow,-14.76,credit_card
+TXN00920,P2,Jordan Rivera,2026-10-30,QuickBite Delivery,Food Delivery,Delivery order,-42.28,credit_card
+TXN00927,P2,Jordan Rivera,2026-10-31,QuickBite Delivery,Food Delivery,Delivery order,-26.84,credit_card
+TXN00928,P2,Jordan Rivera,2026-10-31,DashDish Delivery,Food Delivery,Delivery order,-33.58,credit_card

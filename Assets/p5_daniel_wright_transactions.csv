@@ -1,0 +1,151 @@
+transaction_id,persona_id,persona_name,date,merchant,category,description,amount,payment_method
+TXN00008,P5,Daniel Wright,2026-06-01,Elm Street Rentals,Housing,Monthly housing payment,-1350.0,ach
+TXN00022,P5,Daniel Wright,2026-06-04,Pinecrest Dental,Income,Client payment (invoice),1890.55,direct_deposit
+TXN00023,P5,Daniel Wright,2026-06-04,QuickFuel,Transportation,QuickFuel,-43.94,credit_card
+TXN00024,P5,Daniel Wright,2026-06-04,Fresh Basket Market,Groceries,Fresh Basket Market,-57.72,debit_card
+TXN00030,P5,Daniel Wright,2026-06-05,Harbor Logistics,Income,Client payment (invoice),752.38,direct_deposit
+TXN00031,P5,Daniel Wright,2026-06-05,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-13.42,credit_card
+TXN00032,P5,Daniel Wright,2026-06-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00033,P5,Daniel Wright,2026-06-05,HomeNest Goods,Shopping,HomeNest Goods,-24.91,credit_card
+TXN00034,P5,Daniel Wright,2026-06-05,Fresh Basket Market,Groceries,Fresh Basket Market,-43.53,debit_card
+TXN00040,P5,Daniel Wright,2026-06-06,Noodle Theory,Dining Out,Noodle Theory,-25.14,credit_card
+TXN00046,P5,Daniel Wright,2026-06-07,QuickFuel,Transportation,QuickFuel,-46.05,credit_card
+TXN00053,P5,Daniel Wright,2026-06-08,Ace Auto Parts,Transportation,Ace Auto Parts,-23.47,credit_card
+TXN00066,P5,Daniel Wright,2026-06-10,FiberNet Internet,Utilities,FiberNet Internet,-72.18,ach
+TXN00072,P5,Daniel Wright,2026-06-11,Noodle Theory,Dining Out,Noodle Theory,-13.95,credit_card
+TXN00073,P5,Daniel Wright,2026-06-11,Fresh Basket Market,Groceries,Fresh Basket Market,-63.76,debit_card
+TXN00081,P5,Daniel Wright,2026-06-12,Delta Renovations,Income,Client payment (invoice),1817.8,direct_deposit
+TXN00082,P5,Daniel Wright,2026-06-12,Valley Power & Light,Utilities,Electric bill,-90.74,ach
+TXN00098,P5,Daniel Wright,2026-06-14,Greenleaf Grocers,Groceries,Greenleaf Grocers,-77.55,debit_card
+TXN00108,P5,Daniel Wright,2026-06-16,Taco Corner,Dining Out,Taco Corner,-37.22,credit_card
+TXN00109,P5,Daniel Wright,2026-06-16,Fresh Basket Market,Groceries,Fresh Basket Market,-59.98,debit_card
+TXN00115,P5,Daniel Wright,2026-06-17,ValueMart,Groceries,ValueMart,-51.4,debit_card
+TXN00125,P5,Daniel Wright,2026-06-18,QuickFuel,Transportation,QuickFuel,-54.5,credit_card
+TXN00126,P5,Daniel Wright,2026-06-18,Northstar Mobile,Utilities,Northstar Mobile,-63.22,ach
+TXN00132,P5,Daniel Wright,2026-06-19,HomeNest Goods,Shopping,HomeNest Goods,-69.47,credit_card
+TXN00149,P5,Daniel Wright,2026-06-22,QuickFuel,Transportation,QuickFuel,-42.6,credit_card
+TXN00150,P5,Daniel Wright,2026-06-22,Fresh Basket Market,Groceries,Fresh Basket Market,-67.64,debit_card
+TXN00153,P5,Daniel Wright,2026-06-24,QuickFuel,Transportation,QuickFuel,-49.58,credit_card
+TXN00159,P5,Daniel Wright,2026-06-25,Kline & Associates,Income,Client payment (invoice),1410.25,direct_deposit
+TXN00160,P5,Daniel Wright,2026-06-25,Summit Print Co,Income,Client payment (invoice),961.69,direct_deposit
+TXN00168,P5,Daniel Wright,2026-06-27,Overdraft Fee,Bank Fees,Overdraft fee,-35.0,fee
+TXN00169,P5,Daniel Wright,2026-06-27,Greenleaf Grocers,Groceries,Greenleaf Grocers,-46.5,debit_card
+TXN00177,P5,Daniel Wright,2026-06-30,Fresh Basket Market,Groceries,Fresh Basket Market,-74.33,debit_card
+TXN00186,P5,Daniel Wright,2026-07-01,Elm Street Rentals,Housing,Monthly housing payment,-1350.0,ach
+TXN00197,P5,Daniel Wright,2026-07-03,Pagebound Books,Entertainment,Pagebound Books,-26.76,credit_card
+TXN00198,P5,Daniel Wright,2026-07-03,QuickFuel,Transportation,QuickFuel,-47.79,credit_card
+TXN00204,P5,Daniel Wright,2026-07-04,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-22.49,credit_card
+TXN00205,P5,Daniel Wright,2026-07-04,Ace Auto Parts,Transportation,Ace Auto Parts,-35.58,credit_card
+TXN00206,P5,Daniel Wright,2026-07-04,QuickFuel,Transportation,QuickFuel,-35.69,credit_card
+TXN00216,P5,Daniel Wright,2026-07-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00217,P5,Daniel Wright,2026-07-05,ValueMart,Groceries,ValueMart,-67.48,debit_card
+TXN00222,P5,Daniel Wright,2026-07-06,QuickFuel,Transportation,QuickFuel,-52.23,credit_card
+TXN00231,P5,Daniel Wright,2026-07-08,Delta Renovations,Income,Client payment (invoice),1940.33,direct_deposit
+TXN00237,P5,Daniel Wright,2026-07-09,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-32.83,credit_card
+TXN00244,P5,Daniel Wright,2026-07-10,FiberNet Internet,Utilities,FiberNet Internet,-67.22,ach
+TXN00249,P5,Daniel Wright,2026-07-11,Fresh Basket Market,Groceries,Fresh Basket Market,-82.1,debit_card
+TXN00259,P5,Daniel Wright,2026-07-12,Valley Power & Light,Utilities,Electric bill,-94.81,ach
+TXN00263,P5,Daniel Wright,2026-07-13,Kline & Associates,Income,Client payment (invoice),2142.09,direct_deposit
+TXN00264,P5,Daniel Wright,2026-07-13,Fresh Basket Market,Groceries,Fresh Basket Market,-76.42,debit_card
+TXN00281,P5,Daniel Wright,2026-07-16,Pinecrest Dental,Income,Client payment (invoice),1352.25,direct_deposit
+TXN00282,P5,Daniel Wright,2026-07-16,Greenleaf Grocers,Groceries,Greenleaf Grocers,-42.38,debit_card
+TXN00283,P5,Daniel Wright,2026-07-16,HomeNest Goods,Shopping,HomeNest Goods,-64.02,credit_card
+TXN00292,P5,Daniel Wright,2026-07-18,Northstar Mobile,Utilities,Northstar Mobile,-62.86,ach
+TXN00297,P5,Daniel Wright,2026-07-19,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-23.62,credit_card
+TXN00303,P5,Daniel Wright,2026-07-20,QuickFuel,Transportation,QuickFuel,-47.97,credit_card
+TXN00313,P5,Daniel Wright,2026-07-23,Sizzle Grill,Dining Out,Sizzle Grill,-14.67,credit_card
+TXN00325,P5,Daniel Wright,2026-07-25,Summit Print Co,Income,Client payment (invoice),553.52,direct_deposit
+TXN00326,P5,Daniel Wright,2026-07-25,Greenleaf Grocers,Groceries,Greenleaf Grocers,-52.41,debit_card
+TXN00333,P5,Daniel Wright,2026-07-26,Greenleaf Grocers,Groceries,Greenleaf Grocers,-48.33,debit_card
+TXN00338,P5,Daniel Wright,2026-07-27,QuickFuel,Transportation,QuickFuel,-52.87,credit_card
+TXN00357,P5,Daniel Wright,2026-07-31,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-12.0,credit_card
+TXN00364,P5,Daniel Wright,2026-08-01,Elm Street Rentals,Housing,Monthly housing payment,-1350.0,ach
+TXN00372,P5,Daniel Wright,2026-08-02,Fresh Basket Market,Groceries,Fresh Basket Market,-26.6,debit_card
+TXN00378,P5,Daniel Wright,2026-08-03,Target Plus,Shopping,Target Plus,-65.11,credit_card
+TXN00388,P5,Daniel Wright,2026-08-05,Harbor Logistics,Income,Client payment (invoice),2145.77,direct_deposit
+TXN00389,P5,Daniel Wright,2026-08-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00403,P5,Daniel Wright,2026-08-07,Slice Brothers Pizza,Dining Out,Slice Brothers Pizza,-28.58,credit_card
+TXN00410,P5,Daniel Wright,2026-08-08,Fresh Basket Market,Groceries,Fresh Basket Market,-46.38,debit_card
+TXN00411,P5,Daniel Wright,2026-08-08,QuickFuel,Transportation,QuickFuel,-57.6,credit_card
+TXN00426,P5,Daniel Wright,2026-08-10,FiberNet Internet,Utilities,FiberNet Internet,-69.37,ach
+TXN00427,P5,Daniel Wright,2026-08-10,Greenleaf Grocers,Groceries,Greenleaf Grocers,-76.53,debit_card
+TXN00439,P5,Daniel Wright,2026-08-12,Valley Power & Light,Utilities,Electric bill,-161.99,ach
+TXN00444,P5,Daniel Wright,2026-08-13,Taco Corner,Dining Out,Taco Corner,-21.45,credit_card
+TXN00445,P5,Daniel Wright,2026-08-13,QuickFuel,Transportation,QuickFuel,-44.97,credit_card
+TXN00452,P5,Daniel Wright,2026-08-14,Kline & Associates,Income,Client payment (invoice),1623.95,direct_deposit
+TXN00453,P5,Daniel Wright,2026-08-14,Noodle Theory,Dining Out,Noodle Theory,-29.02,credit_card
+TXN00454,P5,Daniel Wright,2026-08-14,Cinema Eight,Entertainment,Cinema Eight,-31.38,credit_card
+TXN00455,P5,Daniel Wright,2026-08-14,Greenleaf Grocers,Groceries,Greenleaf Grocers,-80.47,debit_card
+TXN00457,P5,Daniel Wright,2026-08-15,QuickFuel,Transportation,QuickFuel,-36.2,credit_card
+TXN00458,P5,Daniel Wright,2026-08-15,QuickFuel,Transportation,QuickFuel,-47.56,credit_card
+TXN00468,P5,Daniel Wright,2026-08-18,Northstar Mobile,Utilities,Northstar Mobile,-64.33,ach
+TXN00472,P5,Daniel Wright,2026-08-19,QuickFuel,Transportation,QuickFuel,-36.66,credit_card
+TXN00473,P5,Daniel Wright,2026-08-19,Ace Auto Parts,Transportation,Brake pads,-142.37,debit_card
+TXN00474,P5,Daniel Wright,2026-08-19,Ace Auto Parts,Transportation,Brake pads,-142.37,debit_card
+TXN00479,P5,Daniel Wright,2026-08-20,Greenleaf Grocers,Groceries,Greenleaf Grocers,-85.66,debit_card
+TXN00511,P5,Daniel Wright,2026-08-25,Ace Auto Parts,Transportation,Ace Auto Parts,-57.7,credit_card
+TXN00521,P5,Daniel Wright,2026-08-27,Taco Corner,Dining Out,Taco Corner,-26.56,credit_card
+TXN00522,P5,Daniel Wright,2026-08-27,ValueMart,Groceries,ValueMart,-78.74,debit_card
+TXN00537,P5,Daniel Wright,2026-08-30,Harbor Logistics,Income,Client payment (invoice),1510.13,direct_deposit
+TXN00538,P5,Daniel Wright,2026-08-30,Overdraft Fee,Bank Fees,Overdraft fee,-35.0,fee
+TXN00549,P5,Daniel Wright,2026-09-01,Elm Street Rentals,Housing,Monthly housing payment,-1350.0,ach
+TXN00563,P5,Daniel Wright,2026-09-03,Kline & Associates,Income,Client payment (invoice),493.17,direct_deposit
+TXN00564,P5,Daniel Wright,2026-09-03,Taco Corner,Dining Out,Taco Corner,-30.61,credit_card
+TXN00581,P5,Daniel Wright,2026-09-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00582,P5,Daniel Wright,2026-09-05,ValueMart,Groceries,ValueMart,-29.64,debit_card
+TXN00583,P5,Daniel Wright,2026-09-05,Fresh Basket Market,Groceries,Fresh Basket Market,-33.01,debit_card
+TXN00596,P5,Daniel Wright,2026-09-07,Harbor Logistics,Income,Client payment (invoice),795.94,direct_deposit
+TXN00598,P5,Daniel Wright,2026-09-08,Fresh Basket Market,Groceries,Fresh Basket Market,-51.79,debit_card
+TXN00617,P5,Daniel Wright,2026-09-10,Summit Print Co,Income,Client payment (invoice),609.53,direct_deposit
+TXN00618,P5,Daniel Wright,2026-09-10,Ace Auto Parts,Transportation,Ace Auto Parts,-22.5,credit_card
+TXN00619,P5,Daniel Wright,2026-09-10,FiberNet Internet,Utilities,FiberNet Internet,-70.5,ach
+TXN00626,P5,Daniel Wright,2026-09-11,Greenleaf Grocers,Groceries,Greenleaf Grocers,-75.74,debit_card
+TXN00633,P5,Daniel Wright,2026-09-12,Valley Power & Light,Utilities,Electric bill,-171.18,ach
+TXN00639,P5,Daniel Wright,2026-09-13,Noodle Theory,Dining Out,Noodle Theory,-12.06,credit_card
+TXN00649,P5,Daniel Wright,2026-09-15,ValueMart,Groceries,ValueMart,-49.54,debit_card
+TXN00656,P5,Daniel Wright,2026-09-16,Summit Print Co,Income,Client payment (invoice),2168.27,direct_deposit
+TXN00657,P5,Daniel Wright,2026-09-16,ValueMart,Groceries,ValueMart,-27.79,debit_card
+TXN00658,P5,Daniel Wright,2026-09-17,QuickFuel,Transportation,QuickFuel,-46.3,credit_card
+TXN00659,P5,Daniel Wright,2026-09-17,Target Plus,Shopping,Target Plus,-57.84,credit_card
+TXN00666,P5,Daniel Wright,2026-09-18,QuickFuel,Transportation,QuickFuel,-53.55,credit_card
+TXN00667,P5,Daniel Wright,2026-09-18,Northstar Mobile,Utilities,Northstar Mobile,-65.28,ach
+TXN00677,P5,Daniel Wright,2026-09-19,Taco Corner,Dining Out,Taco Corner,-26.24,credit_card
+TXN00688,P5,Daniel Wright,2026-09-21,Sizzle Grill,Dining Out,Sizzle Grill,-35.32,credit_card
+TXN00693,P5,Daniel Wright,2026-09-22,Pinecrest Dental,Income,Client payment (invoice),935.0,direct_deposit
+TXN00694,P5,Daniel Wright,2026-09-22,Greenleaf Grocers,Groceries,Greenleaf Grocers,-83.06,debit_card
+TXN00702,P5,Daniel Wright,2026-09-24,Overdraft Fee,Bank Fees,Overdraft fee,-35.0,fee
+TXN00715,P5,Daniel Wright,2026-09-26,Cinema Eight,Entertainment,Cinema Eight,-23.0,credit_card
+TXN00719,P5,Daniel Wright,2026-09-27,QuickFuel,Transportation,QuickFuel,-45.45,credit_card
+TXN00720,P5,Daniel Wright,2026-09-27,ValueMart,Groceries,ValueMart,-86.35,debit_card
+TXN00729,P5,Daniel Wright,2026-09-29,QuickFuel,Transportation,QuickFuel,-41.36,credit_card
+TXN00734,P5,Daniel Wright,2026-09-30,QuickFuel,Transportation,QuickFuel,-47.82,credit_card
+TXN00743,P5,Daniel Wright,2026-10-01,Greenleaf Grocers,Groceries,Greenleaf Grocers,-28.85,debit_card
+TXN00744,P5,Daniel Wright,2026-10-01,Elm Street Rentals,Housing,Monthly housing payment,-1350.0,ach
+TXN00753,P5,Daniel Wright,2026-10-02,QuickFuel,Transportation,QuickFuel,-46.43,credit_card
+TXN00765,P5,Daniel Wright,2026-10-04,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-14.78,credit_card
+TXN00772,P5,Daniel Wright,2026-10-05,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+TXN00779,P5,Daniel Wright,2026-10-06,Sizzle Grill,Dining Out,Sizzle Grill,-36.19,credit_card
+TXN00780,P5,Daniel Wright,2026-10-06,QuickFuel,Transportation,QuickFuel,-60.62,credit_card
+TXN00781,P5,Daniel Wright,2026-10-06,QuickFuel,Transportation,QuickFuel,-61.25,credit_card
+TXN00784,P5,Daniel Wright,2026-10-07,Fresh Basket Market,Groceries,Fresh Basket Market,-69.68,debit_card
+TXN00800,P5,Daniel Wright,2026-10-10,FiberNet Internet,Utilities,FiberNet Internet,-72.7,ach
+TXN00818,P5,Daniel Wright,2026-10-12,Valley Power & Light,Utilities,Electric bill,-155.29,ach
+TXN00835,P5,Daniel Wright,2026-10-15,Pinecrest Dental,Income,Client payment (invoice),804.74,direct_deposit
+TXN00836,P5,Daniel Wright,2026-10-15,Noodle Theory,Dining Out,Noodle Theory,-30.64,credit_card
+TXN00842,P5,Daniel Wright,2026-10-16,Fresh Basket Market,Groceries,Fresh Basket Market,-86.63,debit_card
+TXN00856,P5,Daniel Wright,2026-10-18,ValueMart,Groceries,ValueMart,-61.75,debit_card
+TXN00857,P5,Daniel Wright,2026-10-18,Northstar Mobile,Utilities,Northstar Mobile,-63.17,ach
+TXN00861,P5,Daniel Wright,2026-10-19,Summit Print Co,Income,Client payment (invoice),1176.59,direct_deposit
+TXN00874,P5,Daniel Wright,2026-10-21,Harbor Logistics,Income,Client payment (invoice),1964.68,direct_deposit
+TXN00875,P5,Daniel Wright,2026-10-21,ValueMart,Groceries,ValueMart,-58.43,debit_card
+TXN00883,P5,Daniel Wright,2026-10-22,Sizzle Grill,Dining Out,Sizzle Grill,-36.09,credit_card
+TXN00884,P5,Daniel Wright,2026-10-22,Ace Auto Parts,Transportation,Ace Auto Parts,-42.82,credit_card
+TXN00894,P5,Daniel Wright,2026-10-24,ValueMart,Groceries,ValueMart,-31.91,debit_card
+TXN00903,P5,Daniel Wright,2026-10-26,QuickFuel,Transportation,QuickFuel,-40.2,credit_card
+TXN00906,P5,Daniel Wright,2026-10-27,PharmaCare Pharmacy,Health,PharmaCare Pharmacy,-30.02,credit_card
+TXN00907,P5,Daniel Wright,2026-10-27,Greenleaf Grocers,Groceries,Greenleaf Grocers,-47.44,debit_card
+TXN00918,P5,Daniel Wright,2026-10-29,Olive & Fig Bistro,Dining Out,Olive & Fig Bistro,-29.12,credit_card
+TXN00925,P5,Daniel Wright,2026-10-30,Pagebound Books,Entertainment,Pagebound Books,-28.72,credit_card
+TXN00926,P5,Daniel Wright,2026-10-30,Sizzle Grill,Dining Out,Sizzle Grill,-32.08,credit_card
+TXN00930,P5,Daniel Wright,2026-10-31,ValueMart,Groceries,ValueMart,-49.86,debit_card
+TXN00931,P5,Daniel Wright,2026-10-31,QuickFuel,Transportation,QuickFuel,-55.44,credit_card
