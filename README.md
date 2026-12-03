@@ -36,13 +36,12 @@ Everything uses free resources: Python, SQLite, Ollama, Groq’s free tier, and 
 Create the Leon Model
 ```shell
 ollama pull llama3.2
-ollama create Leon -f Modelfile
+ollama ollama create Leon -f Personal-Financial-Advisor/Modelfile
 ```
 
-Create the public 
+Create the Server 
 ```shell
-ollama serve
-python OllamaServer.py
+python3 Personal-Financial-Advisor/OllamaServer.py
 ```
 
 (In another terminal)
@@ -52,7 +51,26 @@ curl http://127.0.0.1:8000/api/chat \
   -H "Content-Type: application/json" \
   -d '{"messages":[{"role":"user","content":"What is Compound Interest?"}]}'
 ```
-### ADD FUNCTION SUPPORT HERE 
+### Ask about transaction history from the command line
+
+The Groq agent uses local function calling: Groq chooses a tool, and the Python
+process runs that tool against the selected persona's SQLite transactions. It
+keeps the database file local, but sends tool results (such as matching
+transactions or summaries) to Groq for the model to answer. Install the project
+dependencies, add your Groq API key to the project root `.env` file, then run
+these commands from the project root:
+
+```shell
+.venv/bin/python ImportTransactions.py
+.venv/bin/python Agent.py
+```
+
+Choose a profile when prompted, then ask questions in the terminal. For example:
+"How much did I spend on groceries?", "What were my largest transactions this
+year?", or "Show my transactions at Greenleaf Grocers." Enter `/quit` to exit.
+The database is scoped to the selected profile, and the agent can use category
+totals, merchant summaries, recurring-transaction detection, income summaries,
+and individual transaction search.
 
 ### SQLite transactions database
 
@@ -60,7 +78,7 @@ Python includes SQLite support in its standard library, so no additional package
 is needed. From the project root, create or refresh the database from the CSV:
 
 ```shell
-python3 import_transactions.py
+.venv/bin/python ImportTransactions.py
 ```
 
 This creates `Assets/transactions.db` with a `transactions` table. Re-running
@@ -70,7 +88,7 @@ The generated database is gitignored; the CSV remains the source of truth.
 For example, query spending totals by category with Python:
 
 ```shell
-python3 -c "import sqlite3; db=sqlite3.connect('Assets/transactions.db'); print(db.execute('SELECT category, ROUND(SUM(amount), 2) FROM transactions GROUP BY category ORDER BY category').fetchall())"
+.venv/bin/python -c "import sqlite3; db=sqlite3.connect('Assets/transactions.db'); print(db.execute('SELECT category, ROUND(SUM(amount), 2) FROM transactions GROUP BY category ORDER BY category').fetchall())"
 ```
 
 ### Anticipated challenges
