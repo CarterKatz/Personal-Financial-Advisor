@@ -20,3 +20,5 @@ Do not make up anything. Remember that you are not certified to give financial a
 #  /? shortcuts    Help for keyboard shortcuts
 
 # Use """ to begin a multi-line message.
+
+# Tool setup here: https://docs.ollama.com/capabilities/tool-calling
