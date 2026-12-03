@@ -1,1 +1,113 @@
-#Chris model setup
+{
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "spend_by_category",
+        "description": "Calculate spending for a category, optionally grouped by month or year.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "persona_id": {
+              "type": "string",
+              "description": "Persona identifier from the transactions database, such as P1."
+            },
+            "category": {
+              "type": "string",
+              "description": "Optional transaction category, such as Groceries or Housing."
+            },
+            "period": {
+              "type": "string",
+              "enum": ["month", "year", "all"],
+              "description": "Time grouping. Use all for totals across the full history."
+            }
+          },
+          "required": ["persona_id"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "top_merchants",
+        "description": "Find a persona's most-used merchants and summarize transaction count and total spending.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "persona_id": {
+              "type": "string",
+              "description": "Persona identifier from the transactions database."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Maximum number of merchants to return."
+            },
+            "period": {
+              "type": "string",
+              "enum": ["month", "year", "all"],
+              "description": "Time grouping. Use all for totals across the full history."
+            }
+          },
+          "required": ["persona_id"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "detect_recurring",
+        "description": "Detect recurring transactions for a persona based on merchant and similar description.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "persona_id": {
+              "type": "string",
+              "description": "Persona identifier from the transactions database."
+            },
+            "merchant": {
+              "type": "string",
+              "description": "Optional merchant name to narrow the search."
+            },
+            "minimum_occurrences": {
+              "type": "integer",
+              "minimum": 2,
+              "description": "Minimum number of matching transactions required."
+            }
+          },
+          "required": ["persona_id"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "get_income_summary",
+        "description": "Summarize a persona's income by source and month or year.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "persona_id": {
+              "type": "string",
+              "description": "Persona identifier from the transactions database."
+            },
+            "category": {
+              "type": "string",
+              "description": "Optional income category. Defaults to Income."
+            },
+            "period": {
+              "type": "string",
+              "enum": ["month", "year", "all"],
+              "description": "Time grouping. Use all for totals across the full history."
+            }
+          },
+          "required": ["persona_id"],
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

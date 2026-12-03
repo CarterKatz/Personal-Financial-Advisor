@@ -1,5 +1,5 @@
 import json
-import os
+import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
@@ -7,13 +7,100 @@ from typing import Any
 from dotenv import load_dotenv
 from ollama import Client, ResponseError
 
+from Evaluate import Efficiency
+from Tools import (
+    detect_recurring,
+    get_income_summary,
+    spend_by_category,
+    top_merchants,
+)
 
 MODEL = "Leon"
 MAX_REQUEST_SIZE = 1_000_000
+MAX_TOOL_ROUNDS = 5
+ROOT = Path(__file__).resolve().parent
+TOOLBOX_PATH = ROOT / "ToolBox.JSON"
+
+AVAILABLE_TOOLS = {
+    "spend_by_category": spend_by_category,
+    "top_merchants": top_merchants,
+    "detect_recurring": detect_recurring,
+    "get_income_summary": get_income_summary,
+}
+
+
+def load_tools() -> list[dict[str, Any]]:
+    with TOOLBOX_PATH.open(encoding="utf-8") as toolbox_file:
+        toolbox = json.load(toolbox_file)
+
+    tools = toolbox.get("tools")
+    if not isinstance(tools, list):
+        raise RuntimeError("ToolBox.JSON must contain a tools list")
+    return tools
+
+
+def execute_tool(tool_name: str, arguments: dict[str, Any]) -> dict[str, Any]:
+    tool = AVAILABLE_TOOLS.get(tool_name)
+    if tool is None:
+        return {"error": f"Unknown tool: {tool_name}"}
+
+    try:
+        result = tool(**arguments)
+    except (TypeError, ValueError) as error:
+        return {"error": str(error)}
+
+    if not isinstance(result, (dict, list, str, int, float, bool)) and result is not None:
+        return {"error": "Tool returned an unsupported result type"}
+    return result if isinstance(result, (dict, list)) else {"result": result}
 
 
 def create_ollama_client() -> Client:
     return Client(host="http://localhost:11434")
+
+
+def chat_with_tools(
+    client: Client,
+    messages: list[dict[str, Any]],
+    tools: list[dict[str, Any]],
+) -> tuple[str, dict[str, int | float]]:
+    conversation = list(messages)
+    started_at = time.monotonic()
+    responses: list[Any] = []
+
+    for _ in range(MAX_TOOL_ROUNDS):
+        response = client.chat(
+            model=MODEL,
+            messages=conversation,
+            tools=tools,
+            stream=False,
+        )
+        responses.append(response)
+        tool_calls = getattr(response.message, "tool_calls", None)
+        if not tool_calls:
+            reply = response.message.content or ""
+            elapsed = time.monotonic() - started_at
+            return reply, Efficiency(responses, elapsed_seconds=elapsed)
+
+        conversation.append(response.message)
+
+        for tool_call in tool_calls:
+            function = tool_call.function
+            arguments = function.arguments
+            if not isinstance(arguments, dict):
+                arguments = {}
+
+            result = execute_tool(function.name, arguments)
+            conversation.append(
+                {
+                    "role": "tool",
+                    "tool_name": function.name,
+                    "content": json.dumps(result, ensure_ascii=False),
+                }
+            )
+
+    elapsed = time.monotonic() - started_at
+    reply = "The tool call limit was reached before the answer could be completed."
+    return reply, Efficiency(responses, elapsed_seconds=elapsed)
 
 
 
@@ -61,19 +148,23 @@ class OllamaRequestHandler(BaseHTTPRequestHandler):
             return
 
         try:
-            response = create_ollama_client().chat(
-                model=MODEL,
-                messages=messages,
-                stream=False,
-            )
+            client = create_ollama_client()
+            tools = load_tools()
+            reply, efficiency = chat_with_tools(client, messages, tools)
         except ResponseError as error:
             status = error.status_code
             if not isinstance(status, int) or not 400 <= status <= 599:
                 status = 502
             self._send_json(status, {"error": error.error})
             return
+        except json.JSONDecodeError as error:
+            self._send_json(500, {"error": f"Invalid tool configuration: {error}"})
+            return
+        except (OSError, RuntimeError) as error:
+            self._send_json(500, {"error": str(error)})
+            return
 
-        self._send_json(200, {"reply": response.message.content})
+        self._send_json(200, {"reply": reply, "efficiency": efficiency})
 
 
 def main() -> None:
