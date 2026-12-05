@@ -12,7 +12,6 @@ Can an LLM agent with data-analysis tools give accurate, useful insights about a
 Claude generated transaction histories for 3–5 personas over 6–12 months, stored in SQLite. Each persona has planted patterns that serve as ground truth, such as a forgotten subscription or weekend food-delivery spending.
 
 
-
 ### Models
 
 Leon is an open model from Ollma (llama3.2)

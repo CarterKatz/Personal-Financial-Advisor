@@ -9,8 +9,9 @@ from typing import Any
 
 from dotenv import load_dotenv
 from litellm import completion
-from litellm.exceptions import BadRequestError
+from litellm.exceptions import BadRequestError, Timeout
 
+from Evaluate import Efficiency
 from Tools import (
     DATABASE_PATH,
     detect_recurring,
@@ -27,6 +28,7 @@ MAX_TOOL_ROUNDS = 8
 RUN_SQL_ONLY = True
 MAX_SQL_ROWS = 1000
 SQL_QUERY_TIMEOUT_SECONDS = 2
+MAX_QUESTION_SECONDS = 600
 SYSTEM_PROMPT = """You are Chris, a personal financial analyst.
 Answer questions using only the selected user's transaction history. Use the
 available tools to look up facts instead of guessing. You can summarize and
@@ -246,9 +248,11 @@ def answer_question(
     persona_id: str,
     api_key: str,
     messages: list[dict[str, Any]],
-) -> str:
+) -> tuple[str, dict[str, int | float]]:
     """Run one user turn, handling local tool calls until the model answers."""
     initial_message_count = len(messages)
+    started_at = time.monotonic()
+    responses: list[Any] = []
     messages.append({"role": "user", "content": question})
     if RUN_SQL_ONLY:
         handlers = {"run_sql": lambda arguments: run_sql(persona_id, **arguments)}
@@ -258,6 +262,12 @@ def answer_question(
         tools = TOOL_DEFINITIONS
 
     for tool_round in range(MAX_TOOL_ROUNDS + 1):
+        remaining_seconds = MAX_QUESTION_SECONDS - (time.monotonic() - started_at)
+        if remaining_seconds <= 0:
+            del messages[initial_message_count:]
+            raise TimeoutError(
+                f"The question exceeded {MAX_QUESTION_SECONDS} seconds."
+            )
         try:
             response = completion(
                 model=MODEL,
@@ -265,10 +275,17 @@ def answer_question(
                 messages=messages,
                 tools=tools,
                 tool_choice="auto",
+                timeout=remaining_seconds,
             )
         except BadRequestError:
             del messages[initial_message_count:]
             raise
+        except Timeout as error:
+            del messages[initial_message_count:]
+            raise TimeoutError(
+                f"The question exceeded {MAX_QUESTION_SECONDS} seconds."
+            ) from error
+        responses.append(response)
         assistant_message = response.choices[0].message
         tool_calls = _tool_calls_from_message(assistant_message)
 
@@ -276,8 +293,14 @@ def answer_question(
             answer = assistant_message.content
             if not isinstance(answer, str) or not answer:
                 raise RuntimeError("The model returned an empty answer.")
+            elapsed_seconds = time.monotonic() - started_at
+            if elapsed_seconds >= MAX_QUESTION_SECONDS:
+                del messages[initial_message_count:]
+                raise TimeoutError(
+                    f"The question exceeded {MAX_QUESTION_SECONDS} seconds."
+                )
             messages.append({"role": "assistant", "content": answer})
-            return answer
+            return answer, Efficiency(responses, elapsed_seconds=elapsed_seconds)
 
         if tool_round == MAX_TOOL_ROUNDS:
             raise RuntimeError(
@@ -387,13 +410,17 @@ def main() -> None:
             continue
 
         try:
-            answer = answer_question(
+            answer, efficiency = answer_question(
                 question, persona["persona_id"], api_key, messages
             )
         except BadRequestError as error:
             print(f"\nGroq rejected that request: {error}\n")
             continue
+        except TimeoutError as error:
+            print(f"\nSkipping this question: {error}\n")
+            continue
         print(f"Chris: {answer}\n")
+        print(f"Efficiency: {efficiency}\n")
 
 
 if __name__ == "__main__":
