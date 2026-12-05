@@ -21,7 +21,7 @@ def list_personas() -> list[dict[str, str]]:
             SELECT persona_id, persona_name
             FROM transactions
             GROUP BY persona_id, persona_name
-            ORDER BY persona_name
+            ORDER BY persona_id
             """
         ).fetchall()
     return [{"persona_id": row[0], "persona_name": row[1]} for row in rows]

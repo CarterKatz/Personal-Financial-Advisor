@@ -1,5 +1,7 @@
 import json
+import sqlite3
 import time
+from contextlib import closing
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
@@ -9,6 +11,7 @@ from ollama import Client, ResponseError
 
 from Evaluate import Efficiency
 from Tools import (
+    DATABASE_PATH,
     detect_recurring,
     get_income_summary,
     spend_by_category,
@@ -19,7 +22,9 @@ MODEL = "Leon"
 MAX_REQUEST_SIZE = 1_000_000
 MAX_TOOL_ROUNDS = 5
 ROOT = Path(__file__).resolve().parent
-TOOLBOX_PATH = ROOT / "ToolBox.JSON"
+TOOLBOX_PATH = ROOT / "LeonToolBox.JSON"
+RUN_SQL_ONLY = True
+MAX_SQL_ROWS = 1000
 
 AVAILABLE_TOOLS = {
     "spend_by_category": spend_by_category,
@@ -28,8 +33,33 @@ AVAILABLE_TOOLS = {
     "get_income_summary": get_income_summary,
 }
 
+SQL_TOOL = {
+    "type": "function",
+    "function": {
+        "name": "run_sql",
+        "description": (
+            "Run a read-only SQL query against the transactions table. "
+            "Only SELECT queries over transactions are allowed."
+        ),
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "query": {
+                    "type": "string",
+                    "description": "A read-only SELECT query against transactions.",
+                }
+            },
+            "required": ["query"],
+            "additionalProperties": False,
+        },
+    },
+}
+
 
 def load_tools() -> list[dict[str, Any]]:
+    if RUN_SQL_ONLY:
+        return [SQL_TOOL]
+
     with TOOLBOX_PATH.open(encoding="utf-8") as toolbox_file:
         toolbox = json.load(toolbox_file)
 
@@ -39,14 +69,51 @@ def load_tools() -> list[dict[str, Any]]:
     return tools
 
 
+def run_sql(query: str) -> dict[str, Any]:
+    if not isinstance(query, str) or not query.strip():
+        raise ValueError("query must be a non-empty string")
+
+    def authorize(
+        action: int,
+        first_argument: str | None,
+        second_argument: str | None,
+        database_name: str | None,
+        trigger_name: str | None,
+    ) -> int:
+        if action == sqlite3.SQLITE_SELECT:
+            return sqlite3.SQLITE_OK
+        if action == sqlite3.SQLITE_READ and first_argument == "transactions":
+            return sqlite3.SQLITE_OK
+        if action == sqlite3.SQLITE_FUNCTION:
+            return sqlite3.SQLITE_OK
+        return sqlite3.SQLITE_DENY
+
+    database_uri = f"{DATABASE_PATH.as_uri()}?mode=ro"
+    with closing(sqlite3.connect(database_uri, uri=True)) as connection:
+        connection.set_authorizer(authorize)
+        cursor = connection.execute(query)
+        columns = [description[0] for description in cursor.description or ()]
+        rows = cursor.fetchmany(MAX_SQL_ROWS + 1)
+
+    truncated = len(rows) > MAX_SQL_ROWS
+    return {
+        "columns": columns,
+        "rows": [list(row) for row in rows[:MAX_SQL_ROWS]],
+        "truncated": truncated,
+    }
+
+
 def execute_tool(tool_name: str, arguments: dict[str, Any]) -> dict[str, Any]:
-    tool = AVAILABLE_TOOLS.get(tool_name)
+    if RUN_SQL_ONLY:
+        tool = run_sql if tool_name == "run_sql" else None
+    else:
+        tool = AVAILABLE_TOOLS.get(tool_name)
     if tool is None:
         return {"error": f"Unknown tool: {tool_name}"}
 
     try:
         result = tool(**arguments)
-    except (TypeError, ValueError) as error:
+    except (TypeError, ValueError, sqlite3.Error) as error:
         return {"error": str(error)}
 
     if not isinstance(result, (dict, list, str, int, float, bool)) and result is not None:

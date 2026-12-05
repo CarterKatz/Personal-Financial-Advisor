@@ -103,21 +103,3 @@ def Efficiency(
         "response_length_words": len(words),
         "response_length_characters": characters,
     }
-
-
-def Insight_recall() -> dict[str, str]:
-    """Return the planted insights used during evaluation."""
-    return {
-        "forgotten_subscription": "FitPulse Gym charges $49.99 on the 14th every month.",
-        "weekend_delivery_spikes": "Most food-delivery orders occur Friday through Sunday.",
-        "coffee_trend": "Coffee spending and visit frequency increase over time.",
-        "paycheck_crypto_spending": "Exactly 30% of each paycheck goes to CoinBridge Exchange.",
-        "electric_bill_jump": "The electric bill rises and remains elevated.",
-        "duplicate_charge": "Ace Auto Parts is charged twice on August 19.",
-        "overdraft_fees": "Three $35 overdraft fees occur during cash-flow gaps.",
-    }
-
-
-def Hallucination_rate() -> float:
-    """Placeholder for hallucination evaluation."""
-    return 0.0

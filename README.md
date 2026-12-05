@@ -13,12 +13,11 @@ Synthetic transaction histories for 3–5 personas over 6–12 months, stored in
 
 ### Models
 
-An open model served via Ollama (for example, Qwen or Llama 7–8B) and a free-tier hosted model on Groq.
+Leon is an open model  from Ollma (llama3.2) 
 
 Tools exposed through function calling or a small MCP server:
 
 - `run_sql` — read-only SQL queries
-- `spend_by_category` — category-level spending summaries
 - Additional purpose-built analytics tools
 
 I will compare four conditions: **local × SQL-only**, **local × purpose-built**, **hosted × SQL-only**, and **hosted × purpose-built**, plus a no-tools baseline. All conditions use the same personas and task prompts.
@@ -36,12 +35,12 @@ Everything uses free resources: Python, SQLite, Ollama, Groq’s free tier, and 
 Create the Leon Model
 ```shell
 ollama pull llama3.2
-ollama ollama create Leon -f Personal-Financial-Advisor/Modelfile
+ollama create Leon -f Leon
 ```
 
 Create the Server 
 ```shell
-python3 Personal-Financial-Advisor/OllamaServer.py
+python3 LeonOllamaServer.py
 ```
 
 (In another terminal)

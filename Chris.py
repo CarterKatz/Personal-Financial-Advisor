@@ -1,7 +1,9 @@
 import json
 import os
 import sqlite3
+import time
 from collections.abc import Callable
+from contextlib import closing
 from pathlib import Path
 from typing import Any
 
@@ -10,6 +12,7 @@ from litellm import completion
 from litellm.exceptions import BadRequestError
 
 from Tools import (
+    DATABASE_PATH,
     detect_recurring,
     get_income_summary,
     list_personas,
@@ -21,13 +24,39 @@ from Tools import (
 
 MODEL = "groq/openai/gpt-oss-120b"
 MAX_TOOL_ROUNDS = 8
+RUN_SQL_ONLY = True
+MAX_SQL_ROWS = 1000
+SQL_QUERY_TIMEOUT_SECONDS = 2
 SYSTEM_PROMPT = """You are Chris, a personal financial analyst.
 Answer questions using only the selected user's transaction history. Use the
 available tools to look up facts instead of guessing. You can summarize and
 explain recorded transactions, but do not give financial recommendations or
 claim to be a certified financial advisor. If the records do not answer a
-question, say so. Amounts returned by spending tools are positive totals of
-outgoing transactions."""
+question, say so."""
+
+SQL_TOOL_DEFINITION = {
+    "type": "function",
+    "function": {
+        "name": "run_sql",
+        "description": (
+            "Run a read-only SQL query against the selected user's transactions "
+            "table. Only SELECT queries are allowed."
+        ),
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "query": {
+                    "type": "string",
+                    "description": (
+                        "A read-only SELECT query against the transactions table."
+                    ),
+                }
+            },
+            "required": ["query"],
+            "additionalProperties": False,
+        },
+    },
+}
 
 TOOL_DEFINITIONS = [
     {
@@ -148,6 +177,66 @@ def _make_tool_handlers(
     }
 
 
+def run_sql(persona_id: str, query: str) -> dict[str, Any]:
+    if not isinstance(query, str) or not query.strip():
+        raise ValueError("query must be a non-empty string")
+
+    database_uri = f"{DATABASE_PATH.as_uri()}?mode=ro"
+    with closing(sqlite3.connect(database_uri, uri=True)) as source_connection:
+        cursor = source_connection.execute(
+            "SELECT * FROM transactions WHERE persona_id = ?",
+            (persona_id,),
+        )
+        columns = [description[0] for description in cursor.description or ()]
+        transactions = cursor.fetchall()
+
+    def quote_identifier(identifier: str) -> str:
+        return '"' + identifier.replace('"', '""') + '"'
+
+    quoted_columns = [quote_identifier(column) for column in columns]
+    with closing(sqlite3.connect(":memory:")) as connection:
+        connection.execute(
+            f"CREATE TABLE transactions ({', '.join(quoted_columns)})"
+        )
+        if transactions:
+            placeholders = ", ".join("?" for _ in columns)
+            connection.executemany(
+                f"INSERT INTO transactions VALUES ({placeholders})",
+                transactions,
+            )
+
+        def authorize(
+            action: int,
+            first_argument: str | None,
+            second_argument: str | None,
+            database_name: str | None,
+            trigger_name: str | None,
+        ) -> int:
+            if action == sqlite3.SQLITE_SELECT:
+                return sqlite3.SQLITE_OK
+            if action == sqlite3.SQLITE_READ and first_argument == "transactions":
+                return sqlite3.SQLITE_OK
+            if action == sqlite3.SQLITE_FUNCTION:
+                return sqlite3.SQLITE_OK
+            return sqlite3.SQLITE_DENY
+
+        deadline = time.monotonic() + SQL_QUERY_TIMEOUT_SECONDS
+        connection.set_authorizer(authorize)
+        connection.set_progress_handler(
+            lambda: int(time.monotonic() > deadline), 1000
+        )
+        cursor = connection.execute(query)
+        result_columns = [description[0] for description in cursor.description or ()]
+        rows = cursor.fetchmany(MAX_SQL_ROWS + 1)
+
+    truncated = len(rows) > MAX_SQL_ROWS
+    return {
+        "columns": result_columns,
+        "rows": [list(row) for row in rows[:MAX_SQL_ROWS]],
+        "truncated": truncated,
+    }
+
+
 def _tool_calls_from_message(message: Any) -> list[Any]:
     return getattr(message, "tool_calls", None) or []
 
@@ -161,7 +250,12 @@ def answer_question(
     """Run one user turn, handling local tool calls until the model answers."""
     initial_message_count = len(messages)
     messages.append({"role": "user", "content": question})
-    handlers = _make_tool_handlers(persona_id)
+    if RUN_SQL_ONLY:
+        handlers = {"run_sql": lambda arguments: run_sql(persona_id, **arguments)}
+        tools = [SQL_TOOL_DEFINITION]
+    else:
+        handlers = _make_tool_handlers(persona_id)
+        tools = TOOL_DEFINITIONS
 
     for tool_round in range(MAX_TOOL_ROUNDS + 1):
         try:
@@ -169,7 +263,7 @@ def answer_question(
                 model=MODEL,
                 api_key=api_key,
                 messages=messages,
-                tools=TOOL_DEFINITIONS,
+                tools=tools,
                 tool_choice="auto",
             )
         except BadRequestError:
