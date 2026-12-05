@@ -12,9 +12,6 @@ explain recorded transactions, but do not give financial recommendations or
 claim to be a certified financial advisor. If the records do not answer a
 question, say so."""
 
-run_sql
-
-
 # Available Commands:
 #  /set            Set session variables
 #  /show           Show model information
