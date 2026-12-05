@@ -9,16 +9,19 @@ Can an LLM agent with data-analysis tools give accurate, useful insights about a
 
 ### Data
 
-Synthetic transaction histories for 3–5 personas over 6–12 months, stored in SQLite. Each persona has planted patterns that serve as ground truth, such as a forgotten subscription or weekend food-delivery spending.
+Claude generated transaction histories for 3–5 personas over 6–12 months, stored in SQLite. Each persona has planted patterns that serve as ground truth, such as a forgotten subscription or weekend food-delivery spending.
+
+
 
 ### Models
 
-Leon is an open model  from Ollma (llama3.2) 
+Leon is an open model from Ollma (llama3.2)
+Chris is a model that leverages Groq API and a copy of the gpt-oss-120b model
 
 Tools exposed through function calling or a small MCP server:
 
-- `run_sql` — read-only SQL queries
-- Additional purpose-built analytics tools
+- `RUN_SQL_ONLY` = True — read-only SQL queries
+- `RUN_SQL_ONLY` = False — Additional purpose-built analytics tools
 
 I will compare four conditions: **local × SQL-only**, **local × purpose-built**, **hosted × SQL-only**, and **hosted × purpose-built**, plus a no-tools baseline. All conditions use the same personas and task prompts.
 
@@ -28,9 +31,8 @@ I will compare four conditions: **local × SQL-only**, **local × purpose-built*
 - **Hallucination rate:** Claims unsupported by the data.
 - **Efficiency:** Tool calls and tokens per task.
 
-Everything uses free resources: Python, SQLite, Ollama, Groq’s free tier, and synthetic data.
 
-### Running the Leon model
+### Leon model
 
 Create the Leon Model
 ```shell
@@ -50,7 +52,8 @@ curl http://127.0.0.1:8000/api/chat \
   -H "Content-Type: application/json" \
   -d '{"messages":[{"role":"user","content":"What is Compound Interest?"}]}'
 ```
-### Ask about transaction history from the command line
+
+### Chris Model
 
 The Groq agent uses local function calling: Groq chooses a tool, and the Python
 process runs that tool against the selected persona's SQLite transactions. It
@@ -60,8 +63,7 @@ dependencies, add your Groq API key to the project root `.env` file, then run
 these commands from the project root:
 
 ```shell
-.venv/bin/python ImportTransactions.py
-.venv/bin/python Agent.py
+.venv/bin/python3 Chris.py
 ```
 
 Choose a profile when prompted, then ask questions in the terminal. For example:
@@ -73,8 +75,6 @@ and individual transaction search.
 
 ### SQLite transactions database
 
-Python includes SQLite support in its standard library, so no additional package
-is needed. From the project root, create or refresh the database from the CSV:
 
 ```shell
 .venv/bin/python ImportTransactions.py
@@ -84,11 +84,6 @@ This creates `Assets/transactions.db` with a `transactions` table. Re-running
 the importer replaces the rows in that table with the current CSV contents.
 The generated database is gitignored; the CSV remains the source of truth.
 
-For example, query spending totals by category with Python:
-
-```shell
-.venv/bin/python -c "import sqlite3; db=sqlite3.connect('Assets/transactions.db'); print(db.execute('SELECT category, ROUND(SUM(amount), 2) FROM transactions GROUP BY category ORDER BY category').fetchall())"
-```
 
 ### Anticipated challenges
 
