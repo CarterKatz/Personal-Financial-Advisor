@@ -25,10 +25,10 @@ from Tools import (
 
 MODEL = "groq/openai/gpt-oss-120b"
 MAX_TOOL_ROUNDS = 8
-RUN_SQL_ONLY = True
+MAX_QUESTION_SECONDS = 600
+RUN_SQL_ONLY = False
 MAX_SQL_ROWS = 1000
 SQL_QUERY_TIMEOUT_SECONDS = 2
-MAX_QUESTION_SECONDS = 600
 SYSTEM_PROMPT = """You are Chris, a personal financial analyst.
 Answer questions using only the selected user's transaction history. Use the
 available tools to look up facts instead of guessing. You can summarize and
@@ -252,6 +252,7 @@ def answer_question(
     """Run one user turn, handling local tool calls until the model answers."""
     initial_message_count = len(messages)
     started_at = time.monotonic()
+    deadline = started_at + MAX_QUESTION_SECONDS
     responses: list[Any] = []
     messages.append({"role": "user", "content": question})
     if RUN_SQL_ONLY:
@@ -262,11 +263,11 @@ def answer_question(
         tools = TOOL_DEFINITIONS
 
     for tool_round in range(MAX_TOOL_ROUNDS + 1):
-        remaining_seconds = MAX_QUESTION_SECONDS - (time.monotonic() - started_at)
+        remaining_seconds = deadline - time.monotonic()
         if remaining_seconds <= 0:
             del messages[initial_message_count:]
             raise TimeoutError(
-                f"The question exceeded {MAX_QUESTION_SECONDS} seconds."
+                f"The prompt exceeded the {MAX_QUESTION_SECONDS}-second limit."
             )
         try:
             response = completion(
@@ -277,15 +278,20 @@ def answer_question(
                 tool_choice="auto",
                 timeout=remaining_seconds,
             )
-        except BadRequestError:
-            del messages[initial_message_count:]
-            raise
         except Timeout as error:
             del messages[initial_message_count:]
             raise TimeoutError(
-                f"The question exceeded {MAX_QUESTION_SECONDS} seconds."
+                f"The prompt exceeded the {MAX_QUESTION_SECONDS}-second limit."
             ) from error
+        except BadRequestError:
+            del messages[initial_message_count:]
+            raise
         responses.append(response)
+        if time.monotonic() >= deadline:
+            del messages[initial_message_count:]
+            raise TimeoutError(
+                f"The prompt exceeded the {MAX_QUESTION_SECONDS}-second limit."
+            )
         assistant_message = response.choices[0].message
         tool_calls = _tool_calls_from_message(assistant_message)
 
@@ -293,13 +299,8 @@ def answer_question(
             answer = assistant_message.content
             if not isinstance(answer, str) or not answer:
                 raise RuntimeError("The model returned an empty answer.")
-            elapsed_seconds = time.monotonic() - started_at
-            if elapsed_seconds >= MAX_QUESTION_SECONDS:
-                del messages[initial_message_count:]
-                raise TimeoutError(
-                    f"The question exceeded {MAX_QUESTION_SECONDS} seconds."
-                )
             messages.append({"role": "assistant", "content": answer})
+            elapsed_seconds = time.monotonic() - started_at
             return answer, Efficiency(responses, elapsed_seconds=elapsed_seconds)
 
         if tool_round == MAX_TOOL_ROUNDS:
@@ -413,14 +414,21 @@ def main() -> None:
             answer, efficiency = answer_question(
                 question, persona["persona_id"], api_key, messages
             )
+        except TimeoutError as error:
+            print(f"\nSkipping prompt: {error}\n")
+            continue
         except BadRequestError as error:
             print(f"\nGroq rejected that request: {error}\n")
             continue
-        except TimeoutError as error:
-            print(f"\nSkipping this question: {error}\n")
-            continue
         print(f"Chris: {answer}\n")
-        print(f"Efficiency: {efficiency}\n")
+        print(
+            "Efficiency: "
+            f"{efficiency['prompt_tokens']} prompt tokens, "
+            f"{efficiency['completion_tokens']} completion tokens, "
+            f"{efficiency['total_tokens']} total tokens; "
+            f"{efficiency['generation_time_seconds']:.2f} seconds, "
+            f"{efficiency['response_length_words']} response words.\n"
+        )
 
 
 if __name__ == "__main__":

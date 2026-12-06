@@ -51,6 +51,31 @@ curl http://127.0.0.1:8000/api/chat \
   -H "Content-Type: application/json" \
   -d '{"messages":[{"role":"user","content":"What is Compound Interest?"}]}'
 ```
+#### Leon: local Ollama agent
+
+```mermaid
+flowchart TD
+    A[Start LeonOllamaServer.py] --> B[Create Ollama client]
+    B --> C[Start HTTP server on port 8000]
+    C --> D[Client POSTs /api/chat with messages]
+    D --> E{Valid request format?}
+    E -->|No| F[Return 400, 413, or 404]
+    E -->|Yes| G[Load run_sql or LeonToolBox.JSON tools]
+    G --> H[Send messages and tools to Leon on Ollama]
+    H --> I{Does the model request a tool?}
+    I -->|No| J[Return the model reply]
+    I -->|Yes| K{SQL-only mode?}
+    K -->|Yes| L[Execute read-only run_sql on transactions.db]
+    K -->|No| M[Execute purpose-built analytics tool]
+    L --> N[Add tool result to the conversation]
+    M --> N
+    N --> O{More than 5 tool rounds?}
+    O -->|No| H
+    O -->|Yes| P[Return the tool-call limit message]
+    J --> Q[Return reply and efficiency metrics]
+    P --> Q
+```
+
 
 ### Chris Model
 
@@ -71,6 +96,30 @@ year?", or "Show my transactions at Greenleaf Grocers." Enter `/quit` to exit.
 The database is scoped to the selected profile, and the agent can use category
 totals, merchant summaries, recurring-transaction detection, income summaries,
 and individual transaction search.
+
+### Model workflow: Chris the hosted Groq Agent
+
+```mermaid
+flowchart TD
+    A[Start Chris.py] --> B[Load GROQ_API_KEY]
+    B --> C[Load personas from transactions.db]
+    C --> D[Select one persona]
+    D --> E[Initialize system prompt and chat history]
+    E --> F[User enters a financial question]
+    F --> G[Send question, history, and tools to Groq]
+    G --> H{Does the model request a tool?}
+    H -->|No| I[Return the model answer]
+    H -->|Yes| J{SQL-only mode?}
+    J -->|Yes| K[Run run_sql against persona-scoped in-memory data]
+    J -->|No| L[Run purpose-built Python analytics tool]
+    K --> M[Add tool result to chat history]
+    L --> M
+    M --> N{More than 8 tool rounds or 10-minute limit?}
+    N -->|No| G
+    N -->|Yes| O[Return timeout or tool-round limit error]
+    I --> P[Record efficiency metrics]
+    P --> Q[/quit or next question/]
+```
 
 ### SQLite transactions database
 
