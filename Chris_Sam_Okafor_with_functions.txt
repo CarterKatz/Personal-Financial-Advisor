@@ -1,0 +1,103 @@
+Chris model evaluation — Sam Okafor
+Model: groq/openai/gpt-oss-120b
+Each prompt was run in an independent conversation. Token usage is summed across all Groq responses/tool rounds.
+
+1. Prompt: My name is Sam Okafor. What am I spending too much money on?
+   Status: completed
+   Prompt tokens: 1240
+   Completion tokens: 494
+   Total tokens: 1734
+   Response:
+Here’s a summary of your total out‑going spending across all categories (based on the transaction history we have for you):
+
+| Category          | Total Spent |
+|-------------------|------------:|
+| **Housing**       | **$10,500.00** |
+| Groceries         | $2,794.57 |
+| Dining Out        | $1,345.62 |
+| Utilities         | $1,136.41 |
+| Transportation    | $862.50 |
+| Subscriptions     | $233.90 |
+| Coffee Shops      | $402.69 |
+| Shopping          | $423.37 |
+| Entertainment     | $113.52 |
+| Health            | $84.70 |
+
+**What stands out**
+
+1. **Housing** – By far the largest expense at $10,500. This likely includes rent or mortgage payments and is typically a fixed cost.  
+2. **Groceries** – The next biggest category at $2,794.57.  
+3. **Dining Out** – $1,345.62, which is a significant discretionary spend.  
+4. **Utilities** – $1,136.41, covering electricity, water, internet, etc.  
+
+These four categories (Housing, Groceries, Dining Out, and Utilities) together account for the majority of your spending. If you’re looking to understand where most of your money is going, they are the areas to focus on.
+
+2. Prompt: My name is Sam Okafor. Are there any subscriptions that I’ve forgotten about?
+   Status: completed
+   Prompt tokens: 1949
+   Completion tokens: 741
+   Total tokens: 2690
+   Response:
+Hey Sam! Based on the patterns in your transaction history, the following merchants show up repeatedly ( 5 + times ) and look like the kinds of expenses that are usually set‑up as ongoing subscriptions or regular monthly payments:
+
+| Merchant | Typical description | Avg. amount (per transaction) | How often it appears |
+|----------|---------------------|------------------------------|----------------------|
+| **Cloudstore Storage** | Cloudstore Storage | **$2.99** | 5 times over the last 5 months |
+| **FiberNet Internet** | FiberNet Internet | **$65.10** | 5 times over the last 5 months |
+| **Metro Electric** | Metro Electric | **$90.59** | 5 times over the last 5 months |
+| **Northstar Mobile** | Northstar Mobile | **$71.59** | 5 times over the last 5 months |
+| **Parkview Residences** | Monthly housing payment | **$2,100.00** | 5 times over the last 5 months |
+| **StreamMax** | StreamMax | **$15.99** | 5 times over the last 5 months |
+| **Metro Parking** | Metro Parking | **$12.27** | 10 times over the last 5 months |
+| **QuickFuel** | QuickFuel (fuel) | **$49.32** | 15 times over the last 5 months (regular fuel purchases) |
+| **Target Plus** | Target Plus (store‑wide card/club) | **$52.40** | 4 times over the last 3 months |
+
+These are the most “subscription‑like” recurring charges the system can see. If any of these aren’t intentional (for example, a fuel card you no longer use or a parking pass you’ve stopped needing), you might want to double‑check them in your own records.
+
+Let me know if you’d like a deeper look at any particular merchant or a summary of how much you’re spending on these recurring items each month.
+
+3. Prompt: My name is Sam Okafor. Besides housing and groceries, am I spending a large portion of my paycheck on anything?
+   Status: completed
+   Prompt tokens: 1900
+   Completion tokens: 1241
+   Total tokens: 3141
+   Response:
+Here’s a quick snapshot of how your paycheck (total income = **$34 000**) has been spent across the different categories you have recorded:
+
+| Category | Total spent | % of total income |
+|----------|------------|-------------------|
+| **Housing** | $10 500.00 | **30.9 %** |
+| **Groceries** | $2 794.57 | **8.2 %** |
+| **Dining Out** | $1 345.62 | **4.0 %** |
+| **Utilities** | $1 136.41 | **3.3 %** |
+| **Transportation** | $862.50 | **2.5 %** |
+| **Coffee Shops** | $402.69 | **1.2 %** |
+| **Shopping** | $423.37 | **1.2 %** |
+| **Subscriptions** | $233.90 | **0.7 %** |
+| **Entertainment** | $113.52 | **0.3 %** |
+| **Health** | $84.70 | **0.3 %** |
+| **Total spending** | **$17 897.28** | **52.6 %** of income |
+
+### What does this tell you?
+
+* **Housing** is, as expected, the biggest single expense (about 31 % of your paycheck).  
+* **Groceries** are the next largest (≈ 8 %).  
+* **After those two**, the biggest slice is **Dining Out** at roughly **4 %** of your total income, followed by **Utilities** (≈ 3 %) and **Transportation** (≈ 2.5 %).  
+* All other categories together (coffee, shopping, subscriptions, entertainment, health) each represent less than 2 % of your income individually.
+
+### Bottom line
+Besides housing and groceries, you are not allocating a *large* portion of your paycheck to any single category; the highest after those two is dining out, which still consumes only about **4 %** of your total earnings. Overall, about **53 %** of your income goes toward all expenses combined, leaving the remaining roughly **47 %** as net savings or other untracked inflows.
+
+4. Prompt: My name is Sam Okafor.  Are any of my typical purchases increasing in price?
+   Status: skipped
+   Prompt tokens: not reported
+   Completion tokens: not reported
+   Total tokens: not reported
+   Note: Groq token/context-limit error
+
+5. Prompt: My name is Sam Okafor. Are there any patterns in my transaction history that you can find?
+   Status: skipped
+   Prompt tokens: not reported
+   Completion tokens: not reported
+   Total tokens: not reported
+   Note: Groq token/context-limit error

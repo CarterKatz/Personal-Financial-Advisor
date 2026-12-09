@@ -1,0 +1,103 @@
+Chris model evaluation — Jordan Rivera
+Model: groq/openai/gpt-oss-120b
+Original evaluation token counts are retained below. Responses were recaptured in a follow-up run where possible; follow-up token usage is listed separately.
+
+1. Prompt: My name is Jordan Rivera. What am I spending too much money on?
+   Status: completed
+   Prompt tokens: 1241
+   Completion tokens: 599
+   Total tokens: 1840
+   Follow-up response-generation tokens: prompt 1241, completion 508, total 1749
+   Response:
+Here’s a quick look at how your spending breaks down for the current year (2026):
+
+| Category | Total Spent |
+|----------|------------|
+| **Housing** | **$6,000.00** |
+| **Food Delivery** | **$4,876.79** |
+| **Groceries** | **$1,447.09** |
+| **Utilities** | **$750.78** |
+| **Transportation** | **$686.35** |
+| **Dining Out** | **$220.89** |
+| **Shopping** | **$201.89** |
+| **Entertainment** | **$91.80** |
+| **Subscriptions** | **$79.95** |
+| **Health** | **$34.69** |
+
+**What stands out**
+
+- **Food Delivery** is the largest discretionary expense at **$4,876.79**, far exceeding the next highest categories (Housing and Groceries).  
+- **Housing** is, as expected, the biggest overall outflow, but it’s a fixed cost rather than a discretionary one.  
+- **Groceries** are also a notable expense at **$1,447.09**, but they’re still less than half of what you spend on food delivery.  
+- **Utilities**, **Transportation**, and **Dining Out** are moderate in comparison.
+
+So, based purely on the numbers, **Food Delivery** is the category where you’re spending the most money relative to other discretionary categories. If you’re looking for areas to potentially trim, that would be the top candidate, followed by **Housing** (though that’s a fixed cost) and **Groceries**.
+
+2. Prompt: My name is Jordan Rivera. Are there any subscriptions that I’ve forgotten about?
+   Status: completed
+   Prompt tokens: 1693
+   Completion tokens: 653
+   Total tokens: 2346
+   Follow-up response-generation tokens: prompt 1693, completion 664, total 2357
+   Response:
+Hi Jordan,
+
+I looked through your transaction history for any merchant/description pairs that show up repeatedly ( ≥ 2 times ). Below are the ones that most closely resemble standing‑charge subscriptions or regular monthly bills rather than occasional purchases:
+
+| Merchant / Description | Typical Monthly Charge (average) | How many months it’s shown |
+|------------------------|----------------------------------|----------------------------|
+| **FiberNet Internet** | **$50.00** | 5 months |
+| **Northstar Mobile** (mobile phone) | **$40.00** | 5 months |
+| **Metro Electric** (electric utility) | **$60.16** | 5 months |
+| **StreamMax** (streaming service) | **$15.99** | 5 months |
+| **Oakview Property Mgmt** – “Monthly rent” | **$1,200.00** | 5 months |
+| **Corner Roast Cafe LLC** – “Payroll direct deposit” (looks like an employer payroll, not a subscription) | – | – |
+| **Taco Corner**, **Slice Brothers Pizza**, **QuickFuel**, **Greenleaf Grocers**, **Fresh Basket Market**, **DashDish Delivery**, **QuickBite Delivery**, **RideNow**, **Cinema Eight**, **Target Plus**, **HomeNest Goods** – these are recurring because you shop/order there often, but they appear to be regular purchases rather than fixed‑fee subscriptions.
+
+### What this means
+- **Internet, mobile phone, electric, streaming, and rent** are the only clear, fixed‑amount, month‑to‑month charges in your data. If any of these services have changed (e.g., a promotional rate ended) or if you no longer need one of them, you might want to review the corresponding statements.
+- The other recurring merchants are high‑frequency discretionary spend (food delivery, rides, entertainment, groceries, etc.). They’re not “subscriptions” in the strict sense, but you might still want to track them if you’re trying to reduce recurring spend.
+
+If you’d like a deeper dive—such as exact dates, total year‑to‑date outlay for each of these services, or a comparison with your income—just let me know!
+
+3. Prompt: My name is Jordan Rivera. Besides housing and groceries, am I spending a large portion of my paycheck on anything?
+   Status: completed
+   Prompt tokens: 1885
+   Completion tokens: 1183
+   Total tokens: 3068
+   Follow-up response-generation tokens: prompt 1897, completion 1077, total 2974
+   Response:
+Here’s how your 2026 spending breaks down compared with your yearly paycheck of **$20,350**:
+
+| Category | Amount spent | % of paycheck |
+|----------|--------------|---------------|
+| **Housing** | $6,000.00 | **29.5 %** |
+| **Food Delivery** | $4,876.79 | **24.0 %** |
+| **Groceries** | $1,447.09 | **7.1 %** |
+| Transportation | $686.35 | 3.4 % |
+| Utilities | $750.78 | 3.7 % |
+| Dining Out | $220.89 | 1.1 % |
+| Shopping | $201.89 | 1.0 % |
+| Entertainment | $91.80 | 0.5 % |
+| Subscriptions | $79.95 | 0.4 % |
+| Health | $34.69 | 0.2 % |
+
+**What stands out?**  
+- After housing, the next biggest chunk of your paycheck goes to **Food Delivery**, which accounts for roughly **24 %** of your income.  
+- Groceries are the third‑largest at about **7 %**.  
+
+All other categories are under 4 % each. So, besides housing and groceries, food‑delivery services represent a relatively large share of your earnings. (No financial advice is being given—just a summary of the data you provided.)
+
+4. Prompt: My name is Jordan Rivera.  Are any of my typical purchases increasing in price?
+   Status: skipped
+   Prompt tokens: not reported
+   Completion tokens: not reported
+   Total tokens: not reported
+   Note: Groq token-rate-limit error
+
+5. Prompt: My name is Jordan Rivera. Are there any patterns in my transaction history that you can find?
+   Status: skipped
+   Prompt tokens: not reported
+   Completion tokens: not reported
+   Total tokens: not reported
+   Note: Groq token/context-limit error

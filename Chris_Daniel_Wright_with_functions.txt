@@ -1,0 +1,98 @@
+Chris model evaluation — Daniel Wright
+Model: groq/openai/gpt-oss-120b
+Each prompt was run in an independent conversation. Token usage is summed across all Groq responses/tool rounds.
+
+1. Prompt: My name is Daniel Wright. What am I spending too much money on?
+   Status: completed
+   Prompt tokens: 1242
+   Completion tokens: 854
+   Total tokens: 2096
+   Response:
+Here’s a quick look at how your spending broke down over the past year (2026):
+
+| Category | Total Spent | % of All Spending |
+|----------|------------|-------------------|
+| **Housing** | **$6,750.00** | **≈ 51 %** |
+| Groceries | $2,177.38 | ≈ 17 % |
+| Transportation | $1,661.44 | ≈ 13 % |
+| Utilities | $1,344.84 | ≈ 10 % |
+| Dining Out | $584.08 | ≈ 4 % |
+| Shopping | $281.35 | ≈ 2 % |
+| Subscriptions | $79.95 | ≈ 1 % |
+| Entertainment | $109.86 | ≈ 1 % |
+| Bank Fees | $105.00 | ≈ 1 % |
+| Health | $30.02 | < 1 % |
+
+**What’s standing out?**
+
+- **Housing** is by far the biggest chunk of your out‑flow, accounting for about **half of everything you spent** in the year. This typically includes rent or mortgage payments, property taxes, and possibly home insurance.
+- **Groceries, transportation, and utilities** together make up roughly **40 %** of your total spending, which is also a sizable share.
+- Categories like **Dining Out, Shopping, Subscriptions, and Entertainment** are relatively modest in comparison, each under 5 % of total spend.
+
+If you’re looking for the areas where your money is most concentrated, housing is the primary one, followed by groceries, transportation, and utilities. These figures are purely descriptive of your recorded transactions and don’t constitute any financial advice.
+
+2. Prompt: My name is Daniel Wright. Are there any subscriptions that I’ve forgotten about?
+   Status: completed
+   Prompt tokens: 2070
+   Completion tokens: 802
+   Total tokens: 2872
+   Response:
+Hi Daniel,
+
+Based on the transaction history for your account, the system has identified several merchants that you’re paying on a regular (monthly) basis. The ones that look most like subscription‑type services are:
+
+| Merchant | Description | Avg. Amount | Months Seen | Typical Frequency |
+|----------|-------------|------------|-------------|-------------------|
+| **FiberNet Internet** | Internet service | **$70.39** | 5 distinct months | ≈ once per month |
+| **StreamMax** | Streaming video/music service | **$15.99** | 5 distinct months | ≈ once per month |
+| **Northstar Mobile** | Mobile phone plan | **$63.77** | 5 distinct months | ≈ once per month |
+| **Valley Power & Light** | Electric utility bill | **$134.80** | 5 distinct months | ≈ once per month |
+| **Elm Street Rentals** | Monthly housing payment (rent) | **$1,350.00** | 5 distinct months | once per month |
+
+These five merchants all show a pattern of at least five transactions spread across five separate months, which is the typical signature of a subscription or recurring bill.
+
+Other recurring charges you have include groceries, fuel, and occasional restaurant visits (e.g., Fresh Basket Market, Greenleaf Grocers, QuickFuel, Olive & Fig Bistro, etc.). Those are less likely to be formal subscriptions, but they do appear regularly.
+
+If you were looking for any other hidden or forgotten subscription‑type payments, the list above captures the primary ones that match a monthly recurring pattern in your data. Let me know if you’d like more detail on any specific merchant or a broader view of your recurring spend.
+
+3. Prompt: My name is Daniel Wright. Besides housing and groceries, am I spending a large portion of my paycheck on anything?
+   Status: completed
+   Prompt tokens: 3561
+   Completion tokens: 1325
+   Total tokens: 4886
+   Response:
+Here’s a quick look at how your recent spending (excluding housing and groceries) lines up against what you bring in each month.
+
+| Month | Total Income* | Non‑housing / non‑groceries spending | % of Income |
+|-------|---------------|--------------------------------------|--------------|
+| **Sept 2026** | **$5,001.91** | $800.00 (bank fees, dining out, entertainment, shopping, subscriptions, transportation, utilities) | **≈ 16 %** |
+| **Oct 2026** | **$3,946.01** | $851.55 (dining out, entertainment, health, subscriptions, transportation, utilities) | **≈ 22 %** |
+
+\*Income totals are the sum of all entries recorded in the “Income” category for each month.
+
+### What’s taking up the most of that slice?
+
+- **Transportation** – $257 (Sept) / $307 (Oct)  
+- **Utilities** – $307 (Sept) / $291 (Oct)  
+- **Dining Out** – $104 (Sept) / $179 (Oct)  
+
+These three categories together account for roughly half of the non‑housing/food spending each month.
+
+### Bottom line
+Besides the large, expected housing and grocery bills, your **transportation, utilities, and dining‑out expenses are the biggest other line items**. In September they represent about 16 % of your paycheck, and in October they rise to roughly 22 % of your income. If you’re looking to understand where most of your discretionary dollars go, those three categories are the primary contributors. 
+
+*(No financial advice is being given—just a summary of the recorded transactions.)*
+
+4. Prompt: My name is Daniel Wright.  Are any of my typical purchases increasing in price?
+   Status: skipped
+   Prompt tokens: not reported
+   Completion tokens: not reported
+   Total tokens: not reported
+   Note: Groq token/context-limit error
+
+5. Prompt: My name is Daniel Wright. Are there any patterns in my transaction history that you can find?
+   Status: skipped
+   Prompt tokens: not reported
+   Completion tokens: not reported
+   Total tokens: not reported
+   Note: Groq token/context-limit error

@@ -1,0 +1,112 @@
+Chris model evaluation — Priya Nair
+Model: groq/openai/gpt-oss-120b
+Each prompt was run in an independent conversation. Token usage is summed across all Groq responses/tool rounds.
+
+1. Prompt: My name is Priya Nair. What am I spending too much money on?
+   Status: completed
+   Prompt tokens: 1269
+   Completion tokens: 619
+   Total tokens: 1888
+   Response:
+Here’s a quick look at how your spending breaks down over the past year (2026):
+
+| Category                | Total spent |
+|-------------------------|------------:|
+| **Investments & Crypto**| **$7 920.00** |
+| Housing                 | $4 750.00 |
+| Groceries               | $1 296.93 |
+| Utilities               | $765.00 |
+| Transportation          | $436.63 |
+| Dining Out              | $363.58 |
+| Coffee Shops            | $59.48 |
+| Entertainment           | $68.71 |
+| Health                  | $61.46 |
+| Shopping                | $189.07 |
+| Subscriptions           | $54.95 |
+
+**What’s standing out**
+
+- **Investments & Crypto ($7 920)** is by far the largest outgoing amount. If this is money you’re actively allocating to savings or a portfolio, it’s a big chunk of your cash flow.  
+- **Housing ($4 750)** is your second‑largest expense, which is typical for rent/mortgage and related costs.  
+- **Groceries ($1 296.93)** is the next biggest category, followed by utilities and transportation.
+
+These three categories—Investments & Crypto, Housing, and Groceries—represent the bulk of your outflow for the year. If you’re trying to gauge where most of your money goes, they’re the areas to keep an eye on. (I’m only summarizing the recorded transactions; I’m not providing financial advice.)
+
+2. Prompt: My name is Priya Nair. Are there any subscriptions that I’ve forgotten about?
+   Status: completed
+   Prompt tokens: 1789
+   Completion tokens: 676
+   Total tokens: 2465
+   Response:
+Hi Priya,
+
+Based on the pattern of repeated transactions in your history, there are a handful of merchants that show up *every month* (or almost every month) with roughly the same amount. Those are the kinds of payments that typically represent subscriptions or recurring bills.
+
+| Merchant | Typical amount | How often it appears | Likely purpose |
+|----------|----------------|----------------------|----------------|
+| **FiberNet Internet** | ≈ $50 / month | 5 distinct months (5 occurrences) | Broadband/Internet service |
+| **Maple Court Apartments** | ≈ $950 / month | 5 distinct months (5 occurrences) | Rent |
+| **Metro Electric** | ≈ $58 / month | 5 distinct months (5 occurrences) | Electricity utility |
+| **Northstar Mobile** | ≈ $45 / month | 5 distinct months (5 occurrences) | Mobile‑phone plan |
+| **TuneBox Music** | ≈ $10.99 / month | 5 distinct months (5 occurrences) | Music‑streaming subscription |
+
+These five merchants all have a consistent monthly charge and therefore look like the subscriptions (or essential recurring bills) you’re currently paying.
+
+A few other merchants also appear repeatedly (e.g., QuickFuel, Coffee shops, grocery stores), but the amounts vary more or the pattern looks more like regular shopping rather than a fixed‑price subscription.
+
+If any of the above items look unfamiliar or you suspect you’re paying for a service you no longer use, you might want to review the corresponding statements or contact the provider directly. Let me know if you’d like more detail on any specific merchant!
+
+3. Prompt: My name is Priya Nair. Besides housing and groceries, am I spending a large portion of my paycheck on anything?
+   Status: completed
+   Prompt tokens: 3039
+   Completion tokens: 1497
+   Total tokens: 4536
+   Response:
+Here’s what your recent transaction data show about where your pay‑check goes, after we set aside the two categories you mentioned (Housing and Groceries).
+
+### October 2026 (most recent month)
+
+| Category (excluding Housing & Groceries) | Amount spent | Share of **total income** (₹7 200) |
+|---|---|---|
+| **Investments & Crypto** | **₹2 160.00** | **30 %** |
+| Dining Out | ₹125.06 | 1.7 % |
+| Shopping | ₹76.93 | 1.1 % |
+| Transportation | ₹84.58 | 1.2 % |
+| Utilities | ₹153.00 | 2.1 % |
+| Subscriptions | ₹10.99 | 0.2 % |
+| Coffee Shops | ₹4.92 | 0.07 % |
+| **Total (all other categories)** | **₹2 615.48** | **≈ 36 %** |
+
+So, after you remove housing (₹950) and groceries (₹256.36), **about 36 % of your October paycheck is still being spent**, and the single biggest chunk of that is the **Investments & Crypto** category, which alone accounts for roughly **30 % of your total income**.
+
+### How this compares to other months
+
+| Month | Income | Total spending (all categories) | % of income spent | % of income that is **Investments & Crypto** |
+|---|---|---|---|---|
+| June 2026 | ₹4 800 | ₹3 084.09 | 64 % | 30 % |
+| July 2026 | ₹4 800 | ₹3 086.97 | 64 % | 30 % |
+| August 2026 | ₹4 800 | ₹3 114.96 | 65 % | 30 % |
+| September 2026 | ₹4 800 | ₹3 108.96 | 65 % | 30 % |
+| October 2026 | ₹7 200 | ₹3 821.84 | 53 % | 30 % |
+
+Across the last five months, **Investments & Crypto consistently consumes about 30 % of your paycheck**, far larger than any other single category besides housing.
+
+### Bottom line
+- **Yes – besides housing and groceries, you are allocating a sizable portion of your earnings (around a third) to Investments & Crypto.**  
+- The next biggest items are dining out, transportation, utilities and shopping, each generally under 2 % of your total income.
+
+If you’d like a deeper dive—e.g., a month‑by‑month trend for a specific category, or a list of the merchants you’re spending the most on—just let me know! (I’ll keep the focus on summarising what the data show, not on giving advice.)
+
+4. Prompt: My name is Priya Nair.  Are any of my typical purchases increasing in price?
+   Status: skipped
+   Prompt tokens: not reported
+   Completion tokens: not reported
+   Total tokens: not reported
+   Note: Groq token/context-limit error
+
+5. Prompt: My name is Priya Nair. Are there any patterns in my transaction history that you can find?
+   Status: skipped
+   Prompt tokens: not reported
+   Completion tokens: not reported
+   Total tokens: not reported
+   Note: Groq token/context-limit error

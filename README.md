@@ -31,6 +31,18 @@ I will compare four conditions: **local × SQL-only**, **local × purpose-built*
 - **Efficiency:** Tool calls and tokens per task.
 
 
+### SQLite transactions database
+
+
+```shell
+.venv/bin/python ImportTransactions.py
+```
+
+This creates `Assets/transactions.db` with a `transactions` table. Re-running
+the importer replaces the rows in that table with the current CSV contents.
+The generated database is gitignored; the CSV remains the source of truth.
+
+
 ### Leon model
 
 Create the Leon Model
@@ -120,18 +132,6 @@ flowchart TD
     I --> P[Record efficiency metrics]
     P --> Q[/quit or next question/]
 ```
-
-### SQLite transactions database
-
-
-```shell
-.venv/bin/python ImportTransactions.py
-```
-
-This creates `Assets/transactions.db` with a `transactions` table. Re-running
-the importer replaces the rows in that table with the current CSV contents.
-The generated database is gitignored; the CSV remains the source of truth.
-
 
 ### Anticipated challenges
 
