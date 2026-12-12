@@ -1,4 +1,5 @@
 import json
+
 import sqlite3
 import time
 from contextlib import closing
@@ -23,7 +24,7 @@ MAX_REQUEST_SIZE = 1_000_000
 MAX_TOOL_ROUNDS = 5
 ROOT = Path(__file__).resolve().parent
 TOOLBOX_PATH = ROOT / "LeonToolBox.JSON"
-RUN_SQL_ONLY = False
+RUN_SQL_ONLY = True 
 MAX_SQL_ROWS = 1000
 
 AVAILABLE_TOOLS = {
@@ -65,7 +66,7 @@ def load_tools() -> list[dict[str, Any]]:
 
     tools = toolbox.get("tools")
     if not isinstance(tools, list):
-        raise RuntimeError("ToolBox.JSON must contain a tools list")
+        raise RuntimeError("LeonToolBox.JSON must contain a tools list")
     return tools
 
 
