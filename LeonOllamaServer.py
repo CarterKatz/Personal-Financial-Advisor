@@ -24,7 +24,7 @@ MAX_REQUEST_SIZE = 1_000_000
 MAX_TOOL_ROUNDS = 5
 ROOT = Path(__file__).resolve().parent
 TOOLBOX_PATH = ROOT / "LeonToolBox.JSON"
-RUN_SQL_ONLY = True 
+RUN_SQL_ONLY = False 
 MAX_SQL_ROWS = 1000
 
 AVAILABLE_TOOLS = {

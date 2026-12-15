@@ -44,6 +44,17 @@ The generated database is gitignored; the CSV remains the source of truth.
 
 
 ### Leon model
+Install the llama model
+Windows
+
+```shell
+irm https://ollama.com/install.ps1 | iex
+```
+
+Linux
+```shell
+curl -fsSL https://ollama.com/install.sh | sh 
+```
 
 Create the Leon Model
 ```shell
@@ -90,6 +101,9 @@ flowchart TD
 
 
 ### Chris Model
+
+(Disable your VPN)
+This model requires a GROQ_API_KEY. Go to https://console.groq.com/keys and create an API key. In your .env file (Create one if needed), set your GROQ_API_KEY to whatever Groq gives you.
 
 The Groq agent uses local function calling: Groq chooses a tool, and the Python
 process runs that tool against the selected persona's SQLite transactions. It

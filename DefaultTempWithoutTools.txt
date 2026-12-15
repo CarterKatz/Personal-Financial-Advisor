@@ -402,3 +402,527 @@ Failed evaluations: 0
 Aggregate prompt tokens: 11663
 Aggregate completion tokens: 2819
 Aggregate total tokens: 14482
+
+
+==============================================================================
+Additional evaluation: Maya Chen — full CSV embedded in prompt, no tools
+CSV source: Assets/p1_maya_chen_transactions.csv
+Method: Each independent request includes the full CSV text (header and all rows) with the question; no database or tools are used.
+Context: num_ctx=8192 for these requests so the full CSV fits; temperature is not specified in the request.
+
+==============================================================================
+CSV evaluation 1/5
+User: Maya Chen
+Prompt: My name is Maya Chen. What am I spending too much money on?
+CSV included in full: yes (174 lines, 16284 characters)
+Status: completed
+Prompt tokens: 6320
+Completion tokens: 185
+Total tokens: 6505
+Response:
+Based on the transaction history, I can identify some categories where Maya Chen seems to be spending more than others.
+
+One category that stands out is Housing, specifically rent. There are two transactions with a negative amount (-1650.0) in this category, indicating that Maya Chen is paying rent.
+
+Another category with multiple transactions is Food/Restaurants, with a total spend of over $500. This includes dining out at various restaurants, such as Olive & Fig Bistro, Taco Corner, and Sizzle Grill.
+
+Additionally, I can see that Maya Chen is spending a significant amount on subscriptions, including streaming services like StreamMax and music subscriptions like TuneBox Music.
+
+It's worth noting that there are no transactions in categories like Entertainment, Hobbies, or Travel, suggesting that these areas may be under-spent.
+
+If you'd like to identify specific expenses or receive more detailed insights, I'd be happy to help.
+
+==============================================================================
+CSV evaluation 2/5
+User: Maya Chen
+Prompt: My name is Maya Chen. Are there any subscriptions that I’ve forgotten about?
+CSV included in full: yes (174 lines, 16284 characters)
+Status: completed
+Prompt tokens: 6321
+Completion tokens: 22
+Total tokens: 6343
+Response:
+Based on the provided transaction history, I was unable to find any subscription that Maya Chen has forgotten about.
+
+==============================================================================
+CSV evaluation 3/5
+User: Maya Chen
+Prompt: My name is Maya Chen. Besides housing and groceries, am I spending a large portion of my paycheck on anything?
+CSV included in full: yes (174 lines, 16284 characters)
+Status: completed
+Prompt tokens: 6328
+Completion tokens: 227
+Total tokens: 6555
+Response:
+To determine if you're spending a large portion of your paycheck on anything besides housing and groceries, I'll summarize the transactions in the Transportation, Dining Out, Subscriptions, and Utilities categories. 
+
+The Transportation category has frequent transactions, with 34 occurrences and a total spend of $434.39. The average spend per transaction is approximately $12.84.
+
+The Dining Out category has 23 transactions with a total spend of $341.85. The average spend per transaction is approximately $14.81.
+
+The Subscriptions category has 11 transactions with a total spend of $141.91. The average spend per transaction is approximately $12.91.
+
+The Utilities category has 14 transactions with a total spend of $246.63. The average spend per transaction is approximately $17.64.
+
+These categories show that you're spending money on transportation, dining out, subscriptions, and utilities, but the amounts are relatively small compared to the housing and groceries categories.
+
+Housing: 2 transactions with a total spend of $3300.0
+Groceries: 12 transactions with a total spend of $436.41
+
+==============================================================================
+CSV evaluation 4/5
+User: Maya Chen
+Prompt: My name is Maya Chen. Are any of my typical purchases increasing in price?
+CSV included in full: yes (174 lines, 16284 characters)
+Status: completed
+Prompt tokens: 6321
+Completion tokens: 22
+Total tokens: 6343
+Response:
+Based on the transaction history provided, I was unable to find any evidence of typical purchases increasing in price.
+
+==============================================================================
+CSV evaluation 5/5
+User: Maya Chen
+Prompt: My name is Maya Chen. Are there any patterns in my transaction history that you can find?
+CSV included in full: yes (174 lines, 16284 characters)
+Status: completed
+Prompt tokens: 6324
+Completion tokens: 251
+Total tokens: 6575
+Response:
+Based on the transaction history provided, I was able to identify some patterns:
+
+1. **Recurring payments**: Maya makes monthly rent payments of $1650.00 to Lakeside Apartments on the 1st of each month.
+2. **Income**: Maya receives payroll direct deposits from Brightwave Software Inc. on the 3rd of each month.
+3. **Grocery shopping**: Maya shops for groceries at various stores, including Greenleaf Grocers, ValueMart, and Fresh Basket Market, often paying with debit cards.
+4. **Dining out**: Maya dines out at various restaurants, including Olive & Fig Bistro, Sizzle Grill, and Cinema Eight, often paying with credit cards.
+5. **Subscription services**: Maya subscribes to streaming services, such as StreamMax, and music services, such as TuneBox Music.
+6. **Utility bills**: Maya pays for utility bills, including internet and electricity, through companies like FiberNet Internet and Metro Electric.
+7. **Entertainment**: Maya spends money on entertainment, including cinema tickets and concerts, often paying with credit cards.
+
+These are the patterns that can be inferred from the transaction history. If you'd like me to help with anything else, feel free to ask.
+
+==============================================================================
+CSV-embedded run summary
+Completed evaluations: 5/5
+Aggregate prompt tokens: 31614
+Aggregate completion tokens: 707
+Aggregate total tokens: 32321
+
+
+==============================================================================
+Additional evaluation: Jordan Rivera, Sam Okafor, and Priya Nair — full CSVs embedded in prompt, no tools
+Method: Each independent request includes that user's full CSV text (header and all rows) with the question; no database or tools are used.
+Context: num_ctx=16384 for these requests so the full CSV fits; temperature is not specified in the request.
+
+==============================================================================
+User dataset: Jordan Rivera
+CSV source: Assets/p2_jordan_rivera_transactions.csv
+CSV included in full: 238 lines, 23937 characters
+
+------------------------------------------------------------------------------
+CSV evaluation 1/15
+Prompt: My name is Jordan Rivera. What am I spending too much money on?
+Status: completed
+Prompt tokens: 8360
+Completion tokens: 300
+Total tokens: 8660
+Generation time (seconds): 4.44125
+Response:
+Based on the transaction history, it's challenging to pinpoint a single category where Jordan Rivera is spending too much money without considering the overall financial context. However, I can provide some observations:
+
+1. Food Delivery: Jordan is spending a significant amount on food delivery through services like DashDish Delivery, QuickBite Delivery, and others. The total amount spent on food delivery is around $1,300 over the 11-month period, with an average monthly expenditure of around $118.
+
+2. Subscription Services: Jordan is a subscriber to StreamMax, which costs $15.99 per month.
+
+3. Housing: Jordan is paying $1,200 per month for housing, which is a significant expense.
+
+4. Utilities: Jordan is paying for utilities, including electricity, water, and internet, through services like Metro Electric, Northstar Mobile, and FiberNet Internet. The total amount spent on utilities is around $240 over the 11-month period, with an average monthly expenditure of around $22.
+
+5. Groceries: Jordan is spending a considerable amount on groceries, particularly through services like Greenleaf Grocers and Fresh Basket Market. The total amount spent on groceries is around $1,300 over the 11-month period, with an average monthly expenditure of around $118.
+
+To better understand where Jordan is spending too much money, it would be helpful to have more information about his income, expenses, debts, and financial goals. A personalized financial analysis would require more data and context.
+
+------------------------------------------------------------------------------
+CSV evaluation 2/15
+Prompt: My name is Jordan Rivera. Are there any subscriptions that I’ve forgotten about?
+Status: completed
+Prompt tokens: 8361
+Completion tokens: 86
+Total tokens: 8447
+Generation time (seconds): 1.259578
+Response:
+To determine if there are any subscriptions that you've forgotten about, I will review the transaction history provided.
+
+From the transaction history, there is one subscription transaction:
+
+TXN00015,P2,Jordan Rivera,2026-06-03,StreamMax,Subscriptions,StreamMax,-15.99,credit_card
+
+This transaction indicates that you have a subscription with StreamMax for an amount of $15.99.
+
+------------------------------------------------------------------------------
+CSV evaluation 3/15
+Prompt: My name is Jordan Rivera. Besides housing and groceries, am I spending a large portion of my paycheck on anything?
+Status: completed
+Prompt tokens: 8368
+Completion tokens: 403
+Total tokens: 8771
+Generation time (seconds): 6.001895
+Response:
+To determine if Jordan Rivera is spending a large portion of his paycheck on anything besides housing and groceries, we'll need to calculate the total amount spent in each category and see which ones are the largest.
+
+From the transaction history, we can identify the categories as follows:
+
+* Housing: Oakview Property Mgmt, Monthly rent
+* Groceries: Greenleaf Grocers, Fresh Basket Market, DashDish Delivery
+* Subscriptions: StreamMax
+* Dining Out: Corner Roast Cafe LLC, Taco Corner, Slice Brothers Pizza, Cinema Eight
+* Transportation: QuickFuel, RideNow, QuickBite Delivery, DashDish Delivery
+* Utilities: FiberNet Internet, Metro Electric, Northstar Mobile
+* Shopping: HomeNest Goods, Target Plus
+
+Let's calculate the total amount spent in each category:
+
+* Housing: $1200 (2 times)
+* Groceries: $313.42 ( debit/credit x 6 times)
+* Subscriptions: $15.98 (2 times)
+* Dining Out: $123.35 ( debit/credit x 4 times)
+* Transportation: $243.41 ( debit/credit x 4 times)
+* Utilities: $200.41 ( debit/credit x 3 times)
+* Shopping: $131.83 ( debit x 2 times)
+
+It appears that Jordan is spending a significant portion of his paycheck on groceries, with a total amount of $313.42. The next largest category is Transportation, with a total amount of $243.41.
+
+To determine if this is a large portion of his paycheck, we would need to know the total amount of his monthly income. However, based on the transaction history, it seems that Jordan is spending around 20-25% of his paycheck on groceries and 15-20% on transportation.
+
+Keep in mind that this is just an analysis of the transaction history and does not take into account other expenses or income that may be part of Jordan's overall financial situation.
+
+------------------------------------------------------------------------------
+CSV evaluation 4/15
+Prompt: My name is Jordan Rivera. Are any of my typical purchases increasing in price?
+Status: completed
+Prompt tokens: 8361
+Completion tokens: 232
+Total tokens: 8593
+Generation time (seconds): 3.447611
+Response:
+To analyze the data, I'll focus on the category that typically shows price increases for your typical purchases.
+
+From the provided transaction history, the categories with typical purchases are:
+
+1. Food Delivery (e.g., DashDish Delivery)
+2. Groceries (e.g., Greenleaf Grocers, Fresh Basket Market)
+
+I'll analyze the prices of these categories over time to see if there are any notable increases.
+
+After reviewing the transaction history, I found that:
+
+* The average price of Groceries (Greenleaf Grocers and Fresh Basket Market) has increased over the past few months, from approximately $25-30 to around $40-50. However, the data is limited, and more transactions would be needed to confirm this trend.
+* The average price of Food Delivery (DashDish Delivery) has also increased slightly over time, but the data is also limited, and more transactions would be needed to confirm this trend.
+
+Please note that these observations are based on a limited dataset and may not be representative of your typical purchases. For a more accurate analysis, I would need to review more transactions and potentially analyze the data over a longer period.
+
+------------------------------------------------------------------------------
+CSV evaluation 5/15
+Prompt: My name is Jordan Rivera. Are there any patterns in my transaction history that you can find?
+Status: completed
+Prompt tokens: 8364
+Completion tokens: 3612
+Total tokens: 11976
+Generation time (seconds): 57.143526
+Response:
+After reviewing your transaction history, I can find a few patterns:
+
+1. **Monthly rent**: You pay $1200.0 every month for housing, which is paid on the 3rd and 31st of each month (TXN00003, TXN00080, TXN00180, TXN00737, TXN00920).
+
+2. **Direct deposit payrolls**: You receive a monthly paycheck every month, which is deposited directly into your account (TXN00018, TXN00117, TXN00188, TXN00207, TXN00350, TXN00607, TXN00788).
+
+3. **Groceries**: Most of your grocery expenses are paid with debit cards from Greenleaf Grocers and Fresh Basket Market, with an occasional purchase from StreamMax (TXN00002, TXN00011, TXN00015, TXN00058, TXN00117, TXN00169, TXN00229, TXN00261, TXN00285, TXN00289, TXN00319, TXN00326, TXN00343, TXN00366, TXN00374, TXN00375, TXN00391, TXN00397, TXN00405, TXN00409, TXN00423, TXN00447, TXN00463, TXN00464, TXN00487, TXN00499, TXN00510, TXN00521, TXN00523, TXN00526, TXN00529, TXN00533, TXN00540, TXN00556, TXN00568, TXN00578, TXN00584, TXN00586, TXN00592, TXN00602, TXN00608, TXN00609, TXN00610, TXN00623, TXN00628, TXN00630, TXN00635, TXN00636, TXN00641, TXN00645, TXN00661, TXN00670, TXN00671, TXN00681, TXN00682, TXN00689, TXN00691, TXN00700, TXN00706, TXN00708, TXN00710, TXN00712, TXN00717, TXN00718, TXN00721, TXN00737, TXN00746, TXN00755, TXN00763, TXN00768, TXN00787, TXN00789, TXN00801, TXN00803, TXN00804, TXN00821, TXN00839, TXN00843, TXN00846, TXN00850, TXN00851, TXN00853, TXN00856, TXN00858, TXN00859, TXN00861, TXN00862, TXN00864, TXN00865, TXN00866, TXN00867, TXN00868, TXN00870, TXN00871, TXN00873, TXN00874, TXN00875, TXN00877, TXN00878, TXN00879, TXN00880, TXN00882, TXN00883, TXN00884, TXN00885, TXN00886, TXN00887, TXN00888, TXN00889, TXN00890, TXN00891, TXN00892, TXN00893, TXN00894, TXN00895, TXN00896, TXN00909, TXN00910, TXN00919, TXN00920, TXN00927, TXN00928).
+
+4. **Dining out and entertainment**: You also have expenses for dining out, entertainment, and subscription services like Taco Corner, QuickFuel, Cinema Eight, and StreamMax (TXN00049, TXN00058, TXN00083, TXN00102, TXN00117, TXN00193, TXN00202, TXN00210, TXN00218, TXN00224, TXN00229, TXN00234, TXN00238, TXN00239, TXN00244, TXN00246, TXN00254, TXN00255, TXN00256, TXN00269, TXN00276, TXN00277, TXN00278, TXN00286, TXN00287, TXN00288, TXN00289, TXN00293, TXN00300, TXN00304, TXN00306, TXN00307, TXN00312, TXN00314, TXN00315, TXN00319, TXN00320, TXN00321, TXN00322, TXN00328, TXN00329, TXN00330, TXN00335, TXN00341, TXN00346, TXN00350, TXN00359, TXN00366, TXN00367, TXN00368, TXN00369, TXN00370, TXN00374, TXN00375, TXN00380, TXN00391, TXN00396, TXN00397, TXN00400, TXN00402, TXN00403, TXN00405, TXN00406, TXN00407, TXN00414, TXN00415, TXN00416, TXN00417, TXN00421, TXN00422, TXN00429, TXN00443, TXN00446, TXN00448, TXN00456, TXN00463, TXN00464, TXN00487, TXN00499, TXN00500, TXN00501, TXN00509, TXN00512, TXN00516, TXN00526, TXN00529, TXN00533, TXN00540, TXN00556, TXN00566, TXN00567, TXN00575, TXN00576, TXN00577, TXN00578, TXN00584, TXN00586, TXN00592, TXN00601, TXN00602, TXN00607, TXN00608, TXN00609, TXN00610, TXN00623, TXN00628, TXN00630, TXN00635, TXN00636, TXN00641, TXN00645, TXN00661, TXN00670, TXN00671, TXN00681, TXN00682, TXN00689, TXN00691, TXN00700, TXN00706, TXN00708, TXN00710, TXN00712, TXN00717, TXN00718, TXN00721, TXN00737, TXN00746, TXN00755, TXN00763, TXN00768, TXN00787, TXN00789, TXN00801, TXN00803, TXN00804, TXN00821, TXN00839, TXN00843, TXN00846, TXN00850, TXN00851, TXN00853, TXN00856, TXN00858, TXN00859, TXN00861, TXN00862, TXN00864, TXN00865, TXN00866, TXN00867, TXN00868, TXN00870, TXN00871, TXN00873, TXN00874, TXN00875, TXN00877, TXN00878, TXN00879, TXN00880, TXN00882, TXN00883, TXN00884, TXN00885, TXN00886, TXN00887, TXN00888, TXN00889, TXN00890, TXN00891, TXN00892, TXN00893, TXN00894, TXN00895, TXN00896, TXN00909, TXN00910, TXN00919, TXN00920, TXN00927, TXN00928).
+
+5. **Subscription services**: You also have expenses for subscription services like StreamMax (TXN00015, TXN00102, TXN00193, TXN00202, TXN00210, TXN00218, TXN00224, TXN00229, TXN00234, TXN00238, TXN00239, TXN00244, TXN00246, TXN00254, TXN00255, TXN00256, TXN00269, TXN00276, TXN00277, TXN00278, TXN00286, TXN00287, TXN00288, TXN00289, TXN00293, TXN00300, TXN00304, TXN00306, TXN00307, TXN00312, TXN00314, TXN00315, TXN00319, TXN00320, TXN00321, TXN00322, TXN00328, TXN00329, TXN00330, TXN00335, TXN00341, TXN00346, TXN00350, TXN00359, TXN00366, TXN00367, TXN00368, TXN00369, TXN00370, TXN00374, TXN00375, TXN00380, TXN00391, TXN00396, TXN00397, TXN00400, TXN00402, TXN00403, TXN00405, TXN00406, TXN00407, TXN00414, TXN00415, TXN00416, TXN00417, TXN00421, TXN00422, TXN00429, TXN00443, TXN00446, TXN00448, TXN00456, TXN00463, TXN00464, TXN00487, TXN00499, TXN00500, TXN00501, TXN00509, TXN00512, TXN00516, TXN00526, TXN00529, TXN00533, TXN00540, TXN00556, TXN00566, TXN00567, TXN00575, TXN00576, TXN00577, TXN00578, TXN00584, TXN00586, TXN00592, TXN00601, TXN00602, TXN00607, TXN00608, TXN00609, TXN00610, TXN00623, TXN00628, TXN00630, TXN00635, TXN00636, TXN00641, TXN00645, TXN00661, TXN00670, TXN00671, TXN00681, TXN00682, TXN00689, TXN00691, TXN00700, TXN00706, TXN00708, TXN00710, TXN00712, TXN00717, TXN00718, TXN00721, TXN00737, TXN00746, TXN00755, TXN00763, TXN00768, TXN00787, TXN00789, TXN00801, TXN00803, TXN00804, TXN00821, TXN00839, TXN00843, TXN00846, TXN00850, TXN00851, TXN00853, TXN00856, TXN00858, TXN00859, TXN00861, TXN00862, TXN00864, TXN00865, TXN00866, TXN00867, TXN00868, TXN00870, TXN00871, TXN00873, TXN00874, TXN00875, TXN00877, TXN00878, TXN00879, TXN00880, TXN00882, TXN00883, TXN00884, TXN00885, TXN00886, TXN00887, TXN00888, TXN00889, TXN00890, TXN00891, TXN00892, TXN00893, TXN00894, TXN00895, TXN00896, TXN00909, TXN00910, TXN00919, TXN00920, TXN00927, TXN00928).
+
+6. **Utilities**: You have expenses for utilities, which are paid with an Automatic Payment System (ach) or by credit card (TXN00062, TXN00067, TXN00076, TXN00086, TXN00095, TXN00096, TXN00102, TXN00111, TXN00167, TXN00177, TXN00202, TXN00209, TXN00224, TXN00229, TXN00238, TXN00239, TXN00245, TXN00246, TXN00254, TXN00255, TXN00256, TXN00269, TXN00276, TXN00277, TXN00278, TXN00286, TXN00287, TXN00288, TXN00289, TXN00293, TXN00300, TXN00304, TXN00306, TXN00307, TXN00312, TXN00314, TXN00315, TXN00319, TXN00320, TXN00321, TXN00322, TXN00328, TXN00329, TXN00330, TXN00335, TXN00341, TXN00346, TXN00350, TXN00359, TXN00366, TXN00367, TXN00368, TXN00369, TXN00370, TXN00374, TXN00375, TXN00380, TXN00391, TXN00396, TXN00397, TXN00400, TXN00402, TXN00403, TXN00405, TXN00406, TXN00407, TXN00414, TXN00415, TXN00416, TXN00417, TXN00421, TXN00422, TXN00429, TXN00443, TXN00446, TXN00448, TXN00456, TXN00463, TXN00464, TXN00487, TXN00499, TXN00500, TXN00501, TXN00509, TXN00512, TXN00516, TXN00526, TXN00529, TXN00533, TXN00540, TXN00556, TXN00566, TXN00567, TXN00575, TXN00576, TXN00577, TXN00578, TXN00584, TXN00586, TXN00592, TXN00601, TXN00602, TXN00607, TXN00608, TXN00609, TXN00610, TXN00623, TXN00628, TXN00630, TXN00635, TXN00636, TXN00641, TXN00645, TXN00661, TXN00670, TXN00671, TXN00681, TXN00682, TXN00689, TXN00691, TXN00700, TXN00706, TXN00708, TXN00710, TXN00712, TXN00717, TXN00718, TXN00721, TXN00737, TXN00746, TXN00755, TXN00763, TXN00768, TXN00787, TXN00789, TXN00801, TXN00803, TXN00804, TXN00821, TXN00839, TXN00843, TXN00846, TXN00850, TXN00851, TXN00853, TXN00856, TXN00858, TXN00859, TXN00861, TXN00862, TXN00864, TXN00865, TXN00866, TXN00867, TXN00868, TXN00870, TXN00871, TXN00873, TXN00874, TXN00875, TXN00877, TXN00878, TXN00879, TXN00880, TXN00882, TXN00883, TXN00884, TXN00885, TXN00886, TXN00887, TXN00888, TXN00889, TXN00890, TXN00891, TXN00892, TXN00893, TXN00894, TXN00895, TXN00896, TXN00909, TXN00910, TXN00919, TXN00920, TXN00927, TXN00928).
+
+These are the most prominent patterns I was able to identify in your transaction history.
+
+..............................................................................
+Jordan Rivera subtotal — completed: 5/5
+Prompt tokens: 41814
+Completion tokens: 4633
+Total tokens: 46447
+
+==============================================================================
+User dataset: Sam Okafor
+CSV source: Assets/p3_sam_okafor_transactions.csv
+CSV included in full: 220 lines, 21151 characters
+
+------------------------------------------------------------------------------
+CSV evaluation 6/15
+Prompt: My name is Sam Okafor. What am I spending too much money on?
+Status: completed
+Prompt tokens: 8147
+Completion tokens: 340
+Total tokens: 8487
+Generation time (seconds): 5.098713
+Response:
+Based on the provided transaction history, I can identify some potential areas where Sam Okafor may be spending too much money on.
+
+1. Housing: Sam Okafor has made several large payments to Parkview Residences for his monthly housing payment. This could be an area where he can reduce spending, but it's unclear what the ideal amount would be without knowing Sam's income or expenses.
+
+2. Coffee shops: Sam Okafor has made multiple purchases at Brew & Bean Coffee, with amounts ranging from $4.28 to $7.71. This could be a hobby or habit that can be reduced or managed.
+
+3. Dining out: Sam Okafor has made purchases at various restaurants and cafes, including Taco Corner, Slice Brothers Pizza, and Sizzle Grill. These amounts range from $18.72 to $51.39. This could be an area where he can reduce spending on dining out.
+
+4. Groceries: Sam Okafor has made purchases at several grocery stores, including Fresh Basket Market, ValueMart, and Greenleaf Grocers. These amounts range from $39.38 to $117.26. This could be an area where he can reduce spending on groceries.
+
+5. Subscriptions: Sam Okafor has made several purchases for subscriptions, including StreamMax and Cloudstore Storage. These amounts range from $15.99 to $2.99. This could be an area where he can reduce spending on subscriptions.
+
+It's essential to note that these are just observations based on the provided transaction history and may not reflect Sam Okafor's overall financial situation. Without more context or financial information, it's difficult to provide more specific recommendations.
+
+------------------------------------------------------------------------------
+CSV evaluation 7/15
+Prompt: My name is Sam Okafor. Are there any subscriptions that I’ve forgotten about?
+Status: completed
+Prompt tokens: 8148
+Completion tokens: 104
+Total tokens: 8252
+Generation time (seconds): 1.519969
+Response:
+Based on the provided transaction history, I found a few subscriptions that you may have forgotten about:
+
+1. StreamMax (TXN00029, TXN00212, TXN00770)
+2. Cloudstore Storage (TXN00121, TXN00662, TXN00853)
+3. ValueMart (TXN00331, TXN00631, TXN00722, TXN00915)
+
+Please note that these are the only subscriptions that I could identify in the provided transaction history.
+
+------------------------------------------------------------------------------
+CSV evaluation 8/15
+Prompt: My name is Sam Okafor. Besides housing and groceries, am I spending a large portion of my paycheck on anything?
+Status: completed
+Prompt tokens: 8155
+Completion tokens: 310
+Total tokens: 8465
+Generation time (seconds): 4.593172
+Response:
+To determine if you, Sam Okafor, are spending a large portion of your paycheck on anything besides housing and groceries, let's summarize your transaction history.
+
+After analyzing the transaction history, I found the following categories with a high frequency of transactions:
+
+1. **Brew & Bean Coffee**: This coffee shop has the most transactions with a total amount of $244.63. You spend around $5-6 on coffee every few days.
+2. **Daily Grind Cafe**: This coffee shop also has a high number of transactions, with a total amount of $194.45. You spend around $6-7 on coffee every few days.
+3. **QuickFuel**: As a transportation service, QuickFuel has 11 transactions, with a total amount of $194.17. You spend around $10-20 on transportation services every few days.
+4. **Slice Brothers Pizza**: This pizza place has 9 transactions, with a total amount of $153.95. You spend around $17-20 on pizza every few days.
+5. **ValueMart**: This grocery store has 9 transactions, with a total amount of $134.42. You spend around $15-20 on groceries every few days.
+
+These categories account for a significant portion of your transactions. However, without knowing your monthly income, it's difficult to determine if these expenses are a large portion of your paycheck.
+
+If you'd like to know the exact percentage of your income spent on these categories, you would need to know your monthly income.
+
+------------------------------------------------------------------------------
+CSV evaluation 9/15
+Prompt: My name is Sam Okafor. Are any of my typical purchases increasing in price?
+Status: completed
+Prompt tokens: 8148
+Completion tokens: 132
+Total tokens: 8280
+Generation time (seconds): 1.942803
+Response:
+After analyzing the transaction history, I found that the typical purchases that have increased in price are:
+
+1. Coffee purchases: The cost of coffee purchases has increased over time, with prices ranging from -5.28 to -6.19.
+2. Groceries: The cost of groceries has also increased, with prices ranging from -46.91 to -117.26.
+3. Transportation: The cost of transportation has increased, with prices ranging from -9.31 to -45.6.
+
+However, it's worth noting that some specific merchants, such as Brew & Bean Coffee, have seen an increase in the cost of their purchases over time.
+
+------------------------------------------------------------------------------
+CSV evaluation 10/15
+Prompt: My name is Sam Okafor. Are there any patterns in my transaction history that you can find?
+Status: completed
+Prompt tokens: 8151
+Completion tokens: 415
+Total tokens: 8566
+Generation time (seconds): 6.331898
+Response:
+Based on the transaction history provided, I was able to identify some patterns and insights about your spending habits, Sam Okafor. Here are a few observations:
+
+1. **Monthly housing payment**: You make a regular payment of $2100.00 to Parkview Residences every month, indicating a stable housing expense.
+2. **Debit card usage**: You frequently use debit cards for grocery purchases, with most transactions ranging from $30 to $120. This suggests that you prefer to use debit cards for everyday expenses.
+3. **Credit card usage**: You use credit cards for various purposes, including coffee purchases, dining out, and subscription services. While you have made several purchases, the amounts are generally modest, indicating responsible credit card usage.
+4. **Subscription services**: You have made several purchases related to subscription services, including StreamMax and Cloudstore Storage. These purchases suggest that you value convenience and access to online content.
+5. **Dining out**: You enjoy dining out, with visits to Brew & Bean Coffee, Taco Corner, and Slice Brothers Pizza. These frequent visits indicate a love for food and socializing.
+6. **Transportation**: You have made several purchases related to transportation, including QuickFuel and Metro Parking. These purchases suggest that you prioritize convenience and mobility.
+7. **Grocery purchases**: You regularly purchase groceries from various stores, including Fresh Basket Market, Greenleaf Grocers, and ValueMart. These purchases indicate a focus on healthy eating and meal preparation.
+8. **Entertainment**: You have made purchases related to entertainment, including Cinema Eight and Pagebound Books. These purchases suggest that you enjoy leisure activities and reading.
+9. **Income**: You receive regular income from your job, which is deposited directly into your account. This income is used to cover various expenses and savings.
+
+These patterns and insights provide a general overview of your spending habits and priorities, Sam Okafor. However, it's essential to remember that this analysis is based solely on the provided transaction history and may not reflect your entire financial situation or goals.
+
+..............................................................................
+Sam Okafor subtotal — completed: 5/5
+Prompt tokens: 40749
+Completion tokens: 1301
+Total tokens: 42050
+
+==============================================================================
+User dataset: Priya Nair
+CSV source: Assets/p4_priya_nair_transactions.csv
+CSV included in full: 153 lines, 14882 characters
+
+------------------------------------------------------------------------------
+CSV evaluation 11/15
+Prompt: My name is Priya Nair. What am I spending too much money on?
+Status: completed
+Prompt tokens: 5772
+Completion tokens: 434
+Total tokens: 6206
+Generation time (seconds): 6.048238
+Response:
+To identify where you're spending too much money, I'll analyze your transaction history.
+
+**Categorizing expenses:**
+
+Based on the transactions provided, I've categorized expenses into the following categories:
+
+* Housing (rent, utilities)
+* Transportation (gas, public transport, insurance)
+* Food (coffee, dining out)
+* Entertainment (movies, books, subscriptions)
+* Utilities (electricity, water, internet)
+* Groceries
+* Subscriptions
+* Debt repayment (credit card, loan)
+* Investments (crypto)
+
+**Highest expense categories:**
+
+1. Housing: $4,250 (average monthly rent) + $58 (utility bills) = $4,308
+2. Transportation: $343 (gas, public transport, insurance)
+3. Food: $234 (coffee, dining out)
+4. Utilities: $178 (electricity, water, internet)
+5. Groceries: $164 (average monthly grocery bills)
+6. Subscriptions: $62 (TuneBox Music)
+7. Debt repayment: $45 (credit card)
+8. Investments: -$720 (crypto purchase/transfer)
+9. Entertainment: $45 (movies, books)
+
+**Transactions that indicate excessive spending:**
+
+1. Rent: consistently above $4,000 per month
+2. Credit card expenses: frequent and relatively high transactions
+3. Crypto transactions: frequent and large transactions
+4. Utility bills: sometimes high, e.g., $58 in September
+5. Groceries: consistently above $164 per month
+
+**Recommendation:**
+
+Based on the analysis, it appears that you may be spending too much on housing (average rent above $4,000) and credit card expenses (frequent and relatively high transactions). It's essential to review your budget and adjust your spending habits accordingly. Consider exploring options to reduce your housing costs or finding ways to minimize your credit card expenses.
+
+Keep in mind that this analysis is based on a limited transaction history and may not provide a comprehensive picture of your financial situation. It's always a good idea to review your entire financial situation and create a personalized budget to ensure you're managing your expenses effectively.
+
+------------------------------------------------------------------------------
+CSV evaluation 12/15
+Prompt: My name is Priya Nair. Are there any subscriptions that I’ve forgotten about?
+Status: completed
+Prompt tokens: 5773
+Completion tokens: 67
+Total tokens: 5840
+Generation time (seconds): 0.924561
+Response:
+I've reviewed your transaction history, Priya. I found a subscription transaction:
+
+TXN00039,P4,Priya Nair,2026-06-06,TuneBox Music,Subscriptions,TuneBox Music,-10.99,credit_card
+
+This is the only subscription transaction I found in your transaction history.
+
+------------------------------------------------------------------------------
+CSV evaluation 13/15
+Prompt: My name is Priya Nair. Besides housing and groceries, am I spending a large portion of my paycheck on anything?
+Status: completed
+Prompt tokens: 5780
+Completion tokens: 208
+Total tokens: 5988
+Generation time (seconds): 2.887431
+Response:
+Based on the transaction history provided, it appears that Priya Nair spends a significant portion of her paycheck on the following categories:
+
+1. Housing: Monthly rent payments to Maple Court Apartments amount to $950.00 per month.
+2. Transportation: Public transportation fees, gas, and parking costs total around $200-$300 per month.
+3. Groceries: Greenleaf Grocers, Fresh Basket Market, and other grocery stores account for around $200-$300 per month.
+4. Utilities: FiberNet Internet, Northstar Mobile, and other utility bills amount to around $100-$200 per month.
+5. Entertainment: Dining out, movies, and coffee shop purchases total around $200-$300 per month.
+
+Additionally, Priya Nair also makes regular investments in the stock market, cryptocurrency, and other investments, which amounts to around $1,000-$2,000 per month.
+
+It's worth noting that these categories are not exhaustive, and there may be other expenses that are not included in the provided transaction history.
+
+------------------------------------------------------------------------------
+CSV evaluation 14/15
+Prompt: My name is Priya Nair. Are any of my typical purchases increasing in price?
+Status: completed
+Prompt tokens: 5773
+Completion tokens: 393
+Total tokens: 6166
+Generation time (seconds): 5.397127
+Response:
+To determine if any of your typical purchases are increasing in price, I'll review the transaction history. 
+
+Based on the provided transaction history, I'll focus on recurring transactions and frequent purchases to identify trends.
+
+Typical purchases that are mentioned frequently include:
+
+- Greenleaf Grocers (groceries): This purchase is mentioned in several transactions, with prices ranging from -58.19 to -70.78. The amount of the purchase is likely to be increasing, given the frequency of transactions.
+
+- Taco Corner (dining out): This purchase appears in multiple transactions, with prices ranging from -15.44 to -22.91. The amount of the purchase might be increasing, given the increasing frequency of transactions.
+
+- QuickFuel (transportation): QuickFuel appears in multiple transactions, with prices ranging from -34.83 to -39.67. The amount of the purchase might be increasing, given the increasing frequency of transactions.
+
+- Brew & Bean Coffee (coffee shops): This purchase appears in multiple transactions, with prices ranging from -4.54 to -5.4. The amount of the purchase is likely to be increasing.
+
+- Fresh Basket Market (groceries): This purchase appears in multiple transactions, with prices ranging from -31.23 to -69.65. The amount of the purchase is likely to be increasing, given the frequency of transactions.
+
+- Sizzle Grill (dining out): This purchase appears in multiple transactions, with prices ranging from -12.85 to -22.85. The amount of the purchase might be increasing, given the increasing frequency of transactions.
+
+- Riverside Health System (income): Although a recurring payment, the payment amount remains constant at $2400. 
+
+It's essential to note that without more context, it's challenging to provide a definitive conclusion about the prices of these purchases. However, based on the frequency of transactions and price ranges, it appears that some typical purchases might be increasing in price.
+
+------------------------------------------------------------------------------
+CSV evaluation 15/15
+Prompt: My name is Priya Nair. Are there any patterns in my transaction history that you can find?
+Status: completed
+Prompt tokens: 5776
+Completion tokens: 377
+Total tokens: 6153
+Generation time (seconds): 5.236075
+Response:
+I'll analyze the transaction history to identify any patterns or trends. Here are some observations:
+
+1. **Income transactions**: There are several income transactions from Riverside Health System, indicating that Priya receives regular paychecks or income from this source. The amount is always $2400.0, which is consistent every month.
+2. **Recurring payments**: Priya has several recurring payments for TuneBox Music and QuickFuel, which suggests a subscription-based service. The payment amount is always $10.99 or $39.67, respectively.
+3. **Monthly rent**: There are two transactions for Maple Court Apartments, indicating that Priya pays rent on a monthly basis. The amount is $950.0.
+4. **Grocery shopping**: Priya frequently shops at Greenleaf Grocers, with most transactions being debit card payments. The amount varies, but it's generally around $20-$50.
+5. **Dining out**: Priya enjoys dining out at various restaurants, including Taco Corner, Sizzle Grill, and Noodle Theory. The payment method is usually credit card.
+6. **Utility bills**: There are several transactions for utility bills, including FiberNet Internet, Metro Electric, and Northstar Mobile. The payment method is usually automatic bank draft (ach) or credit card.
+7. **Crypto transactions**: Priya has made several crypto transactions, including purchases and transfers, mostly through CoinBridge Exchange. The amount varies, but it's usually around $720.0.
+8. **Coffee shop visits**: Priya frequently visits Brew & Bean Coffee, with most transactions being credit card payments. The amount is generally around $5-$10.
+
+Overall, the transaction history suggests that Priya has a stable income, pays regular bills, and enjoys dining out and shopping. She also has an interest in crypto and coffee, which is reflected in her transactions.
+
+..............................................................................
+Priya Nair subtotal — completed: 5/5
+Prompt tokens: 28874
+Completion tokens: 1479
+Total tokens: 30353
+
+==============================================================================
+Three-user CSV-embedded run summary
+Completed evaluations: 15/15
+Failed evaluations: 0
+Aggregate prompt tokens: 111437
+Aggregate completion tokens: 7413
+Aggregate total tokens: 118850
