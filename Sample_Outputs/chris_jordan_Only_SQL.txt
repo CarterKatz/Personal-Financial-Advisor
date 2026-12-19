@@ -1,0 +1,85 @@
+USER: Jordan Rivera
+
+PROMPT 1: My name is Jordan Rivera. What am I spending too much money on?
+OUTPUT:
+Here’s a quick snapshot of how your money has been flowing, based on the transaction data we have on file for you:
+
+| Category | Total spent (‑) / earned (+) |
+|----------|------------------------------|
+| **Housing** | **‑ $6,000.00** |
+| **Food Delivery** | **‑ $4,876.79** |
+| Groceries | ‑ $1,447.09 |
+| Utilities | ‑ $750.78 |
+| Transportation | ‑ $686.35 |
+| Dining Out | ‑ $220.89 |
+| Shopping | ‑ $201.89 |
+| Entertainment | ‑ $91.80 |
+| Subscriptions | ‑ $79.95 |
+| Health | ‑ $34.69 |
+| **Income** | **+ $20,350.00** |
+
+### What you’re spending the most on
+1. **Housing (≈ $6 K)** – This is typically rent, mortgage, or related housing costs. It’s the largest single expense category.
+2. **Food Delivery (≈ $4.9 K)** – Orders from delivery apps or services make up the second‑biggest chunk of your outflows.
+3. **Groceries (≈ $1.45 K)** – Traditional grocery purchases are also a significant cost, though far lower than the two categories above.
+
+### Other notable outflows
+- **Utilities** (electric, water, internet, etc.) at about **$750**.
+- **Transportation** (fuel, rideshares, public transit) at about **$686**.
+- Smaller, but still regular, spend in **Dining Out**, **Shopping**, **Entertainment**, **Subscriptions**, and **Health**.
+
+### Bottom line
+Your biggest spending areas, according to the data, are **housing** and **food delivery**. If you’re looking to understand where a large portion of your budget is going, those two categories dominate. If you need a deeper dive (e.g., monthly trends, specific merchants, or a breakdown of housing costs), just let me know and I can pull that detail for you.
+EFFICIENCY: {"prompt_tokens": 685, "completion_tokens": 715, "total_tokens": 1400, "generation_time_seconds": 2.58399, "response_length_words": 271, "response_length_characters": 1624}
+
+PROMPT 2: My name is Jordan Rivera. Are there any subscriptions that I’ve forgotten about?
+OUTPUT:
+Hi Jordan,
+
+Based on the transaction history we have for you, the following merchants show a clear, regular (usually once‑per‑month) charge that looks like a subscription or recurring bill:
+
+| Merchant | Typical amount | First payment | Most recent payment | Frequency |
+|----------|----------------|---------------|----------------------|-----------|
+| **FiberNet Internet** | ‑$50.00 | 2026‑06‑10 | 2026‑10‑10 | Monthly |
+| **Metro Electric** | ≈ ‑$60.00 (slight variations) | 2026‑06‑15 | 2026‑10‑15 | Monthly |
+| **Northstar Mobile** | ‑$40.00 | 2026‑06‑22 | 2026‑10‑22 | Monthly |
+| **Oakview Property Mgmt** (rent) | ‑$1,200.00 | 2026‑06‑01 | 2026‑10‑01 | Monthly |
+| **StreamMax** | ‑$15.99 | 2026‑06‑03 | 2026‑10‑03 | Monthly |
+
+These five merchants have a consistent, same‑day‑each‑month pattern that is typical of subscription‑type services (internet, utilities, mobile phone, rental, streaming).  
+
+Other merchants in your list (e.g., DashDish Delivery, QuickBite Delivery, QuickFuel, RideNow, etc.) appear many times but the amounts vary widely, indicating they are more likely one‑off purchases rather than a standing subscription.
+
+If you’re looking for any **forgotten** recurring charges, the items above are the ones that fit the subscription pattern in the data we have. Let me know if you’d like more detail on any of them (e.g., total spent over the period) or if you’d like help locating any other specific types of transactions.
+EFFICIENCY: {"prompt_tokens": 3114, "completion_tokens": 972, "total_tokens": 4086, "generation_time_seconds": 3.01987, "response_length_words": 216, "response_length_characters": 1450}
+
+PROMPT 3: My name is Jordan Rivera. Besides housing and groceries, am I spending a large portion of my paycheck on anything?
+OUTPUT:
+Here’s a quick look at how your paycheck is being allocated, based solely on the transaction data we have for you:
+
+| Category          | Total spent (USD) | Share of total income* |
+|-------------------|-------------------|------------------------|
+| **Housing**       | **‑6,000.00**     | **29.5 %** |
+| **Food Delivery**| **‑4,876.79**     | **24.0 %** |
+| Groceries         | ‑1,447.09         | 7.1 % |
+| Utilities         | ‑750.78           | 3.7 % |
+| Transportation    | ‑686.35           | 3.4 % |
+| Dining Out        | ‑220.89           | 1.1 % |
+| Shopping          | ‑201.89           | 1.0 % |
+| Entertainment     | ‑91.80            | 0.5 % |
+| Subscriptions     | ‑79.95            | 0.4 % |
+| Health            | ‑34.69            | 0.2 % |
+| **Total expenses**| **‑14,390.23**    | **70.8 %** |
+| **Total income**  | **+20,350.00**    | 100 % |
+
+\*Percentages are calculated as |expense| ÷ total income (20,350 USD).
+
+### What does this tell you?
+
+- **Housing** is, as expected, your biggest expense at roughly **30 %** of your paycheck.  
+- **Food delivery** is the next biggest line item, taking up about **24 %** of your income. That’s a sizable chunk—almost one‑quarter of what you earn.  
+- After housing and groceries, the other categories that stand out are **Utilities** (≈ 3.7 %), **Transportation** (≈ 3.4 %), and **Dining Out** (≈ 1.1 %). The remaining categories each consume less than 1 % of your income.
+
+So, yes—aside from housing and groceries, **food delivery** is the largest single non‑housing expense you have. If you’re looking to see where most of your discretionary spending is going, that’s the category to review next. (I’m not offering advice, just summarizing the data you provided.)
+EFFICIENCY: {"prompt_tokens": 1181, "completion_tokens": 1262, "total_tokens": 2443, "generation_time_seconds": 3.489239, "response_length_words": 272, "response_length_characters": 1729}
+
